@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hankyum Jeong – Account Management &amp; Client Growth Strategy</title>
+<meta name="description" content="Hankyum Jeong, Creative Director at Channel A. Customer-centric consulting, end-to-end account ownership and client growth across 20+ engagements.">
+<meta property="og:title" content="Hankyum Jeong – Account Management &amp; Client Growth Strategy">
+<meta property="og:description" content="Customer-centric consulting, end-to-end account ownership and client growth across 20+ engagements.">
+<meta property="og:image" content="https://hankyumfilm-sys.github.io/img/dapa-1.jpg">
+<meta property="og:url" content="https://hankyumfilm-sys.github.io/amazon/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Account-management version of the portfolio (prepared for a strategic account manager role).
+   COLOUR warm paper #F4F2ED, deep teal ink #10222A for night sections, Aqua Splash #85CED1 as the accent on dark,
+          #1D6A6E as the accent on light (text contrast ≥ 5:1)
+   TYPE   Pretendard (heavy display) + JetBrains Mono for kickers and labels
+   LAYOUT full-screen sections with free scrolling, a fixed top nav, case studies in four blocks */
+:root{color-scheme:light;--paper:#F4F2ED;--paper2:#E9E5DB;--ink:#10191D;--ink2:#26343A;--muted:#55646A;--rule:rgba(16,25,29,.18);--night:#10222A;--night2:#183039;--on-night:#E8F1F1;--soft-night:#C4D5D7;--dim-night:#93AAAE;--acc:#1D6A6E;--acc-fg:#fff;--gut:clamp(18px,6vw,110px);--nav:58px;--sans:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans);overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;height:var(--nav);z-index:10;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--gut);background:rgba(244,242,237,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule);transition:background .4s,color .4s,border-color .4s}
+.nav.dark{background:rgba(16,34,42,.9);color:var(--on-night);border-bottom-color:#24404A;--acc:#85CED1;--acc-fg:#10222A}
+.brand{font:700 14px/1 var(--sans);letter-spacing:.14em;text-decoration:none;white-space:nowrap}
+.links{display:flex;align-items:center;gap:clamp(14px,2.2vw,30px);font-size:14.5px}
+.links a{text-decoration:none;opacity:.78;padding:8px 0}
+.links a:hover,.links a.cur{opacity:1}
+.links a.cur{box-shadow:inset 0 -2px 0 var(--acc)}
+.links .cv{opacity:1;background:var(--acc);color:var(--acc-fg);border-radius:999px;padding:9px 16px;font-weight:600;box-shadow:none;white-space:nowrap}
+.links .cv:hover{filter:brightness(1.08)}
+.links a:focus-visible,.brand:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (max-width:820px){.links a:not(.cv):not(.cs){display:none}}
+@media (max-width:420px){.links .cs{display:none}}
+
+.bar{position:fixed;top:var(--nav);left:0;height:2px;width:0;background:var(--acc);z-index:11;transition:width .5s cubic-bezier(.16,1,.3,1)}
+.deck{height:100%;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y proximity;scroll-behavior:smooth;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.slide{position:relative;min-height:100vh;min-height:100dvh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding:calc(var(--nav) + clamp(36px,6vh,72px)) var(--gut) clamp(84px,12vh,120px);transition:opacity .7s cubic-bezier(.16,1,.3,1)}
+.js .slide{opacity:.6}
+.js .slide.on{opacity:1}
+.night{background:var(--night);color:var(--on-night);--acc:#85CED1;--acc-fg:#10222A;--rule:rgba(232,241,241,.16)}
+.soft{background:var(--paper2)}
+.kick{font:500 12.5px/1.4 var(--mono);color:var(--muted);margin:0 0 22px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.night .kick{color:var(--dim-night)}
+.kick b{color:var(--acc);font-weight:500}
+.display{font-size:clamp(2.4rem,5.2vw,5.2rem);font-weight:760;letter-spacing:-.045em;line-height:1.02;margin:0;max-width:17ch;text-wrap:balance}
+h2{font-size:clamp(1.7rem,3.2vw,3rem);font-weight:740;letter-spacing:-.035em;line-height:1.08;margin:0 0 18px;max-width:24ch;text-wrap:balance}
+.sq::after{content:"";display:inline-block;width:.16em;height:.16em;background:var(--acc);margin-left:.1em;vertical-align:baseline}
+.lead{font-size:clamp(1.05rem,1.45vw,1.28rem);line-height:1.6;color:var(--ink2);max-width:52ch;margin:0}
+.night .lead{color:var(--soft-night)}
+p{margin:0}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.frame{border-radius:6px;overflow:hidden;background:#000}
+.frame img{width:100%;height:100%;object-fit:cover}
+.cap{font:400 12.5px/1.45 var(--mono);color:var(--muted);margin-top:10px}
+.night .cap{color:var(--dim-night)}
+
+/* four-block case studies */
+.case{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px;margin-top:clamp(18px,3vh,30px)}
+.case.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.case div{border-top:2px solid var(--ink);padding-top:12px}
+.night .case div{border-top-color:#35505A}
+.case div:last-child{border-top-color:var(--acc)}
+.case h3{margin:0 0 6px;font:500 11.5px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+.case p{font-size:15px;line-height:1.5;color:var(--ink2)}
+.night .case p{color:var(--soft-night)}
+@media (max-width:760px){.split{grid-template-columns:minmax(0,1fr)}.case,.case.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="#overview" data-go="overview">HANKYUM JEONG</a>
+  <nav class="links" aria-label="Sections">
+    <a href="#overview" data-go="overview">Overview</a>
+    <a href="#fit" data-go="fit">Role Fit</a>
+    <a class="cs" href="#dapa" data-go="dapa">Case Studies</a>
+    <a href="#ai" data-go="ai">AI Workflow</a>
+    <a href="#about" data-go="about">About</a>
+    <a class="cv" href="Hankyum_Jeong_Resume.pdf" download>Resume (PDF)</a>
+  </nav>
+</header>
+<div class="bar" id="bar"></div>
+<main class="deck" id="deck">
+
+<!-- 1 overview -->
+<style>
+.cover .lead{margin-top:22px}
+.cover .role{margin-top:26px;font-size:clamp(1rem,1.3vw,1.15rem);color:var(--ink2);line-height:1.6}
+.cover .role b{font-weight:650;color:var(--ink)}
+.mini{display:flex;flex-wrap:wrap;gap:14px 26px;margin-top:28px;padding-top:18px;border-top:1px solid var(--rule)}
+.mini b{display:block;font-size:clamp(1.6rem,2.4vw,2.2rem);font-weight:780;letter-spacing:-.05em;line-height:1}
+.mini span{font-size:13px;color:var(--muted)}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.grid4 .frame{aspect-ratio:3/2}
+</style>
+<section class="slide cover" id="overview">
+  <p class="kick"><span>Portfolio 2026</span><span>Strategic account management</span><span>Seoul, South Korea</span></p>
+  <div class="split">
+    <div>
+      <h1 class="display sq">Understand the client. Grow the business</h1>
+      <p class="lead">Customer-centric consulting, end-to-end ownership and data-led growth, built across 20+ client engagements at Channel A.</p>
+      <p class="role"><b>Hankyum Jeong</b><br>Creative Director, Channel A (Dong-A Media Group)<br>Account Management · Consultative Selling · Client Growth Strategy</p>
+      <div class="mini">
+        <div><b>20+</b><span>engagements owned end to end</span></div>
+        <div><b>+43%</b><span>audience growth (DAPA)</span></div>
+        <div><b>2</b><span>follow-on contracts</span></div>
+        <div><b>5</b><span>client sectors</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="grid4">
+        <div class="frame"><img src="../img/dapa-1.jpg" alt="DAPA creator collaboration video thumbnail"></div>
+        <div class="frame"><img src="../img/mg-2.jpg" alt="MG Signal branded series thumbnail for MG Saemaul Geumgo"></div>
+        <div class="frame"><img src="../img/luux-horse-wide.jpg" alt="Particle horse media art shown on LUUX"></div>
+        <div class="frame"><img src="../img/asean-s7.jpg" alt="Hey ASEAN explainer series for the ASEAN-Korea Centre"></div>
+      </div>
+      <p class="cap">Client work · DAPA, MG Saemaul Geumgo, LUUX, ASEAN-Korea Centre</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2 strengths -->
+<style>
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:clamp(28px,5vh,48px);border-top:1px solid var(--rule)}
+.five div{padding:20px 20px 0 0;margin-right:18px}
+.five i{display:block;font:normal 500 11.5px var(--mono);color:var(--acc);margin-bottom:10px}
+.five b{display:block;font-size:17px;font-weight:700;letter-spacing:-.01em;line-height:1.25;margin-bottom:8px}
+.five p{font-size:14.5px;line-height:1.5;color:var(--ink2)}
+@media (max-width:1100px){.five{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:24px}}
+@media (max-width:700px){.five{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide" id="strengths">
+  <p class="kick"><span>What I bring</span></p>
+  <h2 class="sq">Five strengths, built in film and proven with clients</h2>
+  <p class="lead">Filmmaking taught me to work across specialist teams and read what an audience responds to. At Channel A, I put that to work in consultative sales, tailored client strategy and end-to-end account management.</p>
+  <div class="five">
+    <div><i>01</i><b>Customer-centric consulting</b><p>Find each client’s real business challenge in direct consultation, then turn it into a strategy, a proposal and measurable outcomes.</p></div>
+    <div><i>02</i><b>End-to-end ownership</b><p>Research, planning, negotiation, contracts, execution, reporting and settlement, for every engagement.</p></div>
+    <div><i>03</i><b>Market &amp; trend intelligence</b><p>Cultural, consumer and technology trends applied to clients in finance, defense, public institutions, media and international relations.</p></div>
+    <div><i>04</i><b>Multidisciplinary collaboration</b><p>Directors, cinematographers, editors, sound designers, creators, talent and clients, brought together around one goal.</p></div>
+    <div><i>05</i><b>AI-enabled productivity</b><p>Generative AI built into research, planning, proposals, prototyping and production, so decisions come faster.</p></div>
+  </div>
+</section>
+
+<!-- 3 role fit -->
+<style>
+.fit{border-top:1px solid var(--rule);margin-top:clamp(18px,3vh,28px)}
+.fit div{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) minmax(0,11em);gap:22px;padding:10px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.fit .hd{padding:8px 0;font:500 11.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim-night)}
+.fit b{font-weight:650;font-size:15px;line-height:1.35}
+.fit span{color:var(--soft-night);font-size:14.5px;line-height:1.45}
+.fit em{font:normal 500 12px/1.4 var(--mono);color:var(--acc)}
+.fit .hd b,.fit .hd span,.fit .hd em{font:inherit;color:inherit}
+@media (max-width:820px){.fit .hd{display:none}.fit div{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="slide night" id="fit" style="padding-top:calc(var(--nav) + clamp(24px,4vh,48px))">
+  <p class="kick"><span>Role fit</span><span>What a strategic account manager does, and where I have done it</span></p>
+  <h2 class="sq">The same job, a different marketplace</h2>
+  <div class="fit">
+    <div class="hd"><b>The role asks for</b><span>Where I have done it</span><em>Leadership Principle</em></div>
+    <div><b>Monitor performance and find root causes</b><span>Read DAPA’s YouTube Studio data, found the audience skewed to men aged 40–59, and changed titles, messaging and thumbnails to reach viewers in their 20s and 30s.</span><em>Dive Deep</em></div>
+    <div><b>1:1 consultation and growth strategy</b><span>Direct consultation with every client; proposals and packages scoped to what each client needs the work to do, across 20+ engagements.</span><em>Customer Obsession</em></div>
+    <div><b>Onboarding to quarterly and annual planning</b><span>Kickoff reports, monthly reports, quarterly best-practice cases and annual evaluations, from the first meeting to settlement.</span><em>Ownership</em></div>
+    <div><b>Grow the account and exceed goals</b><span>DAPA subscribers +43% (about 70,000 to over 100,000); an additional DAPA contract and an annual KEIT renewal.</span><em>Deliver Results · Earn Trust</em></div>
+    <div><b>Work with cross-functional teams</b><span>Clients, creators, talent, production crews and media sales on every engagement; film school, where every project is cross-functional.</span><em>Earn Trust</em></div>
+    <div><b>Category knowledge and market trends</b><span>Strategies for finance, defense, public institutions, media and international clients, informed by cultural, consumer and technology trends.</span><em>Learn and Be Curious</em></div>
+    <div><b>Use AI tools in daily work</b><span>Generative AI in research, strategic planning, proposals, rapid prototyping and production.</span><em>Invent and Simplify</em></div>
+    <div><b>Fluent Korean and English</b><span>Korean native; English at professional working proficiency. Led English communication with the ASEAN-Korea Centre, including a shoot in Indonesia.</span><em>Earn Trust</em></div>
+  </div>
+</section>
+
+<!-- 4 account lifecycle -->
+<style>
+.flow{display:flex;flex-wrap:wrap;gap:0;margin:clamp(28px,5vh,48px) 0 clamp(22px,4vh,34px);border-top:1px solid var(--rule)}
+.flow div{flex:1 1 130px;padding:16px 16px 0 0;position:relative}
+.flow div::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--ink)}
+.flow div:last-child::before{background:var(--acc)}
+.flow b{display:block;font-size:16px;font-weight:650;margin-bottom:4px}
+.flow i{display:block;font:normal 500 11.5px var(--mono);color:var(--acc);margin-bottom:6px}
+.flow span{font-size:14px;color:var(--ink2);line-height:1.45;display:block}
+@media (max-width:760px){.flow div{flex-basis:45%;padding-bottom:16px}}
+</style>
+<section class="slide soft" id="process">
+  <p class="kick"><span>How I manage an account</span><span>20+ engagements, 2024 – 2026</span></p>
+  <h2 class="sq">From the first meeting to the next contract</h2>
+  <div class="flow">
+    <div><i>01</i><b>Onboard</b><span>Learn the client’s business, goals and constraints</span></div>
+    <div><i>02</i><b>Diagnose</b><span>Find what is holding growth back, in the data and in conversation</span></div>
+    <div><i>03</i><b>Plan</b><span>Propose a tailored strategy and agree the scope and terms</span></div>
+    <div><i>04</i><b>Execute</b><span>Coordinate creators, crews, media and the client</span></div>
+    <div><i>05</i><b>Review</b><span>Monthly reports, quarterly cases, annual evaluation</span></div>
+    <div><i>06</i><b>Grow</b><span>Carry the results into the next plan and the next contract</span></div>
+  </div>
+  <p class="lead">I own each account from the first meeting to settlement, so what the reports show goes straight into the next proposal.</p>
+</section>
+
+<!-- 5 DAPA case -->
+<style>
+.grow{margin:6px 0 4px;display:grid;gap:10px;max-width:560px}
+.grow .row{display:grid;grid-template-columns:5em minmax(0,1fr) auto;gap:12px;align-items:center;font-size:14px;color:var(--ink2)}
+.grow .track{height:14px;background:var(--paper2);border-radius:2px;overflow:hidden}
+.grow .fill{height:100%;background:var(--ink)}
+.grow .row:last-child .fill{background:var(--acc)}
+.grow b{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink)}
+.pair{display:grid;gap:10px}
+.pair .frame{aspect-ratio:16/9;max-height:32vh}
+</style>
+<section class="slide" id="dapa">
+  <p class="kick"><b>Case study 01</b><span>Dive deep · Defense Acquisition Program Administration (DAPA)</span><span>2025 – 2026</span></p>
+  <div class="split">
+    <div>
+      <h2 class="sq">Finding the root cause of slow growth, then fixing it</h2>
+      <div class="grow" aria-label="Subscriber growth">
+        <div class="row"><span>Before</span><div class="track"><div class="fill" style="width:70%"></div></div><b>~70,000</b></div>
+        <div class="row"><span>Now</span><div class="track"><div class="fill" style="width:100%"></div></div><b>100,000+</b></div>
+      </div>
+      <div class="case">
+        <div><h3>Client challenge</h3><p>Defense acquisition is a hard subject, and the channel needed new viewers to keep growing.</p></div>
+        <div><h3>Root cause</h3><p>YouTube Studio showed the audience was concentrated among men aged 40–59, close to the military world. The way in was too narrow.</p></div>
+        <div><h3>Action</h3><p>Rewrote titles, messaging and thumbnails for viewers in their 20s and 30s, using what had worked on another account; ran in-stream (TrueView) campaigns in Google Ads.</p></div>
+        <div><h3>Result</h3><p>Reached men and women in their 20s and 30s: about 70,000 to over 100,000 subscribers (+43%), followed by an additional production contract.</p></div>
+      </div>
+    </div>
+    <div class="pair">
+      <div class="frame"><img src="../img/dapa-1.jpg" alt="DAPA 20th-anniversary creator collaboration thumbnail" loading="lazy"></div>
+      <div class="frame"><img src="../img/dapa-2.jpg" alt="DAPA 16-second video ad" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 data loop -->
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(28px,5vh,48px)}
+.steps div{padding:20px 22px 0 0;border-top:2px solid var(--ink);margin-right:16px}
+.night .steps div{border-top-color:#35505A}
+.steps div:last-child{border-top-color:var(--acc)}
+.steps h3{margin:0 0 8px;font-size:17px;font-weight:700;letter-spacing:-.01em}
+.steps h3 span{display:block;font:500 11.5px var(--mono);color:var(--acc);margin-bottom:6px}
+.steps p{font-size:15px;color:var(--ink2);line-height:1.5}
+.night .steps p{color:var(--soft-night)}
+.note{margin-top:clamp(22px,4vh,36px);font:400 12.5px/1.5 var(--mono);color:var(--dim-night);max-width:70ch}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}}
+@media (max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide night" id="data">
+  <p class="kick"><span>DAPA · Measure, learn, apply</span></p>
+  <h2 class="sq">One account’s insight, applied to another</h2>
+  <p class="lead">Managing several accounts at once meant the data from one client could make the next one better.</p>
+  <div class="steps">
+    <div><h3><span>01</span>Read the audience</h3><p>YouTube Studio demographics: DAPA’s core viewers were men in their 40s and 50s.</p></div>
+    <div><h3><span>02</span>Borrow what works</h3><p>MG Saemaul Geumgo’s campaigns for viewers in their 20s and 30s had built up data on the copy and thumbnails they respond to.</p></div>
+    <div><h3><span>03</span>Change the creative, add paid reach</h3><p>Applied it to DAPA’s titles, copy and thumbnails, and set up in-stream campaigns in Google Ads.</p></div>
+    <div><h3><span>04</span>Track and report</h3><p>Monthly reports, quarterly best-practice cases and the annual evaluation; the channel passed 100,000 subscribers.</p></div>
+  </div>
+  <p class="note">Subscriber growth reflects the whole channel operation, not paid media alone.</p>
+</section>
+
+<!-- 7 LUUX consultative selling -->
+<style>
+.deal{border-top:1px solid var(--rule);margin-top:clamp(18px,3vh,28px)}
+.deal div{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) minmax(0,1fr) 64px;gap:22px;padding:14px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.deal .hd{padding:10px 0;font:500 11.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.deal .hd span{font:inherit;color:inherit;letter-spacing:inherit}
+.deal b{font-weight:650;font-size:16px}
+.deal b small{display:block;font:500 12px var(--mono);color:var(--acc);margin-top:3px}
+.deal span{color:var(--ink2);font-size:15px;line-height:1.45}
+.deal i{font:normal 600 13px var(--sans);color:var(--ink);white-space:nowrap}
+@media (max-width:760px){.deal .hd{display:none}.deal div{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.deal span{grid-column:1/-1}}
+.luux-top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:end}
+.luux-top .frame{aspect-ratio:16/7}
+@media (max-width:760px){.luux-top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide soft" id="luux">
+  <p class="kick"><b>Case study 02</b><span>Consultative selling · LUUX, Korea’s largest digital signage, Gwanghwamun</span><span>2025 – 2026</span></p>
+  <div class="luux-top">
+    <div>
+      <h2 class="sq">Each package started from what the advertiser needed</h2>
+      <p class="lead">I sold LUUX screen time together with YouTube content, so one buy covered the street and the feed, then scoped, negotiated and closed each deal.</p>
+    </div>
+    <div class="frame"><img src="../img/luux-horse-wide.jpg" alt="Year of the Red Horse media art on LUUX" loading="lazy"></div>
+  </div>
+  <div class="deal">
+    <div class="hd"><span>Advertiser</span><span>What they needed</span><span>What I proposed</span><span>Result</span></div>
+    <div><b>Pinkfong Company<small>Kids’ IP</small></b><span>Put its characters in front of families in central Seoul, and keep the moment going online</span><span>LUUX screen time + YouTube content, as an IP partnership</span><i>Closed</i></div>
+    <div><b>Psick Univ<small>Creator media</small></b><span>A landmark moment for the channel, with content its audience would watch</span><span>LUUX screen time + YouTube content, as a creator partnership</span><i>Closed</i></div>
+    <div><b>Perrier-Jouët<small>Luxury champagne</small></b><span>Premium visibility in Seoul’s civic centre</span><span>An out-of-home placement on LUUX</span><i>Closed</i></div>
+  </div>
+</section>
+
+<!-- 8 MG -->
+<style>
+.series{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series figure{margin:0}
+.series .frame{aspect-ratio:16/8.6}
+.series figcaption{margin-top:7px;font-size:14px;line-height:1.35}
+.series figcaption span{display:block;color:var(--muted);font-size:13px}
+</style>
+<section class="slide" id="mg">
+  <p class="kick"><b>Case study 03</b><span>Customer insight · MG Saemaul Geumgo (KFCC)</span><span>2026</span></p>
+  <div class="split">
+    <div>
+      <h2 class="sq">A financial brand, told through what young audiences already watch</h2>
+      <div class="case">
+        <div><h3>Client challenge</h3><p>Make a community financial brand relevant to younger audiences.</p></div>
+        <div><h3>Insight</h3><p>Start from their everyday interests: spending, dating, saving and local travel, not from the product.</p></div>
+        <div><h3>Execution</h3><p>Wrote the proposals and kickoff reports; as lead producer of Geumgo Detectives, handled client negotiation, casting, talent agreements, schedule and delivery.</p></div>
+        <div><h3>Result</h3><p>Four entertainment formats under one brand, and audience data on viewers in their 20s and 30s that later shaped DAPA’s growth.</p></div>
+      </div>
+    </div>
+    <div class="series">
+      <figure><div class="frame"><img src="../img/mg-1.jpg" alt="Special Counter thumbnail" loading="lazy"></div><figcaption>Special Counter<span>spending</span></figcaption></figure>
+      <figure><div class="frame"><img src="../img/mg-2.jpg" alt="MG Signal thumbnail" loading="lazy"></div><figcaption>MG Signal<span>dating</span></figcaption></figure>
+      <figure><div class="frame"><img src="../img/mg-3.jpg" alt="Ssae-maeul Geumgo thumbnail" loading="lazy"></div><figcaption>Ssae-maeul Geumgo<span>saving and money</span></figcaption></figure>
+      <figure><div class="frame"><img src="../img/mg-4.jpg" alt="Geumgo Detectives thumbnail" loading="lazy"></div><figcaption>Geumgo Detectives<span>local travel</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 9 portfolio of accounts -->
+<style>
+.list{border-top:1px solid var(--rule);margin-top:clamp(14px,2.5vh,24px)}
+.list div{display:grid;grid-template-columns:minmax(0,13em) minmax(0,10em) minmax(0,1fr) auto;gap:20px;padding:13px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.list b{font-weight:650;font-size:16px}
+.list em{font:normal 500 12.5px var(--mono);color:var(--acc)}
+.list span{color:var(--ink2);font-size:15px}
+.list i{font:normal 500 12.5px var(--mono);color:var(--muted);white-space:nowrap}
+@media (max-width:760px){.list div{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.list em,.list span{grid-column:1/-1}}
+</style>
+<section class="slide soft" id="accounts">
+  <p class="kick"><span>Account portfolio</span><span>Five sectors, 2024 – 2026</span></p>
+  <h2 class="sq">Several clients at once, each with its own goal</h2>
+  <div class="list">
+    <div><b>DAPA</b><em>Defense · Government</em><span>YouTube channel strategy, creator partnerships, Google Ads</span><i>2025 – 26</i></div>
+    <div><b>KFCC (MG Saemaul Geumgo)</b><em>Finance</em><span>Branded web entertainment series</span><i>2026</i></div>
+    <div><b>KFTC</b><em>Finance · Payments</em><span>Deposit-token payment campaign (Korea CBDC Project)</span><i>2026</i></div>
+    <div><b>LUUX advertisers</b><em>Media sales</em><span>Korea’s largest digital signage: Pinkfong Company, Psick Univ, Perrier-Jouët</span><i>2025 – 26</i></div>
+    <div><b>KEIT</b><em>Public institution</em><span>Local Heroes YouTube Shorts campaign and annual renewal</span><i>2026</i></div>
+    <div><b>Ministry and Office of Education</b><em>Public institution</em><span>Talent agreements for a parent program; a 35-video learning series</span><i>2026</i></div>
+    <div><b>ASEAN-Korea Centre</b><em>International</em><span>Web content series; English-language collaboration</span><i>2024 – 26</i></div>
+  </div>
+</section>
+
+<!-- 10 trust -->
+<style>
+.keep{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(28px,5vh,48px)}
+.keep div{border:1px solid #2E4952;border-radius:6px;padding:22px 20px 20px}
+.keep div:last-child{border-color:var(--acc)}
+.keep b{display:block;font-size:clamp(1.9rem,3.2vw,3rem);font-weight:780;letter-spacing:-.05em;line-height:1}
+.keep em{display:block;font:normal 500 12px var(--mono);color:var(--acc);margin:14px 0 6px;letter-spacing:.06em;text-transform:uppercase}
+.keep p{font-size:15px;color:var(--soft-night);line-height:1.5}
+@media (max-width:1000px){.keep{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.keep{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide night" id="trust">
+  <p class="kick"><span>Earn trust · Deliver results</span></p>
+  <h2 class="sq">The next contract is earned through the first</h2>
+  <p class="lead">Long-term relationships come from reliable delivery and results the client can see.</p>
+  <div class="keep">
+    <div><b>20+</b><em>Engagements owned</em><p>Advertising and content projects for government agencies and brands, 2024 – 2026.</p></div>
+    <div><b>DAPA</b><em>Account expansion</em><p>An additional content production contract, after a year of channel growth and monthly reporting.</p></div>
+    <div><b>KEIT</b><em>Annual renewal</em><p>The Local Heroes YouTube Shorts campaign, renewed for another year.</p></div>
+    <div><b>2026</b><em>Special Award</em><p>Channel A Special Award (Individual), for delivering competitively awarded projects.</p></div>
+  </div>
+</section>
+
+<!-- 11 global -->
+<style>
+.asean{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(26px,4vh,40px)}
+.asean .frame{aspect-ratio:16/9}
+.asean h3{margin:14px 0 6px;font-size:17px;font-weight:700;letter-spacing:-.01em}
+.asean p{font-size:15px;color:var(--ink2);line-height:1.5}
+@media (max-width:760px){.asean{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide" id="global">
+  <p class="kick"><span>Global communication · ASEAN-Korea Centre</span><span>2024 – 2026</span></p>
+  <h2 class="sq">Working with an international client, in English</h2>
+  <div class="asean">
+    <div><div class="frame"><img src="../img/asean-data.jpg" alt="Data graphic: US$204 billion in annual Korea–ASEAN trade" loading="lazy"></div><h3>Business communication in English</h3><p>Led English-language communication with the Centre, including an on-location production trip to Indonesia.</p></div>
+    <div><div class="frame"><img src="../img/asean-s5.jpg" alt="Actor Ryu Seung-ryong on the Korea-ASEAN Olle trail" loading="lazy"></div><h3>Season 5 · producer</h3><p>Experiential web entertainment following actor Ryu Seung-ryong on Jeju’s Korea-ASEAN Olle trail.</p></div>
+    <div><div class="frame"><img src="../img/asean-s7.jpg" alt="Dr. Kim Ji-yoon presenting" loading="lazy"></div><h3>Season 7 · lead producer</h3><p>Dr. Kim Ji-yoon’s Hey ASEAN, an explainer on ASEAN’s weight: 680 million people, about US$204B in annual trade with Korea.</p></div>
+  </div>
+</section>
+
+<!-- 12 AI workflow -->
+<style>
+.ai{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:center}
+.ai .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px;margin-top:clamp(20px,3vh,32px)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(22px,3.5vh,32px)}
+.tools span{font:500 12.5px var(--mono);border:1px solid #35505A;border-radius:999px;padding:6px 12px;color:var(--soft-night)}
+.ai .frames{display:grid;gap:10px}
+.ai .frames .frame{aspect-ratio:16/9;max-height:30vh}
+@media (max-width:900px){.ai{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.ai .steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide night" id="ai">
+  <p class="kick"><span>AI-enabled productivity</span><span>Invent and simplify</span></p>
+  <div class="ai">
+    <div>
+      <h2 class="sq">AI built into the workflow, not bolted on</h2>
+      <p class="lead">I use generative AI at every stage of an engagement to move from question to decision faster.</p>
+      <div class="steps">
+        <div><h3><span>01</span>Research</h3><p>Scan markets, audiences and references before a proposal.</p></div>
+        <div><h3><span>02</span>Planning &amp; proposals</h3><p>Draft structures and options quickly, then refine them against the client’s goals.</p></div>
+        <div><h3><span>03</span>Rapid prototyping</h3><p>Show a visual direction before anything is shot or bought.</p></div>
+        <div><h3><span>04</span>Production</h3><p>From an AI short film selected for BIFAN 2025 to New Year media art on LUUX; this site, too, was built with AI-assisted coding.</p></div>
+      </div>
+      <div class="tools" aria-label="AI tools"><span>Claude</span><span>ChatGPT</span><span>Gemini</span><span>ComfyUI</span><span>Midjourney</span><span>Higgsfield</span><span>Runway</span><span>Kling</span><span>TouchDesigner</span></div>
+    </div>
+    <div class="frames">
+      <div class="frame"><img src="../img/ai-film.jpg" alt="Still from the generative AI short film The Weather in Seoul Is Clear Today" loading="lazy"></div>
+      <div class="frame"><img src="../img/luux-2026.jpg" alt="2026 countdown media art on LUUX" loading="lazy"></div>
+      <p class="cap">The Weather in Seoul Is Clear Today, BIFAN 2025 XR Special Exhibition · 2026 New Year countdown on LUUX</p>
+    </div>
+  </div>
+</section>
+
+<!-- 13 about -->
+<style>
+.about .split{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}
+.bg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,60px);margin-top:clamp(22px,4vh,36px)}
+.bg div{padding:16px 0;border-top:1px solid var(--rule)}
+.bg h3{margin:0 0 6px;font-size:16.5px;font-weight:700}
+.bg h3 i{font:normal 500 12.5px var(--mono);color:var(--muted);margin-left:8px}
+.bg p{font-size:15px;color:var(--ink2);line-height:1.5}
+.reel{display:block;position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;text-decoration:none;background:#000;width:100%}
+.reel img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.reel:hover img{transform:scale(1.02)}
+.reel .play{position:absolute;left:clamp(14px,2.4vw,26px);bottom:clamp(14px,2.4vw,26px);display:inline-flex;align-items:center;gap:12px;background:var(--acc);color:var(--acc-fg);font:600 15px var(--sans);padding:13px 20px 13px 17px;border-radius:999px;min-height:46px}
+.reel .play::before{content:"";width:0;height:0;border-left:12px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.reel:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
+.url{font:500 13px var(--mono);color:var(--muted);margin-top:12px;overflow-wrap:anywhere}
+@media (max-width:760px){.bg,.about .split{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide soft about" id="about">
+  <p class="kick"><span>About · Background</span></p>
+  <div class="split">
+    <div>
+      <h2 class="sq">Film school taught me to bring specialists together</h2>
+      <p class="lead">A film comes together only when cinematographers, production designers, editors and sound designers work toward one vision. I bring the same habit to client work: understand each specialist, connect their expertise, and keep everyone pointed at the client’s goal.</p>
+      <div class="bg">
+        <div><h3>K’ARTS, B.F.A. in Filmmaking<i>Feb 2025</i></h3><p>Korea National University of Arts, School of Film, TV &amp; Multimedia. GPA 3.9/4.3.</p></div>
+        <div><h3>Intern to Creative Director<i>2024</i></h3><p>Joined Channel A as an intern in September 2024; hired as a Creative Director in December 2024.</p></div>
+        <div><h3>DEEP DIVE instructor<i>2026</i></h3><p>Designed and delivered a 50-minute training for new creative directors across Dong-A Media Group.</p></div>
+        <div><h3>Languages</h3><p>Korean (native); English (professional working proficiency; lived in the U.S. for one year).</p></div>
+      </div>
+    </div>
+    <div>
+      <a class="reel" href="https://youtu.be/p7w5j0WLxqg" target="_blank" rel="noopener"><img src="../img/showreel.jpg" alt="Showreel title card on a cassette recorder" loading="lazy"><span class="play">Play showreel</span></a>
+      <p class="url">2026 Portfolio Showreel · youtu.be/p7w5j0WLxqg</p>
+    </div>
+  </div>
+</section>
+
+<!-- 14 contact -->
+<style>
+.contact{background:var(--night) url("../img/sky.jpg") center/cover no-repeat;color:#F2F8F8;--acc:#85CED1;--acc-fg:#10222A}
+.contact::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,34,42,.92),rgba(16,34,42,.5))}
+.contact>*{position:relative}
+.contact .kick{color:var(--soft-night)}
+.mail{align-self:flex-start;display:inline-block;margin-top:30px;font-size:clamp(1.2rem,2.2vw,1.8rem);font-weight:650;letter-spacing:-.02em;text-decoration:none;border-bottom:2px solid var(--acc);padding-bottom:4px;overflow-wrap:anywhere}
+.ctas{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;border:1px solid rgba(232,241,241,.55);text-decoration:none;font-size:15px;font-weight:600}
+.btn.main{background:var(--acc);border-color:var(--acc);color:var(--acc-fg)}
+.btn:hover{border-color:#fff}
+.btn:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.contact .where{margin-top:18px;font-size:14.5px;color:var(--soft-night)}
+</style>
+<section class="slide contact" id="contact">
+  <p class="kick"><span>Contact &amp; resume</span></p>
+  <h2 class="display sq">Your clients’ growth, owned end to end</h2>
+  <a class="mail" href="mailto:hankyum.film@gmail.com">hankyum.film@gmail.com</a>
+  <div class="ctas">
+    <a class="btn main" href="Hankyum_Jeong_Resume.pdf" download>Download resume (PDF)</a>
+    <a class="btn" href="https://youtu.be/p7w5j0WLxqg" target="_blank" rel="noopener">Showreel on YouTube</a>
+  </div>
+  <p class="where">Seoul, South Korea</p>
+</section>
+
+</main>
+
+<style>
+.hud{position:fixed;left:var(--gut);right:var(--gut);bottom:18px;z-index:8;display:flex;align-items:center;justify-content:space-between;gap:12px;font:500 12.5px var(--mono);color:var(--muted);pointer-events:none;transition:color .4s}
+.hud.dark{color:var(--dim-night);--acc:#85CED1}
+.hud .btns{display:flex;gap:6px;pointer-events:auto}
+.hud button{width:44px;height:44px;border-radius:50%;border:1px solid currentColor;background:var(--paper);color:inherit;font:500 16px var(--mono);cursor:pointer;display:grid;place-items:center}
+.hud.dark button{background:var(--night)}
+.hud button:hover{color:var(--acc)}
+.hud button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.hud .hint{opacity:.8}
+@media (max-height:780px){.hud .hint{display:none}.hud>span:first-child{background:var(--paper);color:var(--muted);padding:5px 12px;border-radius:999px;border:1px solid var(--rule)}}
+@media (max-width:600px){.hud .hint,.hud .btns{display:none}.hud{bottom:12px}.hud>span:first-child{background:var(--paper);color:var(--muted);padding:5px 12px;border-radius:999px;border:1px solid var(--rule)}}
+</style>
+<div class="hud" id="hud">
+  <span><span id="cur">01</span> / <span id="tot">14</span></span>
+  <span class="hint">scroll or ↑↓ · top menu jumps to any section</span>
+  <span class="btns"><button type="button" id="prev" aria-label="Previous section">↑</button><button type="button" id="next" aria-label="Next section">↓</button><button type="button" id="top" aria-label="Back to top">⤒</button></span>
+</div>
+
+<script>
+{
+  const deck = document.getElementById('deck');
+  const slides = [...deck.querySelectorAll('.slide')];
+  const cur = document.getElementById('cur');
+  const hud = document.getElementById('hud');
+  const nav = document.getElementById('nav');
+  const bar = document.getElementById('bar');
+  const navLinks = [...nav.querySelectorAll('.links a[data-go]')];
+  const groups = { overview: 'overview', strengths: 'overview', fit: 'fit', process: 'fit', dapa: 'dapa', data: 'dapa', luux: 'dapa', mg: 'dapa', accounts: 'dapa', trust: 'dapa', global: 'dapa', ai: 'ai', about: 'about', contact: 'about' };
+  const pad = n => String(n).padStart(2, '0');
+  document.getElementById('tot').textContent = pad(slides.length);
+  document.documentElement.classList.add('js');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let idx = 0;
+  let ready = false;
+  const setActive = i => {
+    idx = i;
+    const s = slides[i];
+    slides.forEach((x, k) => x.classList.toggle('on', k === i));
+    cur.textContent = pad(i + 1);
+    bar.style.width = ((i + 1) / slides.length * 100) + '%';
+    const dark = s.classList.contains('night') || s.classList.contains('contact');
+    hud.classList.toggle('dark', dark);
+    nav.classList.toggle('dark', dark);
+    const g = groups[s.id];
+    navLinks.forEach(a => a.classList.toggle('cur', a.dataset.go === g));
+    if (ready) {
+      try { history.replaceState(null, '', i === 0 ? location.pathname : '#' + s.id); } catch (e) { /* history not available */ }
+    }
+  };
+  setActive(0);
+  const watcher = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) setActive(slides.indexOf(e.target)); });
+  }, { root: deck, rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+  slides.forEach(s => watcher.observe(s));
+  const go = i => {
+    const t = Math.max(0, Math.min(slides.length - 1, i));
+    slides[t].scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  };
+  const startId = decodeURIComponent(location.hash.slice(1));
+  const start = slides.findIndex(s => s.id === startId);
+  if (start > 0) slides[start].scrollIntoView({ behavior: 'auto', block: 'start' });
+  setTimeout(() => { ready = true; }, 600);
+  nav.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', e => {
+    const t = slides.findIndex(s => s.id === a.dataset.go);
+    if (t < 0) return;
+    e.preventDefault();
+    go(t);
+  }));
+  document.getElementById('prev').addEventListener('click', () => go(idx - 1));
+  document.getElementById('next').addEventListener('click', () => go(idx + 1));
+  document.getElementById('top').addEventListener('click', () => go(0));
+  document.addEventListener('keydown', e => {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    const tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    const k = e.key;
+    if (k === 'ArrowDown' || k === 'PageDown' || (k === ' ' && !e.shiftKey)) { e.preventDefault(); go(idx + 1); }
+    else if (k === 'ArrowUp' || k === 'PageUp' || (k === ' ' && e.shiftKey)) { e.preventDefault(); go(idx - 1); }
+    else if (k === 'Home') { e.preventDefault(); go(0); }
+    else if (k === 'End') { e.preventDefault(); go(slides.length - 1); }
+  });
+}
+</script>
+</body>
+</html>
