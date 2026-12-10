@@ -97,9 +97,10 @@ p{margin:0}
 .cover .lead{margin-top:22px}
 .cover .role{margin-top:26px;font-size:clamp(1rem,1.3vw,1.15rem);color:var(--ink2);line-height:1.6}
 .cover .role b{font-weight:650;color:var(--ink)}
-.mini{display:flex;flex-wrap:wrap;gap:14px 26px;margin-top:28px;padding-top:18px;border-top:1px solid var(--rule)}
+.mini{display:grid;grid-template-columns:repeat(4,max-content);gap:14px 24px;margin-top:28px;padding-top:18px;border-top:1px solid var(--rule)}
 .mini b{display:block;font-size:clamp(1.6rem,2.4vw,2.2rem);font-weight:780;letter-spacing:-.05em;line-height:1}
-.mini span{font-size:13px;color:var(--muted)}
+.mini span{display:block;font-size:13px;color:var(--muted);max-width:14ch;line-height:1.35;margin-top:4px}
+@media (max-width:560px){.mini{grid-template-columns:repeat(2,max-content)}}
 .grid4{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .grid4 .frame{aspect-ratio:3/2}
 </style>
@@ -114,7 +115,7 @@ p{margin:0}
         <div><b>20+</b><span>engagements owned end to end</span></div>
         <div><b>+43%</b><span>audience growth (DAPA)</span></div>
         <div><b>2</b><span>follow-on contracts</span></div>
-        <div><b>5</b><span>client sectors</span></div>
+        <div><b>−90%</b><span>proposal &amp; report time (AI)</span></div>
       </div>
     </div>
     <div>
@@ -148,7 +149,7 @@ p{margin:0}
     <div><i>02</i><b>End-to-end ownership</b><p>Research, planning, negotiation, contracts, execution, reporting and settlement, for every engagement.</p></div>
     <div><i>03</i><b>Market &amp; trend intelligence</b><p>Cultural, consumer and technology trends applied to clients in finance, defense, public institutions, media and international relations.</p></div>
     <div><i>04</i><b>Multidisciplinary collaboration</b><p>Directors, cinematographers, editors, sound designers, creators, talent and clients, brought together around one goal.</p></div>
-    <div><i>05</i><b>AI-enabled productivity</b><p>Generative AI built into research, planning, proposals, prototyping and production, so decisions come faster.</p></div>
+    <div><i>05</i><b>AI-enabled productivity</b><p>Modular AI workflows for proposals and reports cut writing time by 90%; AI also runs through research, prototyping and production.</p></div>
   </div>
 </section>
 
@@ -174,7 +175,7 @@ p{margin:0}
     <div><b>Grow the account and exceed goals</b><span>DAPA subscribers +43% (about 70,000 to over 100,000); an additional DAPA contract and an annual KEIT renewal.</span><em>Deliver Results · Earn Trust</em></div>
     <div><b>Work with cross-functional teams</b><span>Clients, creators, talent, production crews and media sales on every engagement; film school, where every project is cross-functional.</span><em>Earn Trust</em></div>
     <div><b>Category knowledge and market trends</b><span>Strategies for finance, defense, public institutions, media and international clients, informed by cultural, consumer and technology trends.</span><em>Learn and Be Curious</em></div>
-    <div><b>Use AI tools in daily work</b><span>Generative AI in research, strategic planning, proposals, rapid prototyping and production.</span><em>Invent and Simplify</em></div>
+    <div><b>Use AI tools in daily work</b><span>Turned existing proposal and report formats into modular generative AI workflows, cutting writing time by 90%; AI also used in research, prototyping and production.</span><em>Invent and Simplify</em></div>
     <div><b>Fluent Korean and English</b><span>Korean native; English at professional working proficiency. Led English communication with the ASEAN-Korea Centre, including a shoot in Indonesia.</span><em>Earn Trust</em></div>
   </div>
 </section>
@@ -394,25 +395,30 @@ p{margin:0}
 <!-- 12 AI workflow -->
 <style>
 .ai{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:center}
-.ai .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px;margin-top:clamp(20px,3vh,32px)}
-.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(22px,3.5vh,32px)}
+.ai .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px;margin-top:clamp(16px,2.5vh,26px)}
+.ai .steps p{font-size:14.5px}
+.big{display:flex;align-items:baseline;gap:14px;margin:0 0 12px}
+.big b{font-size:clamp(2.6rem,4.6vw,4.2rem);font-weight:780;letter-spacing:-.06em;line-height:.95;color:var(--acc)}
+.big span{font-size:15px;color:var(--soft-night);max-width:16ch;line-height:1.35}
+.tools{display:flex;flex-wrap:wrap;gap:7px;margin-top:clamp(16px,2.5vh,24px)}
 .tools span{font:500 12.5px var(--mono);border:1px solid #35505A;border-radius:999px;padding:6px 12px;color:var(--soft-night)}
 .ai .frames{display:grid;gap:10px}
 .ai .frames .frame{aspect-ratio:16/9;max-height:30vh}
 @media (max-width:900px){.ai{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:520px){.ai .steps{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="slide night" id="ai">
+<section class="slide night" id="ai" style="padding-top:calc(var(--nav) + clamp(24px,4vh,48px))">
   <p class="kick"><span>AI-enabled productivity</span><span>Invent and simplify</span></p>
   <div class="ai">
     <div>
       <h2 class="sq">AI built into the workflow, not bolted on</h2>
-      <p class="lead">I use generative AI at every stage of an engagement to move from question to decision faster.</p>
+      <div class="big"><b>90%</b><span>less time writing proposals and reports</span></div>
+      <p class="lead">I rebuilt our proposal and report formats as modular generative AI workflows that flex for irregular client requests.</p>
       <div class="steps">
-        <div><h3><span>01</span>Research</h3><p>Scan markets, audiences and references before a proposal.</p></div>
-        <div><h3><span>02</span>Planning &amp; proposals</h3><p>Draft structures and options quickly, then refine them against the client’s goals.</p></div>
+        <div><h3><span>01</span>Research &amp; targeting</h3><p>Data analysis for audience targeting, attached as reference to every plan.</p></div>
+        <div><h3><span>02</span>Proposals &amp; reports</h3><p>Reusable modules built from past formats, so writing time is down 90%.</p></div>
         <div><h3><span>03</span>Rapid prototyping</h3><p>Show a visual direction before anything is shot or bought.</p></div>
-        <div><h3><span>04</span>Production</h3><p>From an AI short film selected for BIFAN 2025 to New Year media art on LUUX; this site, too, was built with AI-assisted coding.</p></div>
+        <div><h3><span>04</span>Production</h3><p>An AI short film selected for BIFAN 2025, New Year media art on LUUX, and this site, built with AI-assisted coding.</p></div>
       </div>
       <div class="tools" aria-label="AI tools"><span>Claude</span><span>ChatGPT</span><span>Gemini</span><span>ComfyUI</span><span>Midjourney</span><span>Higgsfield</span><span>Runway</span><span>Kling</span><span>TouchDesigner</span></div>
     </div>
