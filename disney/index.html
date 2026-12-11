@@ -83,6 +83,7 @@ p{margin:0}
   <nav class="links" aria-label="Sections">
     <a href="#overview" data-go="overview">Overview</a>
     <a href="#reeds" data-go="reeds">Film</a>
+    <a href="#p1" data-go="p1">Programming</a>
     <a href="#fit" data-go="fit">Role Fit</a>
     <a class="cs" href="#dapa" data-go="dapa">Case Studies</a>
     <a href="#ai" data-go="ai">AI Workflow</a>
@@ -181,6 +182,272 @@ p{margin:0}
     <div><i>Music director</i><b>Score</b><p>Music shaped together to carry the film’s emotional arc.</p></div>
   </div>
   <p class="carry"><em>At work</em><span>The same skill: one release, aligned across programming, marketing, creative and global teams, with every specialist working from the same story.</span></p>
+</section>
+
+<!-- P1 philosophy: the most personal -->
+<style>
+.p1 .split{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.quote{font-size:clamp(2.2rem,4.6vw,4.6rem);font-weight:770;letter-spacing:-.045em;line-height:1.03;margin:0;max-width:15ch;text-wrap:balance}
+.attr{margin-top:18px;font:500 12.5px/1.5 var(--mono);color:var(--muted);max-width:52ch}
+.p1 .lead{margin-top:clamp(18px,3vh,28px)}
+.p1 .frame{aspect-ratio:3.098/1}
+.p1 .frame+.frame{aspect-ratio:2.516/1;margin-top:8px}
+</style>
+<section class="slide p1" id="p1">
+  <p class="kick"><b>01</b><span>Programming philosophy</span><span>Film</span></p>
+  <div class="split">
+    <div>
+      <h2 class="quote sq">The most personal is the most creative</h2>
+      <p class="attr">Martin Scorsese’s words, quoted by Bong Joon-ho as he accepted the Oscar for Best Director, 2020</p>
+      <p class="lead">Reeds began with something personal, and it found its audience at festivals. Specific stories travel when the feeling underneath is universal. That is the lens I bring to programming: look past the genre label to the feeling a story leaves behind.</p>
+    </div>
+    <div>
+      <div class="frame"><img src="../img/reeds-close1.jpg" alt="Still from Reeds: the lead in profile by a window" loading="lazy"></div>
+      <div class="frame"><img src="../img/reeds-busstop.jpg" alt="Still from Reeds: a bus stop at dusk" loading="lazy"></div>
+      <p class="cap">Reeds: A Perennial Grass (2026), writer-director</p>
+    </div>
+  </div>
+</section>
+
+<!-- P2 wonder has no age -->
+<style>
+.imgbg{background:#0A0B0B center/cover no-repeat;color:#F2F6F6;--acc:#85CED1;--acc-fg:#0A0B0B;--rule:rgba(242,246,246,.2)}
+.imgbg::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,12,16,.9) 0%,rgba(6,12,16,.72) 42%,rgba(6,12,16,.12) 100%)}
+.imgbg>*{position:relative}
+.imgbg .kick{color:#A9BDC0}
+.imgbg .lead{color:#D6E2E3;max-width:46ch}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(20px,3vh,28px)}
+.brands span{font:500 12.5px var(--mono);border:1px solid rgba(242,246,246,.35);border-radius:999px;padding:6px 12px}
+.means{margin-top:clamp(20px,3.5vh,32px);max-width:560px;border-left:2px solid var(--acc);padding:4px 0 4px 16px}
+.means em{display:block;font:normal 500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.means span{font-size:15.5px;line-height:1.55;color:#E6EEEF}
+</style>
+<section class="slide film imgbg" id="p2" style="background-image:url('img/wonder.jpg')">
+  <p class="kick"><b>02</b><span>Disney’s brand identity</span></p>
+  <h2 class="display sq" style="max-width:12ch">Wonder has no age</h2>
+  <p class="lead" style="margin-top:22px">Disney stories are made for children and kept by adults. The same film reads differently at eight and at thirty-eight, and that is why a household can share one screen.</p>
+  <div class="brands" aria-label="Brands on Disney+"><span>Disney</span><span>Pixar</span><span>Marvel</span><span>Star Wars</span><span>National Geographic</span></div>
+  <p class="means"><em>For programming</em><span>Program for the whole household, and for the adult who still wants to be amazed.</span></p>
+</section>
+
+<!-- P3 universal emotions -->
+<style>
+.p3 .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:end}
+.p3 .frame{aspect-ratio:16/9;max-height:30vh}
+.pair2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(20px,3.5vh,32px)}
+.pair2 article{border:1px solid #2E4952;border-radius:10px;padding:18px 20px}
+.pair2 h3{margin:0;font-size:clamp(1.3rem,2vw,1.7rem);font-weight:750;letter-spacing:-.02em}
+.pair2 h3 small{display:block;font:500 12px var(--mono);color:var(--dim-night);letter-spacing:0;margin-top:4px}
+.pair2 dl{margin:14px 0 0;display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr);gap:8px 14px}
+.pair2 dt{font:500 11.5px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--acc)}
+.pair2 dd{margin:0;font-size:14.5px;line-height:1.5;color:var(--soft-night)}
+.p3 .insight{margin-top:clamp(18px,3vh,26px);font-size:clamp(1.05rem,1.5vw,1.3rem);font-weight:650;color:var(--on-night)}
+.p3 .insight em{font-style:normal;color:var(--acc)}
+@media (max-width:820px){.p3 .top,.pair2{grid-template-columns:minmax(0,1fr)}.pair2 dl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide night p3" id="p3" style="padding-top:calc(var(--nav) + clamp(24px,4vh,48px))">
+  <p class="kick"><b>03</b><span>Genre analysis</span><span>Soul · Moving</span></p>
+  <div class="top">
+    <h2 class="sq" style="margin:0">Universal emotions. Extraordinary worlds</h2>
+    <div class="frame"><img src="img/worlds.jpg" alt="Illustration: light rising from a woman’s hands at a city bus stop at night" loading="lazy"></div>
+  </div>
+  <div class="pair2">
+    <article><h3>Soul<small>Pixar · 2020 · animated feature</small></h3>
+      <dl><dt>Extraordinary world</dt><dd>The places a soul passes through before and beyond life.</dd>
+          <dt>Universal emotion</dt><dd>What makes a life worth living.</dd>
+          <dt>Why it travels</dt><dd>A child can follow the adventure; an adult hears the question.</dd></dl></article>
+    <article><h3>Moving<small>Disney+ Korean original · 2023 · 20 episodes</small></h3>
+      <dl><dt>Extraordinary world</dt><dd>Teenagers and parents hiding superpowers, from Kang Full’s webtoon.</dd>
+          <dt>Universal emotion</dt><dd>Parents protecting their children.</dd>
+          <dt>Why it travels</dt><dd>Most-watched Korean original on Disney+ globally and Hulu in the U.S. after seven days.</dd></dl></article>
+  </div>
+  <p class="insight">Genre is the wrapper. <em>Emotion is what audiences come back for.</em></p>
+</section>
+
+<!-- P4 latent taste -->
+<style>
+.p4 .split{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}
+.p4 .frame{aspect-ratio:16/9}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:clamp(18px,3vh,26px)}
+.facts div{background:var(--paper2);border-radius:10px;padding:14px 16px}
+.facts b{display:block;font-size:clamp(1.4rem,2.2vw,1.9rem);font-weight:780;letter-spacing:-.04em;line-height:1.05}
+.facts span{display:block;font-size:13.5px;line-height:1.45;color:var(--ink2);margin-top:6px}
+.hyp{margin:clamp(16px,2.5vh,22px) 0 0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.hyp li{display:grid;grid-template-columns:2.2rem minmax(0,1fr);gap:8px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15px;line-height:1.45;color:var(--ink2)}
+.hyp li i{font:normal 500 12px var(--mono);color:var(--acc)}
+.hyp li b{color:var(--ink);font-weight:650}
+@media (max-width:760px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide p4" id="p4">
+  <p class="kick"><b>04</b><span>Korean audiences &amp; latent taste</span></p>
+  <div class="split">
+    <div>
+      <h2 class="sq">Audiences don’t always know what they will love next</h2>
+      <p class="lead">Recommendations learn from what we have already watched. Programming can do the other half: open the door to a next favourite that sits outside the usual genre.</p>
+      <ul class="hyp" aria-label="Hypotheses to test">
+        <li><i>H1</i><span><b>Emotion first.</b> K-drama viewers will try Pixar and Marvel titles framed by the feeling they share with Korean series.</span></li>
+        <li><i>H2</i><span><b>Comfort viewing.</b> Adults return to animation when it is presented as comfort, not as kids’ content.</span></li>
+        <li><i>H3</i><span><b>Curiosity habit.</b> Short documentary picks can become a weekday habit between longer series.</span></li>
+      </ul>
+    </div>
+    <div>
+      <div class="frame"><img src="img/discover.jpg" alt="Illustration: a viewer on a sofa surrounded by floating glowing screens" loading="lazy"></div>
+      <div class="facts">
+        <div><b>Moving</b><span>Blended espionage, sci-fi and superhero action with family drama, and became Disney+’s most-watched Korean original.</span></div>
+        <div><b>9 of 15</b><span>of Disney+’s best-performing international originals in 2023 were Korean productions.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- P5a curation concept screen -->
+<style>
+.p5 .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:end}
+.mock{margin-top:clamp(16px,2.5vh,24px);background:linear-gradient(180deg,#0B1424,#0E1B2E);border-radius:16px;padding:16px 18px 14px;color:#EEF3F8;box-shadow:0 24px 60px -30px rgba(0,0,0,.6)}
+.mock .bar2{display:flex;justify-content:space-between;align-items:center;font:500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#9FB2C8;margin-bottom:12px}
+.mock .bar2 b{color:#85CED1;font-weight:500}
+.coll{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:12px;margin-bottom:12px}
+.coll:last-of-type{margin-bottom:8px}
+.banner{position:relative;border-radius:10px;overflow:hidden;min-height:118px;background:#000}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+.banner div{position:absolute;left:0;right:0;bottom:0;padding:12px 12px 11px;background:linear-gradient(0deg,rgba(5,10,20,.92),rgba(5,10,20,0))}
+.banner b{display:block;font-size:16.5px;font-weight:750;letter-spacing:-.01em}
+.banner span{display:block;font-size:12px;line-height:1.35;color:#C9D6E4;margin-top:3px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.tile{border-radius:8px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;min-height:118px;border:1px solid rgba(255,255,255,.08)}
+.tile b{font-size:16px;font-weight:750;letter-spacing:-.01em}
+.tile span{font-size:12px;color:rgba(238,243,248,.82);margin-top:3px}
+.t1{background:linear-gradient(160deg,#1E5F74,#13324A)}.t2{background:linear-gradient(160deg,#6B3FA0,#2A1C4F)}.t3{background:linear-gradient(160deg,#9A4B2E,#3D1E1A)}.t4{background:linear-gradient(160deg,#B0823A,#4A2F18)}
+.t5{background:linear-gradient(160deg,#2F3B4F,#121A26)}.t6{background:linear-gradient(160deg,#7A2E3B,#2A121A)}.t7{background:linear-gradient(160deg,#2F6B4F,#122A20)}
+.mock .foot{font:400 11.5px/1.5 var(--mono);color:#8FA3B9}
+@media (max-width:900px){.p5 .head,.coll{grid-template-columns:minmax(0,1fr)}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="slide soft p5" id="p5" style="padding-top:calc(var(--nav) + clamp(20px,3.5vh,40px))">
+  <p class="kick"><b>05</b><span>Curating beyond genres</span><span>Independent concept</span></p>
+  <div class="head">
+    <h2 class="sq" style="margin:0">Curating Beyond Genres</h2>
+    <p class="lead">Connect titles by the feeling and curiosity they spark, not only by genre, so viewers find stories outside their usual shelf.</p>
+  </div>
+  <div class="mock" role="img" aria-label="Illustrative streaming home screen with two editorial collections">
+    <div class="bar2"><span>For Disney+ Korea · <b>Independent curation concept</b></span><span>Not an official screen</span></div>
+    <div class="coll">
+      <div class="banner"><img src="img/col-ordinary.jpg" alt=""><div><b>Beyond the Ordinary</b><span>Extraordinary worlds that reveal what makes us human.</span></div></div>
+      <div class="tiles"><div class="tile t1"><b>Soul</b><span>Meaning of life</span></div><div class="tile t2"><b>Inside Out</b><span>Understanding emotions</span></div><div class="tile t3"><b>Moving</b><span>Extraordinary love</span></div><div class="tile t4"><b>Coco</b><span>Memory and family</span></div></div>
+    </div>
+    <div class="coll">
+      <div class="banner"><img src="img/col-unknown.jpg" alt=""><div><b>The Beauty of the Unknown</b><span>For curious minds drawn to mystery, imagination and the unexplored.</span></div></div>
+      <div class="tiles"><div class="tile t6"><b>Revenant</b><span>Supernatural mystery</span></div><div class="tile t3"><b>Moving</b><span>Supernatural action</span></div><div class="tile t7"><b>Loki</b><span>Time and identity</span></div><div class="tile t5" aria-hidden="true" style="opacity:.45"><b>…</b><span>More to discover</span></div></div>
+    </div>
+    <p class="foot">Illustrative editorial collections. Titles shown as text; age-appropriate placement and regional availability would be checked.</p>
+  </div>
+</section>
+
+<!-- P5b strategy and validation -->
+<style>
+.colls{border-top:1px solid var(--rule);margin-top:clamp(14px,2.5vh,22px)}
+.colls div{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:20px;padding:10px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.colls b{font-weight:650;font-size:15.5px}
+.colls span{font-size:15px;color:var(--ink2);line-height:1.45}
+.loop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:clamp(18px,3vh,28px)}
+.loop div{background:var(--paper2);border-radius:10px;padding:14px 16px;position:relative}
+.loop div:last-child{background:var(--acc);color:#fff}
+.loop i{display:block;font:normal 500 11.5px var(--mono);color:var(--acc);margin-bottom:6px}
+.loop div:last-child i{color:#BFE6E8}
+.loop b{display:block;font-size:16px;font-weight:700;margin-bottom:4px}
+.loop span{font-size:13.5px;line-height:1.45;display:block}
+@media (max-width:900px){.loop{grid-template-columns:repeat(2,minmax(0,1fr))}.colls div{grid-template-columns:minmax(0,1fr);gap:3px}}
+</style>
+<section class="slide p5b" id="p5b">
+  <p class="kick"><b>05</b><span>Collection strategy &amp; data validation</span></p>
+  <h2 class="sq">A filmmaker’s hypothesis, tested with data</h2>
+  <div class="colls">
+    <div><b>Beyond the Ordinary</b><span>Worlds beyond the everyday that reveal the meaning of life.</span></div>
+    <div><b>The Beauty of the Unknown</b><span>Curiosity about mystery and the supernatural.</span></div>
+    <div><b>Stories That Grow With Us</b><span>Titles that land differently in childhood and in adulthood.</span></div>
+    <div><b>More Than Heroes</b><span>The human feelings behind superpowers and heroic acts.</span></div>
+    <div><b>A Little Wonder Every Day</b><span>Everyday inspiration and comfort.</span></div>
+  </div>
+  <div class="loop">
+    <div><i>01</i><b>Editorial insight</b><span>Film analysis and market trends reveal new links between titles.</span></div>
+    <div><i>02</i><b>Curated collections</b><span>Themed programming with editorial copy.</span></div>
+    <div><i>03</i><b>Audience discovery</b><span>Viewers find titles beyond their usual genres.</span></div>
+    <div><i>04</i><b>Data &amp; optimization</b><span>Collection click-through, play starts, cross-genre viewing, watch time and return visits feed the next edit.</span></div>
+  </div>
+</section>
+
+<!-- P6a DEEPSNEY hero -->
+<style>
+.deep{background:#06121A center/cover no-repeat}
+.deep::before{background:linear-gradient(90deg,rgba(4,12,18,.92) 0%,rgba(4,12,18,.7) 45%,rgba(4,12,18,.2) 100%)}
+.deep .logo{font-size:clamp(2.6rem,6vw,5.6rem);font-weight:800;letter-spacing:.32em;line-height:1;margin:0}
+.deep .tag{margin-top:16px;font-size:clamp(1.2rem,2vw,1.7rem);font-weight:650;color:#85CED1}
+.deep .lead{margin-top:10px}
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(20px,3.5vh,32px);max-width:1100px}
+.cats figure{margin:0;border-radius:10px;overflow:hidden;background:#000;position:relative;aspect-ratio:4/3.3}
+.cats img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9}
+.cats figcaption{position:absolute;left:0;right:0;bottom:0;padding:12px;background:linear-gradient(0deg,rgba(4,10,16,.92),rgba(4,10,16,0))}
+.cats b{display:block;font-size:15px;font-weight:750;letter-spacing:.08em}
+.cats span{display:block;font-size:12.5px;color:#C9D8DA;margin-top:2px}
+.disc{margin-top:14px;font:400 12px/1.5 var(--mono);color:#93AAAE}
+@media (max-width:900px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="slide film imgbg deep" id="p6" style="background-image:url('img/deepsney.jpg')">
+  <p class="kick"><b>06</b><span>An independent concept for Disney+ Korea</span></p>
+  <h2 class="logo">DEEPSNEY</h2>
+  <p class="tag">Stay curious. Go deeper.</p>
+  <p class="lead">A curated space for curious minds, personal stories and extraordinary discoveries.</p>
+  <div class="cats">
+    <figure><img src="img/deep-body.jpg" alt="A runner’s silhouette on a coastal path at dawn" loading="lazy"><figcaption><b>DEEP BODY</b><span>Health · Fitness · Human potential</span></figcaption></figure>
+    <figure><img src="img/deep-mind.jpg" alt="Neural pathways forming a spiral galaxy" loading="lazy"><figcaption><b>DEEP MIND</b><span>Science · Psychology · Knowledge</span></figcaption></figure>
+    <figure><img src="img/deep-talk.jpg" alt="Two armchairs and microphones under a spotlight" loading="lazy"><figcaption><b>DEEP TALK</b><span>Conversations · Experts · Creators</span></figcaption></figure>
+    <figure><img src="img/deep-film.jpg" alt="A projector beam in a small dark cinema" loading="lazy"><figcaption><b>DEEP FILM</b><span>Personal stories · Independent cinema · Short films</span></figcaption></figure>
+  </div>
+  <p class="disc">My own editorial concept for a portfolio, not an official Disney product or plan. Images: Midjourney.</p>
+</section>
+
+<!-- P6b DEEPSNEY plan -->
+<style>
+.p6b .split{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:start}
+.p6b .lead{max-width:50ch}
+.p6b .lead+.lead{margin-top:12px;font-size:clamp(.98rem,1.2vw,1.08rem)}
+.ctab{border-top:1px solid var(--rule)}
+.ctab div{display:grid;grid-template-columns:minmax(0,7.5rem) minmax(0,1fr) minmax(0,10rem);gap:14px;padding:9px 0;border-bottom:1px solid var(--rule);align-items:baseline;font-size:14.5px;line-height:1.4}
+.ctab .hd{font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:6px 0}
+.ctab b{font-weight:700;letter-spacing:.04em;font-size:13.5px}
+.ctab span{color:var(--ink2)}
+.ctab em{font-style:normal;color:var(--ink2)}
+.phases{display:grid;gap:10px;margin-top:clamp(16px,2.5vh,22px)}
+.phases div{display:grid;grid-template-columns:minmax(0,9rem) minmax(0,1fr);gap:14px;background:var(--paper2);border-radius:10px;padding:12px 14px;align-items:baseline}
+.phases b{font-size:15px;font-weight:700}
+.phases b i{display:block;font:normal 500 11.5px var(--mono);color:var(--acc)}
+.phases span{font-size:14px;line-height:1.45;color:var(--ink2)}
+.ref{margin-top:14px;font:400 12.5px/1.5 var(--mono);color:var(--muted)}
+@media (max-width:820px){.ctab div,.phases div{grid-template-columns:minmax(0,1fr);gap:2px}.ctab .hd{display:none}}
+</style>
+<section class="slide p6b" id="p6b" style="padding-top:calc(var(--nav) + clamp(20px,3.5vh,40px))">
+  <p class="kick"><b>06</b><span>DEEPSNEY · Intent &amp; rollout</span><span>Independent concept</span></p>
+  <div class="split">
+    <div>
+      <h2 class="sq">Growing older does not mean growing out of wonder</h2>
+      <p class="lead">As we grow, childhood curiosity evolves into a deeper interest in health, science, culture, personal growth and the world around us. DEEPSNEY is my independent editorial concept for extending Disney’s timeless sense of wonder into intellectual curiosity and personal discovery.</p>
+      <p class="lead">Rather than competing through content volume, DEEPSNEY would explore the value of depth, originality and meaningful discovery.</p>
+    </div>
+    <div>
+      <div class="ctab">
+        <div class="hd"><b>Category</b><span>Direction</span><em>Format</em></div>
+        <div><b>DEEP BODY</b><span>Movement, health and the human body</span><em>Documentaries, expert interviews</em></div>
+        <div><b>DEEP MIND</b><span>Psychology, science, philosophy and knowledge</span><em>Video essays, knowledge content</em></div>
+        <div><b>DEEP TALK</b><span>In-depth stories from experts and creators</span><em>Video podcasts</em></div>
+        <div><b>DEEP FILM</b><span>Personal, original cinematic perspectives</span><em>Short films, about 5–20 minutes</em></div>
+      </div>
+      <div class="phases">
+        <div><b><i>Phase 1</i>Curate</b><span>Re-program existing National Geographic, documentary and short-form titles under the four themes.</span></div>
+        <div><b><i>Phase 2</i>Validate</b><span>Measure collection click-through, watch time, completion rate and return visits.</span></div>
+        <div><b><i>Phase 3</i>Expand</b><span>Around proven themes, explore expert collaborations, video podcasts and independent short-film partnerships.</span></div>
+      </div>
+      <p class="ref">DEEP FILM takes its cue from Vimeo Staff Picks, a channel hand-picked daily by a curation team rather than an algorithm.</p>
+    </div>
+  </div>
 </section>
 
 <!-- 2 strengths -->
@@ -482,6 +749,21 @@ p{margin:0}
   <div class="tools" aria-label="AI tools"><span>Claude</span><span>ChatGPT</span><span>Gemini</span><span>ComfyUI</span><span>Midjourney</span><span>Higgsfield</span><span>Runway</span><span>Kling</span><span>TouchDesigner</span></div>
 </section>
 
+<!-- Closing: programming philosophy -->
+<style>
+.philo{justify-content:center}
+.philo .big{font-size:clamp(1.8rem,3.6vw,3.4rem);font-weight:740;letter-spacing:-.035em;line-height:1.12;max-width:26ch;margin:0;text-wrap:balance}
+.philo .big em{font-style:normal;color:var(--acc)}
+.philo .three{margin-top:clamp(24px,4vh,40px);font-size:clamp(1.05rem,1.5vw,1.3rem);color:#C9D1D2;line-height:1.6}
+.philo .sig{margin-top:clamp(20px,3.5vh,32px);font:700 14px/1 var(--sans);letter-spacing:.22em}
+</style>
+<section class="slide film philo" id="philosophy">
+  <p class="kick"><span>My programming philosophy</span></p>
+  <p class="big">The future of programming is not just about knowing what audiences love, but helping them discover <em>what they could love next</em>.</p>
+  <p class="three">A filmmaker’s intuition. A data-driven approach. An endless sense of wonder.</p>
+  <p class="sig">HANKYUM JEONG</p>
+</section>
+
 <!-- 13 about -->
 <style>
 .about .split{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}
@@ -574,7 +856,7 @@ p{margin:0}
   const nav = document.getElementById('nav');
   const bar = document.getElementById('bar');
   const navLinks = [...nav.querySelectorAll('.links a[data-go]')];
-  const groups = { overview: 'overview', reeds: 'reeds', strengths: 'reeds', fit: 'fit', process: 'fit', dapa: 'dapa', data: 'dapa', mg: 'dapa', creators: 'dapa', global: 'dapa', trends: 'dapa', ai: 'ai', about: 'about', contact: 'contact' };
+  const groups = { overview: 'overview', reeds: 'reeds', p1: 'p1', p2: 'p1', p3: 'p1', p4: 'p1', p5: 'p1', p5b: 'p1', p6: 'p1', p6b: 'p1', philosophy: 'p1', strengths: 'reeds', fit: 'fit', process: 'fit', dapa: 'dapa', data: 'dapa', mg: 'dapa', creators: 'dapa', global: 'dapa', trends: 'dapa', ai: 'ai', about: 'about', contact: 'contact' };
   const pad = n => String(n).padStart(2, '0');
   document.getElementById('tot').textContent = pad(slides.length);
   document.documentElement.classList.add('js');
