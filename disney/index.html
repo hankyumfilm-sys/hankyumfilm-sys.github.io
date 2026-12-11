@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hankyum Jeong – Filmmaker for Content Programming &amp; Growth Marketing</title>
+<meta name="description" content="Hankyum Jeong, filmmaker and Creative Director at Channel A. Storytelling, audience insight and performance creative for content programming and growth marketing.">
+<meta property="og:title" content="Hankyum Jeong – Seeing audiences through a filmmaker’s lens">
+<meta property="og:description" content="A filmmaker trained at K’ARTS, turning storytelling into content programming and audience growth.">
+<meta property="og:image" content="https://hankyumfilm-sys.github.io/img/reeds-busstop.jpg">
+<meta property="og:url" content="https://hankyumfilm-sys.github.io/disney/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Filmmaker-led version of the portfolio (content programming and growth marketing roles).
+   COLOUR Aqua Splash #85CED1 (Pantone 14-4812, Color of the Year 2027) as the page colour, #B3E1E3 for soft sections,
+          deep teal ink #10222A for night sections with Aqua Splash accents, #0B4A4E accent on light (contrast ≥ 5:1)
+   TYPE   Pretendard (heavy display) + JetBrains Mono for kickers and labels
+   LAYOUT full-screen sections with free scrolling, a fixed top nav, case studies in four blocks */
+:root{color-scheme:light;--paper:#85CED1;--paper2:#B3E1E3;--ink:#0E1A1C;--ink2:#1E3133;--muted:#2C4A4D;--rule:rgba(14,26,28,.22);--night:#10222A;--night2:#183039;--on-night:#E8F1F1;--soft-night:#C4D5D7;--dim-night:#93AAAE;--acc:#0B4A4E;--acc-fg:#fff;--gut:clamp(18px,6vw,110px);--nav:58px;--sans:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans);overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;height:var(--nav);z-index:10;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--gut);background:rgba(133,206,209,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule);transition:background .4s,color .4s,border-color .4s}
+.nav.dark{background:rgba(16,34,42,.9);color:var(--on-night);border-bottom-color:#24404A;--acc:#85CED1;--acc-fg:#10222A}
+.brand{font:700 14px/1 var(--sans);letter-spacing:.14em;text-decoration:none;white-space:nowrap}
+.links{display:flex;align-items:center;gap:clamp(14px,2.2vw,30px);font-size:14.5px}
+.links a{text-decoration:none;opacity:.78;padding:8px 0}
+.links a:hover,.links a.cur{opacity:1}
+.links a.cur{box-shadow:inset 0 -2px 0 var(--acc)}
+.links .cv{opacity:1;background:var(--acc);color:var(--acc-fg);border-radius:999px;padding:9px 16px;font-weight:600;box-shadow:none;white-space:nowrap}
+.links .cv:hover{filter:brightness(1.08)}
+.links a:focus-visible,.brand:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (max-width:820px){.links a:not(.cv):not(.cs){display:none}}
+@media (max-width:420px){.links .cs{display:none}}
+
+.bar{position:fixed;top:var(--nav);left:0;height:2px;width:0;background:var(--acc);z-index:11;transition:width .5s cubic-bezier(.16,1,.3,1)}
+.deck{height:100%;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y proximity;scroll-behavior:smooth;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.slide{position:relative;min-height:100vh;min-height:100dvh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding:calc(var(--nav) + clamp(36px,6vh,72px)) var(--gut) clamp(84px,12vh,120px);transition:opacity .7s cubic-bezier(.16,1,.3,1)}
+.js .slide{opacity:.6}
+.js .slide.on{opacity:1}
+.night{background:var(--night);color:var(--on-night);--acc:#85CED1;--acc-fg:#10222A;--rule:rgba(232,241,241,.16)}
+.soft{background:var(--paper2)}
+.kick{font:500 12.5px/1.4 var(--mono);color:var(--muted);margin:0 0 22px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.night .kick{color:var(--dim-night)}
+.kick b{color:var(--acc);font-weight:500}
+.display{font-size:clamp(2.4rem,5.2vw,5.2rem);font-weight:760;letter-spacing:-.045em;line-height:1.02;margin:0;max-width:17ch;text-wrap:balance}
+h2{font-size:clamp(1.7rem,3.2vw,3rem);font-weight:740;letter-spacing:-.035em;line-height:1.08;margin:0 0 18px;max-width:24ch;text-wrap:balance}
+.sq::after{content:"";display:inline-block;width:.16em;height:.16em;background:var(--acc);margin-left:.1em;vertical-align:baseline}
+.lead{font-size:clamp(1.05rem,1.45vw,1.28rem);line-height:1.6;color:var(--ink2);max-width:52ch;margin:0}
+.night .lead{color:var(--soft-night)}
+p{margin:0}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.frame{border-radius:6px;overflow:hidden;background:#000}
+.frame img{width:100%;height:100%;object-fit:cover}
+.cap{font:400 12.5px/1.45 var(--mono);color:var(--muted);margin-top:10px}
+.night .cap{color:var(--dim-night)}
+
+/* four-block case studies */
+.case{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px;margin-top:clamp(18px,3vh,30px)}
+.case.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.case div{border-top:2px solid var(--ink);padding-top:12px}
+.night .case div{border-top-color:#35505A}
+.case div:last-child{border-top-color:var(--acc)}
+.case h3{margin:0 0 6px;font:500 11.5px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+.case p{font-size:15px;line-height:1.5;color:var(--ink2)}
+.night .case p{color:var(--soft-night)}
+@media (max-width:760px){.split{grid-template-columns:minmax(0,1fr)}.case,.case.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="#overview" data-go="overview">HANKYUM JEONG</a>
+  <nav class="links" aria-label="Sections">
+    <a href="#overview" data-go="overview">Overview</a>
+    <a href="#reeds" data-go="reeds">Film</a>
+    <a href="#fit" data-go="fit">Role Fit</a>
+    <a class="cs" href="#dapa" data-go="dapa">Case Studies</a>
+    <a href="#ai" data-go="ai">AI Workflow</a>
+    <a href="#about" data-go="about">About</a>
+    <a class="cv" href="#contact" data-go="contact">Resumes</a>
+  </nav>
+</header>
+<div class="bar" id="bar"></div>
+<main class="deck" id="deck">
+
+<!-- 1 overview -->
+<style>
+.cover .lead{margin-top:22px}
+.cover .role{margin-top:26px;font-size:clamp(1rem,1.3vw,1.15rem);color:var(--ink2);line-height:1.6}
+.cover .role b{font-weight:650;color:var(--ink)}
+.mini{display:grid;grid-template-columns:repeat(4,max-content);gap:14px 24px;margin-top:28px;padding-top:18px;border-top:1px solid var(--rule)}
+.mini b{display:block;font-size:clamp(1.6rem,2.4vw,2.2rem);font-weight:780;letter-spacing:-.05em;line-height:1}
+.mini span{display:block;font-size:13px;color:var(--muted);max-width:14ch;line-height:1.35;margin-top:4px}
+@media (max-width:560px){.mini{grid-template-columns:repeat(2,max-content)}}
+.mosaic{display:grid;gap:8px}
+.mosaic .row{display:flex;gap:8px}
+.mosaic figure{margin:0;flex:var(--r) 1 0;aspect-ratio:var(--r);border-radius:6px;overflow:hidden;background:#000}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+</style>
+<section class="slide cover" id="overview">
+  <p class="kick"><span>Portfolio 2026</span><span>Filmmaker</span><span>Content programming &amp; growth marketing</span><span>Seoul, South Korea</span></p>
+  <div class="split">
+    <div>
+      <h1 class="display sq">Seeing audiences through a filmmaker’s lens</h1>
+      <p class="lead">A filmmaker trained at K’ARTS, now turning storytelling into content programming and audience growth across 20+ client engagements.</p>
+      <p class="role"><b>Hankyum Jeong</b><br>Writer-director of Reeds · Creative Director, Channel A (Dong-A Media Group)<br>Content Programming · Growth Marketing · Performance Creative</p>
+      <div class="mini">
+        <div><b>2</b><span>festival selections, 2025 – 26</span></div>
+        <div><b>20+</b><span>client engagements</span></div>
+        <div><b>+43%</b><span>audience growth (DAPA)</span></div>
+        <div><b>−90%</b><span>drafting time with AI</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="mosaic">
+        <div class="row">
+          <figure style="--r:2.516"><img src="../img/reeds-busstop.jpg" alt="Still from the short film Reeds: a woman waiting alone at a tiled bus stop at dusk"></figure>
+          <figure style="--r:1"><img src="../img/reeds-portrait.jpg" alt="Still from Reeds: close-up of the lead actor in a red scarf"></figure>
+        </div>
+        <div class="row">
+          <figure style="--r:1.798"><img src="../img/dapa-1.jpg" alt="DAPA 20th-anniversary creator collaboration thumbnail"></figure>
+          <figure style="--r:1.798"><img src="../img/dapa-2.jpg" alt="DAPA 16-second video ad thumbnail"></figure>
+        </div>
+        <div class="row">
+          <figure style="--r:1.777"><img src="../img/asean-s5.jpg" alt="Hey ASEAN season 5 thumbnail on the Korea-ASEAN Olle trail"></figure>
+          <figure style="--r:1.777"><img src="../img/asean-s7.jpg" alt="Hey ASEAN season 7 thumbnail with Dr. Kim Ji-yoon"></figure>
+        </div>
+      </div>
+      <p class="cap">Short film Reeds (2026, director) · DAPA video ads · ASEAN-Korea Centre web series</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2 Reeds: film as the core skill -->
+<style>
+.film{background:#0A0B0B;color:#F1F3F3;--acc:#85CED1;--acc-fg:#0A0B0B;--rule:rgba(241,243,243,.14)}
+.film .kick{color:#8E9A9B}
+.film .lead{color:#C9D1D2}
+.film .top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
+.film .top .lead{max-width:56ch;font-size:clamp(1rem,1.25vw,1.15rem)}
+.reel-strip{display:flex;gap:8px;margin-top:clamp(20px,3.5vh,32px)}
+.reel-strip figure{margin:0;flex:var(--r) 1 0;aspect-ratio:var(--r);overflow:hidden;border-radius:4px;background:#000}
+.reel-strip img{width:100%;height:100%;object-fit:cover}
+.crew{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:clamp(20px,3.5vh,32px);border-top:1px solid var(--rule)}
+.crew div{padding:16px 18px 0 0;margin-right:14px}
+.crew i{display:block;font:normal 500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.crew b{display:block;font-size:15.5px;font-weight:650;line-height:1.3;margin-bottom:6px}
+.crew p{font-size:14px;line-height:1.5;color:#AEB8B9}
+.carry{margin-top:clamp(20px,3.5vh,30px);display:flex;gap:14px;align-items:baseline;padding:14px 18px;border:1px solid rgba(133,206,209,.45);border-radius:10px;max-width:980px}
+.carry em{font:normal 500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--acc);white-space:nowrap}
+.carry span{font-size:15.5px;line-height:1.5;color:#E3E8E8}
+@media (max-width:1100px){.crew{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:20px}}
+@media (max-width:760px){.film .top{grid-template-columns:minmax(0,1fr)}.crew{grid-template-columns:minmax(0,1fr)}.reel-strip{flex-wrap:wrap}.reel-strip figure:first-child{flex-basis:100%}.carry{flex-direction:column;gap:6px}}
+</style>
+<section class="slide film" id="reeds">
+  <p class="kick"><span>Short film · Reeds: A Perennial Grass (2026)</span><span>Writer-director</span><span>Seongbuk Youth Film Festival, short competition</span></p>
+  <div class="top">
+    <h2 class="sq" style="margin:0">Where I learned to align every department</h2>
+    <p class="lead">A film works only when specialists who think in different languages (light, lens, colour, sound) agree on one vision. Throughout film school, and as writer-director of Reeds, I briefed every department, translated the story into their terms and made decisions with them.</p>
+  </div>
+  <div class="reel-strip">
+    <figure style="--r:3.098"><img src="../img/reeds-close1.jpg" alt="Still from Reeds: the lead in profile by a window" loading="lazy"></figure>
+    <figure style="--r:1"><img src="../img/reeds-portrait.jpg" alt="Still from Reeds: the lead actor in a red scarf" loading="lazy"></figure>
+    <figure style="--r:2.516"><img src="../img/reeds-busstop.jpg" alt="Still from Reeds: a bus stop at dusk" loading="lazy"></figure>
+  </div>
+  <div class="crew">
+    <div><i>Colourist</i><b>Colour grade</b><p>Built the palette around Pantone’s Color of the Year, asking which colours audiences respond to.</p></div>
+    <div><i>Cinematographer</i><b>Frame &amp; camera</b><p>Composition, lenses and cinema camera choices for how each shot should hold the character’s emotion.</p></div>
+    <div><i>Gaffer</i><b>Lighting</b><p>Lighting set-ups planned scene by scene around what the character feels.</p></div>
+    <div><i>Production designer</i><b>Set, props &amp; costume</b><p>A red scarf to bring warmth to the lead’s fair complexion on camera.</p></div>
+    <div><i>Music director</i><b>Score</b><p>Music shaped together to carry the film’s emotional arc.</p></div>
+  </div>
+  <p class="carry"><em>At work</em><span>The same skill: one release, aligned across programming, marketing, creative and global teams, with every specialist working from the same story.</span></p>
+</section>
+
+<!-- 2 strengths -->
+<style>
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:clamp(28px,5vh,48px);border-top:1px solid var(--rule)}
+.five div{padding:20px 20px 0 0;margin-right:18px}
+.five i{display:block;font:normal 500 11.5px var(--mono);color:var(--acc);margin-bottom:10px}
+.five b{display:block;font-size:17px;font-weight:700;letter-spacing:-.01em;line-height:1.25;margin-bottom:8px}
+.five p{font-size:14.5px;line-height:1.5;color:var(--ink2)}
+@media (max-width:1100px){.five{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:24px}}
+@media (max-width:700px){.five{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide" id="strengths">
+  <p class="kick"><span>Film as the core skill set</span></p>
+  <h2 class="sq">Five skills from the film set, used with audiences every day</h2>
+  <p class="lead">Film school is not a side note in my career; it is where I learned how audiences watch and how teams ship. At Channel A, the same craft drives content planning, creative and growth.</p>
+  <div class="five">
+    <div><i>01</i><b>Story sense</b><p>What makes an audience stop, watch and stay, applied to titles, hooks and series formats.</p></div>
+    <div><i>02</i><b>Visual craft</b><p>Composition, light and colour, now in thumbnails and short-form video ads.</p></div>
+    <div><i>03</i><b>Directing specialists</b><p>Colorist, cinematographer, gaffer and composer on set; creators, agencies and clients at work.</p></div>
+    <div><i>04</i><b>Schedules that ship</b><p>Shooting schedules taught release discipline: monthly content slates delivered on time.</p></div>
+    <div><i>05</i><b>Reading the audience</b><p>From festival screenings to YouTube Studio data: who watches, and how to reach who doesn’t.</p></div>
+  </div>
+</section>
+
+<!-- 4 role fit -->
+<style>
+.fit{border-top:1px solid var(--rule);margin-top:clamp(16px,2.5vh,24px)}
+.fit div{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr) minmax(0,8.5rem);gap:22px;padding:9px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.fit .hd{padding:8px 0;font:500 11.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim-night)}
+.fit b{font-weight:650;font-size:15px;line-height:1.35}
+.fit span{color:var(--soft-night);font-size:14.5px;line-height:1.45}
+.fit em{font:normal 500 11.5px/1.4 var(--mono);color:var(--acc);text-transform:uppercase;letter-spacing:.05em}
+.fit .hd b,.fit .hd span,.fit .hd em{font:inherit;color:inherit}
+@media (max-width:820px){.fit .hd{display:none}.fit div{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="slide night" id="fit" style="padding-top:calc(var(--nav) + clamp(24px,4vh,48px))">
+  <p class="kick"><span>Role fit</span><span>Specialist, Programming · Senior Growth Marketing Specialist</span></p>
+  <h2 class="sq">Two roles, one filmmaker’s skill set</h2>
+  <div class="fit">
+    <div class="hd"><b>The role asks for</b><span>Where I have done it</span><em>Role</em></div>
+    <div><b>Plan, build and publish content schedules</b><span>Monthly content slates and release schedules for DAPA’s YouTube channel; three MG series released through September 2026.</span><em>Programming</em></div>
+    <div><b>Audience, title and platform insights</b><span>YouTube Studio showed DAPA’s audience skewed to men aged 40–59; titles, messaging and thumbnails were retargeted to viewers in their 20s and 30s.</span><em>Both</em></div>
+    <div><b>Paid media creative, brief to delivery</b><span>Short-form video ads, including a 16-second spot, with TrueView campaigns run directly in Google Ads.</span><em>Growth</em></div>
+    <div><b>Copy, editorial and discovery</b><span>YouTube titles, descriptions and thumbnail copy written for search and discovery; next month’s publishing plan in every report.</span><em>Both</em></div>
+    <div><b>Accuracy, QA and localization</b><span>Reworked subtitles and sync for final cuts of the ASEAN-Korea Centre series; edited and subtitled 10+ ad videos.</span><em>Programming</em></div>
+    <div><b>Agencies, creators and partners</b><span>Co-produced a branded web drama with YouTube channel 180 Seconds; cast creators and influencers for DAPA and MG.</span><em>Growth</em></div>
+    <div><b>Cross-functional, matrixed teams</b><span>Clients, creators, crews and media sales on every engagement; monthly, quarterly and annual reporting to government clients.</span><em>Both</em></div>
+    <div><b>Korean and English</b><span>Korean native; English at professional working proficiency. Led English communication with the ASEAN-Korea Centre.</span><em>Both</em></div>
+  </div>
+</section>
+
+<!-- 5 brief to release -->
+<style>
+.flow{display:flex;flex-wrap:wrap;gap:0;margin:clamp(28px,5vh,48px) 0 clamp(22px,4vh,34px);border-top:1px solid var(--rule)}
+.flow div{flex:1 1 130px;padding:16px 16px 0 0;position:relative}
+.flow div::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--ink)}
+.flow div:last-child::before{background:var(--acc)}
+.flow b{display:block;font-size:16px;font-weight:650;margin-bottom:4px}
+.flow i{display:block;font:normal 500 11.5px var(--mono);color:var(--acc);margin-bottom:6px}
+.flow span{font-size:14px;color:var(--ink2);line-height:1.45;display:block}
+@media (max-width:760px){.flow div{flex-basis:45%;padding-bottom:16px}}
+</style>
+<section class="slide soft" id="process">
+  <p class="kick"><span>How I work</span><span>From brief to release</span></p>
+  <h2 class="sq">Run every release like a shoot</h2>
+  <div class="flow">
+    <div><i>01</i><b>Brief</b><span>Goal, audience and constraints, agreed up front</span></div>
+    <div><i>02</i><b>Plan</b><span>Content slate and release schedule</span></div>
+    <div><i>03</i><b>Produce</b><span>Video, thumbnails and copy with crews and creators</span></div>
+    <div><i>04</i><b>Publish</b><span>On schedule, checked for accuracy</span></div>
+    <div><i>05</i><b>Measure</b><span>YouTube Studio and Google Ads results</span></div>
+    <div><i>06</i><b>Optimize</b><span>Titles, thumbnails and next month’s plan</span></div>
+  </div>
+  <p class="lead">A film set runs on a call sheet. I bring the same discipline to content: a clear brief, a schedule everyone can see, and results that feed the next plan.</p>
+</section>
+
+<!-- 5 DAPA case -->
+<style>
+.grow{margin:6px 0 4px;display:grid;gap:10px;max-width:560px}
+.grow .row{display:grid;grid-template-columns:5em minmax(0,1fr) auto;gap:12px;align-items:center;font-size:14px;color:var(--ink2)}
+.grow .track{height:14px;background:var(--paper2);border-radius:2px;overflow:hidden}
+.grow .fill{height:100%;background:var(--ink)}
+.grow .row:last-child .fill{background:var(--acc)}
+.grow b{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink)}
+.pair{display:grid;gap:10px}
+.pair .frame{aspect-ratio:16/9;max-height:32vh}
+</style>
+<section class="slide" id="dapa">
+  <p class="kick"><b>Case study 01</b><span>Audience growth · Defense Acquisition Program Administration (DAPA)</span><span>2025 – 2026</span></p>
+  <div class="split">
+    <div>
+      <h2 class="sq">Finding the root cause of slow growth, then fixing it</h2>
+      <div class="grow" aria-label="Subscriber growth">
+        <div class="row"><span>Before</span><div class="track"><div class="fill" style="width:70%"></div></div><b>~70,000</b></div>
+        <div class="row"><span>Now</span><div class="track"><div class="fill" style="width:100%"></div></div><b>100,000+</b></div>
+      </div>
+      <div class="case">
+        <div><h3>Client challenge</h3><p>Defense acquisition is a hard subject, and the channel needed new viewers to keep growing.</p></div>
+        <div><h3>Root cause</h3><p>YouTube Studio showed the audience was concentrated among men aged 40–59, close to the military world. The way in was too narrow.</p></div>
+        <div><h3>Action</h3><p>Retargeted titles, messaging and thumbnails toward viewers in their 20s and 30s, drawing on general learnings from my campaigns for younger audiences; ran in-stream (TrueView) campaigns in Google Ads.</p></div>
+        <div><h3>Result</h3><p>Across the whole channel operation, subscribers grew from about 70,000 to over 100,000 (+43%), followed by an additional production contract.</p></div>
+      </div>
+    </div>
+    <div class="pair">
+      <div class="frame"><img src="../img/dapa-1.jpg" alt="DAPA 20th-anniversary creator collaboration thumbnail" loading="lazy"></div>
+      <div class="frame"><img src="../img/dapa-2.jpg" alt="DAPA 16-second video ad" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 data loop -->
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(28px,5vh,48px)}
+.steps div{padding:20px 22px 0 0;border-top:2px solid var(--ink);margin-right:16px}
+.night .steps div{border-top-color:#35505A}
+.steps div:last-child{border-top-color:var(--acc)}
+.steps h3{margin:0 0 8px;font-size:17px;font-weight:700;letter-spacing:-.01em}
+.steps h3 span{display:block;font:500 11.5px var(--mono);color:var(--acc);margin-bottom:6px}
+.steps p{font-size:15px;color:var(--ink2);line-height:1.5}
+.night .steps p{color:var(--soft-night)}
+.note{margin-top:clamp(22px,4vh,36px);font:400 12.5px/1.5 var(--mono);color:var(--dim-night);max-width:70ch}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}}
+@media (max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide night" id="data">
+  <p class="kick"><span>DAPA · Measure, learn, apply</span></p>
+  <h2 class="sq">Learnings that carry across industries</h2>
+  <p class="lead">Managing accounts across different industries allowed me to translate broader consumer insights and transferable strategic learnings into new growth opportunities.</p>
+  <div class="steps">
+    <div><h3><span>01</span>Read the audience</h3><p>YouTube Studio demographics: DAPA’s core viewers were men in their 40s and 50s.</p></div>
+    <div><h3><span>02</span>Apply what I had learned</h3><p>From my own campaigns for viewers in their 20s and 30s: general patterns in the copy and thumbnails they respond to, not client data.</p></div>
+    <div><h3><span>03</span>Change the creative, add paid reach</h3><p>Retargeted DAPA’s titles, copy and thumbnails, and set up in-stream campaigns in Google Ads.</p></div>
+    <div><h3><span>04</span>Track and report</h3><p>Monthly reports, quarterly best-practice cases and the annual evaluation; the channel passed 100,000 subscribers.</p></div>
+  </div>
+  <p class="note">Subscriber growth reflects the whole channel operation, not paid media alone.</p>
+</section>
+
+<!-- 8 MG -->
+<style>
+.series{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series figure{margin:0}
+.series .frame{aspect-ratio:16/8.6}
+.series figcaption{margin-top:7px;font-size:14px;line-height:1.35}
+.series figcaption span{display:block;color:var(--muted);font-size:13px}
+</style>
+<section class="slide" id="mg">
+  <p class="kick"><b>Case study 02</b><span>A content slate · MG Saemaul Geumgo (KFCC)</span><span>2026</span></p>
+  <div class="split">
+    <div>
+      <h2 class="sq">A slate of four series for younger viewers</h2>
+      <div class="case">
+        <div><h3>Client challenge</h3><p>Make a community financial brand relevant to younger audiences.</p></div>
+        <div><h3>Insight</h3><p>Start from their everyday interests: spending, dating, saving and local travel, not from the product.</p></div>
+        <div><h3>Execution</h3><p>Wrote the proposals and kickoff reports; directed and produced Geumgo Detectives, from client negotiation and casting to delivery. Three series released through September 2026.</p></div>
+        <div><h3>Result</h3><p>Four entertainment formats under one brand, and learnings about younger viewers that I later applied to DAPA as general insights.</p></div>
+      </div>
+    </div>
+    <div class="series">
+      <figure><div class="frame"><img src="../img/mg-1.jpg" alt="Special Counter thumbnail" loading="lazy"></div><figcaption>Special Counter<span>spending</span></figcaption></figure>
+      <figure><div class="frame"><img src="../img/mg-2.jpg" alt="MG Signal thumbnail" loading="lazy"></div><figcaption>MG Signal<span>dating</span></figcaption></figure>
+      <figure><div class="frame"><img src="../img/mg-3.jpg" alt="Ssae-maeul Geumgo thumbnail" loading="lazy"></div><figcaption>Ssae-maeul Geumgo<span>saving and money</span></figcaption></figure>
+      <figure><div class="frame"><img src="../img/mg-4.jpg" alt="Geumgo Detectives thumbnail" loading="lazy"></div><figcaption>Geumgo Detectives<span>local travel</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 9 creators -->
+<style>
+.partners{border-top:1px solid var(--rule);margin-top:clamp(18px,3vh,28px)}
+.partners div{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr) minmax(0,1fr);gap:22px;padding:13px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.partners .hd{padding:10px 0;font:500 11.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.partners .hd span,.partners .hd b{font:inherit;color:inherit}
+.partners b{font-weight:650;font-size:16px}
+.partners b small{display:block;font:500 12px var(--mono);color:var(--acc);margin-top:3px}
+.partners span{color:var(--ink2);font-size:15px;line-height:1.45}
+@media (max-width:760px){.partners .hd{display:none}.partners div{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="slide soft" id="creators">
+  <p class="kick"><b>Case study 03</b><span>Creators, influencers &amp; co-productions</span><span>2025 – 2026</span></p>
+  <h2 class="sq">Partnering with the voices audiences already follow</h2>
+  <p class="lead">Each collaboration started from the partner’s own audience and format, then fitted the client’s message into it.</p>
+  <div class="partners">
+    <div class="hd"><b>Partner</b><span>What we made</span><span>My part</span></div>
+    <div><b>180 Seconds<small>YouTube channel</small></b><span>A branded web drama plus behind-the-scenes videos, posted on both channels</span><span>Co-production for DAPA, with a comment event and TrueView ads</span></div>
+    <div><b>Kim Dong-hyun<small>Entertainer</small></b><span>Influencer series DAPA Bonda, Nov 2026</span><span>Casting and production for DAPA</span></div>
+    <div><b>Kim Jun-ho &amp; Jung-woo<small>Creators</small></b><span>DAPA 20th-anniversary creator collaboration</span><span>Creator collaboration for DAPA</span></div>
+    <div><b>Kikeuni (키크니)<small>Illustrator</small></b><span>An Instagram webtoon for MG Saemaul Geumgo</span><span>Creator collaboration for MG</span></div>
+    <div><b>Psick Univ<small>Creator media</small></b><span>LUUX screen time with YouTube content</span><span>Partnership sold and coordinated</span></div>
+  </div>
+</section>
+
+<!-- 11 global -->
+<style>
+.asean{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(26px,4vh,40px)}
+.asean .frame{aspect-ratio:16/9}
+.asean h3{margin:14px 0 6px;font-size:17px;font-weight:700;letter-spacing:-.01em}
+.asean p{font-size:15px;color:var(--ink2);line-height:1.5}
+@media (max-width:760px){.asean{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide" id="global">
+  <p class="kick"><span>Global communication · ASEAN-Korea Centre</span><span>2024 – 2026</span></p>
+  <h2 class="sq">International content, in English and Korean</h2>
+  <div class="asean">
+    <div><div class="frame"><img src="../img/asean-data.jpg" alt="Data graphic: US$204 billion in annual Korea–ASEAN trade" loading="lazy"></div><h3>Business communication in English</h3><p>Led English-language communication with the Centre, including an on-location trip to Indonesia, and reworked subtitles and sync for final cuts.</p></div>
+    <div><div class="frame"><img src="../img/asean-s5.jpg" alt="Actor Ryu Seung-ryong on the Korea-ASEAN Olle trail" loading="lazy"></div><h3>Season 5 · producer</h3><p>Experiential web entertainment following actor Ryu Seung-ryong on Jeju’s Korea-ASEAN Olle trail.</p></div>
+    <div><div class="frame"><img src="../img/asean-s7.jpg" alt="Dr. Kim Ji-yoon presenting" loading="lazy"></div><h3>Season 7 · lead producer</h3><p>Dr. Kim Ji-yoon’s Hey ASEAN, an explainer on ASEAN’s weight: 680 million people, about US$204B in annual trade with Korea.</p></div>
+  </div>
+</section>
+
+<!-- 12a trends -->
+<style>
+.trend{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.tlist{border-top:1px solid var(--rule);margin-top:clamp(18px,3vh,28px)}
+.tlist div{display:grid;grid-template-columns:minmax(0,10.5rem) minmax(0,1fr);gap:20px;padding:12px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.tlist b{font-weight:650;font-size:15.5px}
+.tlist span{color:var(--ink2);font-size:15px;line-height:1.45}
+.chip{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 1px 0 var(--rule),0 18px 40px -24px rgba(16,34,42,.35);max-width:380px;justify-self:end;width:100%}
+.chip .sw{aspect-ratio:1/0.86;background:#85CED1}
+.chip .lab{padding:16px 20px 18px}
+.chip .lab b{display:block;font:700 15px/1.25 var(--sans);letter-spacing:.02em}
+.chip .lab span{display:block;font-size:15px;margin-top:2px}
+.chip .lab i{display:block;font:normal 500 12px var(--mono);color:var(--muted);margin-top:10px}
+.chip+p{margin-top:14px;font-size:14.5px;color:var(--ink2);line-height:1.5;max-width:380px;justify-self:end}
+.chipwrap{display:grid;justify-items:end}
+@media (max-width:860px){.trend{grid-template-columns:minmax(0,1fr)}.chipwrap{justify-items:start}.chip,.chip+p{justify-self:start}.tlist div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="slide soft" id="trends">
+  <p class="kick"><span>Global trend intelligence</span></p>
+  <div class="trend">
+    <div>
+      <h2 class="sq">From trend to execution</h2>
+      <p class="lead">I watch where culture, technology and consumer behavior are heading, then turn it into something a client can use.</p>
+      <div class="tlist">
+        <div><b>Generative AI</b><span>An AI short film selected for BIFAN 2025, New Year media art on LUUX, and AI workflows that cut drafting time by about 90%.</span></div>
+        <div><b>Short-form video</b><span>KEIT’s Local Heroes YouTube Shorts campaign, renewed for another year.</span></div>
+        <div><b>Creator economy</b><span>Creator partnerships on DAPA’s channel; a Psick Univ creator partnership on LUUX.</span></div>
+        <div><b>Digital payments</b><span>A web episode for KFTC’s deposit-token payment pilot, showing new payment technology in everyday use.</span></div>
+        <div><b>Color &amp; design</b><span>This portfolio, designed with Pantone’s 2027 Color of the Year, Aqua Splash.</span></div>
+      </div>
+    </div>
+    <div class="chipwrap">
+      <div class="chip" role="img" aria-label="Aqua Splash colour swatch">
+        <div class="sw"></div>
+        <div class="lab"><b>PANTONE 14-4812</b><span>Aqua Splash</span><i>Color of the Year 2027 · announced Dec 1, 2026</i></div>
+      </div>
+      <p>From trend to execution: this portfolio is designed with Pantone’s 2027 Color of the Year, Aqua Splash. Swatch colour is an on-screen approximation.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 12 AI workflow -->
+<style>
+.ba{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(14px,2.5vw,32px);align-items:stretch;margin-top:clamp(22px,4vh,36px)}
+.ba .col{border:1px solid #2E4952;border-radius:10px;padding:18px 20px}
+.ba .col.after{border-color:var(--acc)}
+.ba h3{margin:0 0 12px;font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim-night)}
+.ba .after h3{color:var(--acc)}
+.ba ol{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.ba li{display:flex;gap:12px;align-items:baseline;font-size:16px;font-weight:600}
+.ba li i{font:normal 500 12px var(--mono);color:var(--dim-night);min-width:1.6em}
+.ba .after li i{color:var(--acc)}
+.ba li span{display:block;font-weight:400;font-size:14px;color:var(--soft-night);margin-top:2px}
+.ba .arrow{align-self:center;font:500 22px var(--mono);color:var(--acc)}
+.bars{margin-top:clamp(20px,3.5vh,30px);display:grid;gap:10px;max-width:760px}
+.bars .row{display:grid;grid-template-columns:4.5rem minmax(0,1fr) 3.5rem;gap:14px;align-items:center;font:500 13px var(--mono);color:var(--soft-night)}
+.bars .track{height:16px;border-radius:3px;background:#1C3640;overflow:hidden}
+.bars .fill{height:100%;background:#5B7880}
+.bars .row.now .fill{background:var(--acc)}
+.bars b{color:var(--on-night);font-weight:500;text-align:right}
+.bars .sum{margin-top:4px;font-size:clamp(1.3rem,2vw,1.7rem);font-weight:760;letter-spacing:-.03em;color:var(--on-night)}
+.bars .sum em{font-style:normal;color:var(--acc)}
+.tools{display:flex;flex-wrap:wrap;gap:7px;margin-top:clamp(16px,2.5vh,24px)}
+.tools span{font:500 12.5px var(--mono);border:1px solid #35505A;border-radius:999px;padding:6px 12px;color:var(--soft-night)}
+@media (max-width:760px){.ba{grid-template-columns:minmax(0,1fr)}.ba .arrow{transform:rotate(90deg);justify-self:start}}
+</style>
+<section class="slide night" id="ai" style="padding-top:calc(var(--nav) + clamp(24px,4vh,48px))">
+  <p class="kick"><span>Workflow optimization</span><span>Proposals &amp; reports</span></p>
+  <h2 class="sq">From manual work to modular intelligence</h2>
+  <p class="lead">I rebuilt our proposal and report formats as modular generative AI workflows that adapt to varying client requirements and bring audience data analysis into planning.</p>
+  <div class="ba">
+    <div class="col"><h3>Before</h3><ol>
+      <li><i>01</i><div>Manual research<span>Gathering market and audience material by hand</span></div></li>
+      <li><i>02</i><div>Manual data organization<span>Sorting figures and references for each proposal</span></div></li>
+      <li><i>03</i><div>Writing from scratch<span>A new draft for every client and every report</span></div></li>
+    </ol></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="col after"><h3>After</h3><ol>
+      <li><i>01</i><div>Structured client inputs<span>Goals, audience and constraints captured in one format</span></div></li>
+      <li><i>02</i><div>Reusable AI modules<span>Standardized from past proposals and reports, flexible for each case</span></div></li>
+      <li><i>03</i><div>Draft &amp; human review<span>AI drafts; I review, edit and sign off</span></div></li>
+    </ol></div>
+  </div>
+  <div class="bars" aria-label="Relative drafting time">
+    <div class="row"><span>Before</span><div class="track"><div class="fill" style="width:100%"></div></div><b>100%</b></div>
+    <div class="row now"><span>After</span><div class="track"><div class="fill" style="width:10%"></div></div><b>10%</b></div>
+    <p class="sum"><em>~90%</em> less drafting time</p>
+  </div>
+  <div class="tools" aria-label="AI tools"><span>Claude</span><span>ChatGPT</span><span>Gemini</span><span>ComfyUI</span><span>Midjourney</span><span>Higgsfield</span><span>Runway</span><span>Kling</span><span>TouchDesigner</span></div>
+</section>
+
+<!-- 13 about -->
+<style>
+.about .split{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}
+.bg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,60px);margin-top:clamp(22px,4vh,36px)}
+.bg div{padding:16px 0;border-top:1px solid var(--rule)}
+.bg h3{margin:0 0 6px;font-size:16.5px;font-weight:700}
+.bg h3 i{font:normal 500 12.5px var(--mono);color:var(--muted);margin-left:8px}
+.bg p{font-size:15px;color:var(--ink2);line-height:1.5}
+.reel{display:block;position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;text-decoration:none;background:#000;width:100%}
+.reel img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.reel:hover img{transform:scale(1.02)}
+.reel .play{position:absolute;left:clamp(14px,2.4vw,26px);bottom:clamp(14px,2.4vw,26px);display:inline-flex;align-items:center;gap:12px;background:var(--acc);color:var(--acc-fg);font:600 15px var(--sans);padding:13px 20px 13px 17px;border-radius:999px;min-height:46px}
+.reel .play::before{content:"";width:0;height:0;border-left:12px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.reel:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
+.url{font:500 13px var(--mono);color:var(--muted);margin-top:12px;overflow-wrap:anywhere}
+@media (max-width:760px){.bg,.about .split{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide soft about" id="about">
+  <p class="kick"><span>About · Film first</span></p>
+  <div class="split">
+    <div>
+      <h2 class="sq">Film is my core training</h2>
+      <p class="lead">Trained in directing, screenwriting, cinematography and editing at K’ARTS, then brought that craft to client content and campaigns at Channel A.</p>
+      <div class="bg">
+        <div><h3>K’ARTS, B.F.A. in Filmmaking<i>Feb 2025</i></h3><p>Korea National University of Arts, School of Film, TV &amp; Multimedia. GPA 3.9/4.3.</p></div>
+        <div><h3>Studio Dragon industry project<i>2023</i></h3><p>A year of drama series development and scriptwriting with K’ARTS.</p></div>
+        <div><h3>Festival selections<i>2025 – 26</i></h3><p>Reeds, Seongbuk Youth Film Festival; The Weather in Seoul Is Clear Today, BIFAN 2025 XR.</p></div>
+        <div><h3>Languages</h3><p>Korean (native); English (professional working proficiency; lived in the U.S. for one year).</p></div>
+      </div>
+    </div>
+    <div>
+      <a class="reel" href="https://youtu.be/p7w5j0WLxqg" target="_blank" rel="noopener"><img src="../img/showreel.jpg" alt="Showreel title card on a cassette recorder" loading="lazy"><span class="play">Play showreel</span></a>
+      <p class="url">2026 Portfolio Showreel · youtu.be/p7w5j0WLxqg</p>
+    </div>
+  </div>
+</section>
+
+<!-- 14 contact -->
+<style>
+.contact{background:var(--night) url("../img/sky.jpg") center/cover no-repeat;color:#F2F8F8;--acc:#85CED1;--acc-fg:#10222A}
+.contact::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,34,42,.92),rgba(16,34,42,.5))}
+.contact>*{position:relative}
+.contact .kick{color:var(--soft-night)}
+.mail{align-self:flex-start;display:inline-block;margin-top:30px;font-size:clamp(1.2rem,2.2vw,1.8rem);font-weight:650;letter-spacing:-.02em;text-decoration:none;border-bottom:2px solid var(--acc);padding-bottom:4px;overflow-wrap:anywhere}
+.ctas{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;border:1px solid rgba(232,241,241,.55);text-decoration:none;font-size:15px;font-weight:600}
+.btn.main{background:var(--acc);border-color:var(--acc);color:var(--acc-fg)}
+.btn:hover{border-color:#fff}
+.btn:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.contact .where{margin-top:18px;font-size:14.5px;color:var(--soft-night)}
+</style>
+<section class="slide contact" id="contact">
+  <p class="kick"><span>Contact &amp; resume</span></p>
+  <h2 class="display sq">Helping viewers find their next story</h2>
+  <a class="mail" href="mailto:hankyum.film@gmail.com">hankyum.film@gmail.com</a>
+  <div class="ctas">
+    <a class="btn main" href="Hankyum-Jeong-Resume-Programming.pdf" download>Resume: Programming (PDF)</a>
+    <a class="btn main" href="Hankyum-Jeong-Resume-Growth-Marketing.pdf" download>Resume: Growth Marketing (PDF)</a>
+    <a class="btn" href="https://youtu.be/p7w5j0WLxqg" target="_blank" rel="noopener">Showreel on YouTube</a>
+  </div>
+  <p class="where">Seoul, South Korea</p>
+</section>
+
+</main>
+
+<style>
+.hud{position:fixed;left:var(--gut);right:var(--gut);bottom:18px;z-index:8;display:flex;align-items:center;justify-content:space-between;gap:12px;font:500 12.5px var(--mono);color:var(--muted);pointer-events:none;transition:color .4s}
+.hud.dark{color:var(--dim-night);--acc:#85CED1}
+.hud .btns{display:flex;gap:6px;pointer-events:auto}
+.hud button{width:44px;height:44px;border-radius:50%;border:1px solid currentColor;background:var(--paper);color:inherit;font:500 16px var(--mono);cursor:pointer;display:grid;place-items:center}
+.hud.dark button{background:var(--night)}
+.hud button:hover{color:var(--acc)}
+.hud button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.hud .hint{opacity:.8}
+@media (max-height:780px){.hud .hint{display:none}.hud>span:first-child{background:var(--paper);color:var(--muted);padding:5px 12px;border-radius:999px;border:1px solid var(--rule)}}
+@media (max-width:600px){.hud .hint,.hud .btns{display:none}.hud{bottom:12px}.hud>span:first-child{background:var(--paper);color:var(--muted);padding:5px 12px;border-radius:999px;border:1px solid var(--rule)}}
+</style>
+<div class="hud" id="hud">
+  <span><span id="cur">01</span> / <span id="tot">14</span></span>
+  <span class="hint">scroll or ↑↓ · top menu jumps to any section</span>
+  <span class="btns"><button type="button" id="prev" aria-label="Previous section">↑</button><button type="button" id="next" aria-label="Next section">↓</button><button type="button" id="top" aria-label="Back to top">⤒</button></span>
+</div>
+
+<script>
+{
+  const deck = document.getElementById('deck');
+  const slides = [...deck.querySelectorAll('.slide')];
+  const cur = document.getElementById('cur');
+  const hud = document.getElementById('hud');
+  const nav = document.getElementById('nav');
+  const bar = document.getElementById('bar');
+  const navLinks = [...nav.querySelectorAll('.links a[data-go]')];
+  const groups = { overview: 'overview', reeds: 'reeds', strengths: 'reeds', fit: 'fit', process: 'fit', dapa: 'dapa', data: 'dapa', mg: 'dapa', creators: 'dapa', global: 'dapa', trends: 'dapa', ai: 'ai', about: 'about', contact: 'contact' };
+  const pad = n => String(n).padStart(2, '0');
+  document.getElementById('tot').textContent = pad(slides.length);
+  document.documentElement.classList.add('js');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let idx = 0;
+  let ready = false;
+  const setActive = i => {
+    idx = i;
+    const s = slides[i];
+    slides.forEach((x, k) => x.classList.toggle('on', k === i));
+    cur.textContent = pad(i + 1);
+    bar.style.width = ((i + 1) / slides.length * 100) + '%';
+    const dark = s.classList.contains('night') || s.classList.contains('contact') || s.classList.contains('film');
+    hud.classList.toggle('dark', dark);
+    nav.classList.toggle('dark', dark);
+    const g = groups[s.id];
+    navLinks.forEach(a => a.classList.toggle('cur', a.dataset.go === g));
+    if (ready) {
+      try { history.replaceState(null, '', i === 0 ? location.pathname : '#' + s.id); } catch (e) { /* history not available */ }
+    }
+  };
+  setActive(0);
+  const watcher = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) setActive(slides.indexOf(e.target)); });
+  }, { root: deck, rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+  slides.forEach(s => watcher.observe(s));
+  const go = i => {
+    const t = Math.max(0, Math.min(slides.length - 1, i));
+    slides[t].scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  };
+  const startId = decodeURIComponent(location.hash.slice(1));
+  const start = slides.findIndex(s => s.id === startId);
+  if (start > 0) slides[start].scrollIntoView({ behavior: 'auto', block: 'start' });
+  setTimeout(() => { ready = true; }, 600);
+  nav.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', e => {
+    const t = slides.findIndex(s => s.id === a.dataset.go);
+    if (t < 0) return;
+    e.preventDefault();
+    go(t);
+  }));
+  document.getElementById('prev').addEventListener('click', () => go(idx - 1));
+  document.getElementById('next').addEventListener('click', () => go(idx + 1));
+  document.getElementById('top').addEventListener('click', () => go(0));
+  document.addEventListener('keydown', e => {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    const tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    const k = e.key;
+    if (k === 'ArrowDown' || k === 'PageDown' || (k === ' ' && !e.shiftKey)) { e.preventDefault(); go(idx + 1); }
+    else if (k === 'ArrowUp' || k === 'PageUp' || (k === ' ' && e.shiftKey)) { e.preventDefault(); go(idx - 1); }
+    else if (k === 'Home') { e.preventDefault(); go(0); }
+    else if (k === 'End') { e.preventDefault(); go(slides.length - 1); }
+  });
+}
+</script>
+</body>
+</html>
