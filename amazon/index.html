@@ -163,6 +163,48 @@ p{margin:0}
   </div>
 </section>
 
+<!-- 2b Reeds: where business communication was learned -->
+<style>
+.film{background:#0A0B0B;color:#F1F3F3;--acc:#85CED1;--acc-fg:#0A0B0B;--rule:rgba(241,243,243,.14)}
+.film .kick{color:#8E9A9B}
+.film .lead{color:#C9D1D2}
+.film .top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
+.film .top .lead{max-width:56ch;font-size:clamp(1rem,1.25vw,1.15rem)}
+.reel-strip{display:flex;gap:8px;margin-top:clamp(20px,3.5vh,32px)}
+.reel-strip figure{margin:0;flex:var(--r) 1 0;aspect-ratio:var(--r);overflow:hidden;border-radius:4px;background:#000}
+.reel-strip img{width:100%;height:100%;object-fit:cover}
+.crew{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:clamp(20px,3.5vh,32px);border-top:1px solid var(--rule)}
+.crew div{padding:16px 18px 0 0;margin-right:14px}
+.crew i{display:block;font:normal 500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.crew b{display:block;font-size:15.5px;font-weight:650;line-height:1.3;margin-bottom:6px}
+.crew p{font-size:14px;line-height:1.5;color:#AEB8B9}
+.carry{margin-top:clamp(20px,3.5vh,30px);display:flex;gap:14px;align-items:baseline;padding:14px 18px;border:1px solid rgba(133,206,209,.45);border-radius:10px;max-width:980px}
+.carry em{font:normal 500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--acc);white-space:nowrap}
+.carry span{font-size:15.5px;line-height:1.5;color:#E3E8E8}
+@media (max-width:1100px){.crew{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:20px}}
+@media (max-width:760px){.film .top{grid-template-columns:minmax(0,1fr)}.crew{grid-template-columns:minmax(0,1fr)}.reel-strip{flex-wrap:wrap}.reel-strip figure:first-child{flex-basis:100%}.carry{flex-direction:column;gap:6px}}
+</style>
+<section class="slide film" id="reeds">
+  <p class="kick"><span>Short film · Reeds: A Perennial Grass (2026)</span><span>Writer-director</span><span>Seongbuk Youth Film Festival, short competition</span></p>
+  <div class="top">
+    <h2 class="sq" style="margin:0">Where I learned business communication</h2>
+    <p class="lead">A film works only when specialists who think in different languages (light, lens, colour, sound) agree on one vision. Throughout film school, and as writer-director of Reeds, I briefed every department, translated the story into their terms and made decisions with them.</p>
+  </div>
+  <div class="reel-strip">
+    <figure style="--r:3.098"><img src="../img/reeds-close1.jpg" alt="Still from Reeds: the lead in profile by a window" loading="lazy"></figure>
+    <figure style="--r:1"><img src="../img/reeds-portrait.jpg" alt="Still from Reeds: the lead actor in a red scarf" loading="lazy"></figure>
+    <figure style="--r:2.516"><img src="../img/reeds-busstop.jpg" alt="Still from Reeds: a bus stop at dusk" loading="lazy"></figure>
+  </div>
+  <div class="crew">
+    <div><i>Colourist</i><b>Colour grade</b><p>Built the palette around Pantone’s Color of the Year, asking which colours audiences respond to.</p></div>
+    <div><i>Cinematographer</i><b>Frame &amp; camera</b><p>Composition, lenses and cinema camera choices for how each shot should hold the character’s emotion.</p></div>
+    <div><i>Gaffer</i><b>Lighting</b><p>Lighting set-ups planned scene by scene around what the character feels.</p></div>
+    <div><i>Production designer</i><b>Set, props &amp; costume</b><p>A red scarf to bring warmth to the lead’s fair complexion on camera.</p></div>
+    <div><i>Music director</i><b>Score</b><p>Music shaped together to carry the film’s emotional arc.</p></div>
+  </div>
+  <p class="carry"><em>With clients</em><span>The same skill: understand what each side needs, translate one goal into their terms, and keep everyone aligned through delivery.</span></p>
+</section>
+
 <!-- 3 role fit -->
 <style>
 .fit{border-top:1px solid var(--rule);margin-top:clamp(18px,3vh,28px)}
@@ -515,8 +557,8 @@ p{margin:0}
   <p class="kick"><span>About · Background</span></p>
   <div class="split">
     <div>
-      <h2 class="sq">Film school taught me to bring specialists together</h2>
-      <p class="lead">A film comes together only when cinematographers, production designers, editors and sound designers work toward one vision. I bring the same habit to client work: understand each specialist, connect their expertise, and keep everyone pointed at the client’s goal.</p>
+      <h2 class="sq">From film school to account management</h2>
+      <p class="lead">Trained as a filmmaker at K’ARTS, then moved into client-facing work at Channel A, where I have managed 20+ client engagements since 2024.</p>
       <div class="bg">
         <div><h3>K’ARTS, B.F.A. in Filmmaking<i>Feb 2025</i></h3><p>Korea National University of Arts, School of Film, TV &amp; Multimedia. GPA 3.9/4.3.</p></div>
         <div><h3>Intern to Creative Director<i>2024</i></h3><p>Joined Channel A as an intern in September 2024; hired as a Creative Director in December 2024.</p></div>
@@ -585,7 +627,7 @@ p{margin:0}
   const nav = document.getElementById('nav');
   const bar = document.getElementById('bar');
   const navLinks = [...nav.querySelectorAll('.links a[data-go]')];
-  const groups = { overview: 'overview', strengths: 'overview', fit: 'fit', process: 'fit', dapa: 'dapa', data: 'dapa', luux: 'dapa', mg: 'dapa', accounts: 'dapa', trust: 'dapa', global: 'dapa', trends: 'dapa', ai: 'ai', about: 'about', contact: 'about' };
+  const groups = { overview: 'overview', strengths: 'overview', reeds: 'overview', fit: 'fit', process: 'fit', dapa: 'dapa', data: 'dapa', luux: 'dapa', mg: 'dapa', accounts: 'dapa', trust: 'dapa', global: 'dapa', trends: 'dapa', ai: 'ai', about: 'about', contact: 'about' };
   const pad = n => String(n).padStart(2, '0');
   document.getElementById('tot').textContent = pad(slides.length);
   document.documentElement.classList.add('js');
@@ -598,7 +640,7 @@ p{margin:0}
     slides.forEach((x, k) => x.classList.toggle('on', k === i));
     cur.textContent = pad(i + 1);
     bar.style.width = ((i + 1) / slides.length * 100) + '%';
-    const dark = s.classList.contains('night') || s.classList.contains('contact');
+    const dark = s.classList.contains('night') || s.classList.contains('contact') || s.classList.contains('film');
     hud.classList.toggle('dark', dark);
     nav.classList.toggle('dark', dark);
     const g = groups[s.id];
