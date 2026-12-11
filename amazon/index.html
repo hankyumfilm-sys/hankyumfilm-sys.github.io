@@ -16,11 +16,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
 /* Account-management version of the portfolio (prepared for a strategic account manager role).
-   COLOUR warm paper #F4F2ED, deep teal ink #10222A for night sections, Aqua Splash #85CED1 as the accent on dark,
-          #1D6A6E as the accent on light (text contrast ≥ 5:1)
+   COLOUR Aqua Splash #85CED1 (Pantone 14-4812, Color of the Year 2027) as the page colour, #B3E1E3 for soft sections,
+          deep teal ink #10222A for night sections with Aqua Splash accents, #0B4A4E accent on light (contrast ≥ 5:1)
    TYPE   Pretendard (heavy display) + JetBrains Mono for kickers and labels
    LAYOUT full-screen sections with free scrolling, a fixed top nav, case studies in four blocks */
-:root{color-scheme:light;--paper:#F4F2ED;--paper2:#E9E5DB;--ink:#10191D;--ink2:#26343A;--muted:#55646A;--rule:rgba(16,25,29,.18);--night:#10222A;--night2:#183039;--on-night:#E8F1F1;--soft-night:#C4D5D7;--dim-night:#93AAAE;--acc:#1D6A6E;--acc-fg:#fff;--gut:clamp(18px,6vw,110px);--nav:58px;--sans:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+:root{color-scheme:light;--paper:#85CED1;--paper2:#B3E1E3;--ink:#0E1A1C;--ink2:#1E3133;--muted:#2C4A4D;--rule:rgba(14,26,28,.22);--night:#10222A;--night2:#183039;--on-night:#E8F1F1;--soft-night:#C4D5D7;--dim-night:#93AAAE;--acc:#0B4A4E;--acc-fg:#fff;--gut:clamp(18px,6vw,110px);--nav:58px;--sans:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
 body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans);overflow:hidden}
@@ -29,7 +29,7 @@ a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 /* nav */
-.nav{position:fixed;top:0;left:0;right:0;height:var(--nav);z-index:10;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--gut);background:rgba(244,242,237,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule);transition:background .4s,color .4s,border-color .4s}
+.nav{position:fixed;top:0;left:0;right:0;height:var(--nav);z-index:10;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--gut);background:rgba(133,206,209,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule);transition:background .4s,color .4s,border-color .4s}
 .nav.dark{background:rgba(16,34,42,.9);color:var(--on-night);border-bottom-color:#24404A;--acc:#85CED1;--acc-fg:#10222A}
 .brand{font:700 14px/1 var(--sans);letter-spacing:.14em;text-decoration:none;white-space:nowrap}
 .links{display:flex;align-items:center;gap:clamp(14px,2.2vw,30px);font-size:14.5px}
@@ -101,8 +101,10 @@ p{margin:0}
 .mini b{display:block;font-size:clamp(1.6rem,2.4vw,2.2rem);font-weight:780;letter-spacing:-.05em;line-height:1}
 .mini span{display:block;font-size:13px;color:var(--muted);max-width:14ch;line-height:1.35;margin-top:4px}
 @media (max-width:560px){.mini{grid-template-columns:repeat(2,max-content)}}
-.grid4{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.grid4 .frame{aspect-ratio:3/2}
+.mosaic{display:grid;gap:8px}
+.mosaic .row{display:flex;gap:8px}
+.mosaic figure{margin:0;flex:var(--r) 1 0;aspect-ratio:var(--r);border-radius:6px;overflow:hidden;background:#000}
+.mosaic img{width:100%;height:100%;object-fit:cover}
 </style>
 <section class="slide cover" id="overview">
   <p class="kick"><span>Portfolio 2026</span><span>Strategic account management</span><span>Seoul, South Korea</span></p>
@@ -119,13 +121,21 @@ p{margin:0}
       </div>
     </div>
     <div>
-      <div class="grid4">
-        <div class="frame"><img src="../img/dapa-1.jpg" alt="DAPA creator collaboration video thumbnail"></div>
-        <div class="frame"><img src="../img/mg-2.jpg" alt="MG Signal branded series thumbnail for MG Saemaul Geumgo"></div>
-        <div class="frame"><img src="../img/luux-horse-wide.jpg" alt="Particle horse media art shown on LUUX"></div>
-        <div class="frame"><img src="../img/asean-s7.jpg" alt="Hey ASEAN explainer series for the ASEAN-Korea Centre"></div>
+      <div class="mosaic">
+        <div class="row">
+          <figure style="--r:2.516"><img src="../img/reeds-busstop.jpg" alt="Still from the short film Reeds: a woman waiting alone at a tiled bus stop at dusk"></figure>
+          <figure style="--r:1"><img src="../img/reeds-portrait.jpg" alt="Still from Reeds: close-up of the lead actor in a red scarf"></figure>
+        </div>
+        <div class="row">
+          <figure style="--r:1.798"><img src="../img/dapa-1.jpg" alt="DAPA 20th-anniversary creator collaboration thumbnail"></figure>
+          <figure style="--r:1.798"><img src="../img/dapa-2.jpg" alt="DAPA 16-second video ad thumbnail"></figure>
+        </div>
+        <div class="row">
+          <figure style="--r:1.777"><img src="../img/asean-s5.jpg" alt="Hey ASEAN season 5 thumbnail on the Korea-ASEAN Olle trail"></figure>
+          <figure style="--r:1.777"><img src="../img/asean-s7.jpg" alt="Hey ASEAN season 7 thumbnail with Dr. Kim Ji-yoon"></figure>
+        </div>
       </div>
-      <p class="cap">Client work · DAPA, MG Saemaul Geumgo, LUUX, ASEAN-Korea Centre</p>
+      <p class="cap">Short film Reeds (2026, director) · DAPA video ads · ASEAN-Korea Centre web series</p>
     </div>
   </div>
 </section>
