@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>정한겸 포트폴리오 – IP &amp; Brand Partnership</title>
-<meta name="description" content="정한겸, 채널A 크리에이티브 디렉터. 영화를 만드는 사람이자 콘텐츠 IP와 브랜드를 잇는 사업을 만들어 온 포트폴리오.">
-<meta property="og:title" content="정한겸 – 이야기의 가치를 비즈니스로">
-<meta property="og:description" content="브랜드 파트너십, 자체 IP 사업, IP 라이선싱, 신규 광고 사업개발 포트폴리오">
+<meta name="description" content="DEPTH BEFORE EXPANSION. 정한겸, 채널A 크리에이티브 디렉터의 IP & 브랜드 파트너십 포트폴리오. 깊이 이해할수록, 더 멀리 확장할 수 있습니다.">
+<meta property="og:title" content="정한겸 – 깊이 이해할수록, 더 멀리 확장할 수 있습니다">
+<meta property="og:description" content="DEPTH BEFORE EXPANSION · 브랜드 파트너십, 자체 IP, IP 라이선싱, 신규 광고 사업개발 포트폴리오">
 <meta property="og:image" content="https://hankyumfilm-sys.github.io/img/reeds-busstop.jpg">
 <meta property="og:url" content="https://hankyumfilm-sys.github.io/tving/">
 <meta property="og:type" content="website">
@@ -18,7 +18,7 @@
    COLOUR Aqua Splash #85CED1 (Pantone 14-4812, Color of the Year 2027) as the page colour, #B3E1E3 for soft sections,
           deep teal ink #10222A for night sections with Aqua Splash accents, #0B4A4E accent on light (contrast ≥ 5:1)
    TYPE   Pretendard (heavy display) + JetBrains Mono for kickers and labels
-   LAYOUT full-screen sections with free scrolling, a fixed top nav, case studies in four blocks */
+   LAYOUT full-screen sections with free scrolling, a fixed top nav, philosophy-led case studies (DEPTH BEFORE EXPANSION) */
 :root{color-scheme:light;--paper:#85CED1;--paper2:#B3E1E3;--ink:#0E1A1C;--ink2:#1E3133;--muted:#2C4A4D;--rule:rgba(14,26,28,.22);--night:#10222A;--night2:#183039;--on-night:#E8F1F1;--soft-night:#C4D5D7;--dim-night:#93AAAE;--acc:#0B4A4E;--acc-fg:#fff;--gut:clamp(18px,6vw,110px);--nav:58px;--sans:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
@@ -78,47 +78,82 @@ p{margin:0}
 </head>
 <body>
 <header class="nav" id="nav">
-  <a class="brand" href="#overview" data-go="overview">정한겸 HANKYUM JEONG</a>
+  <a class="brand" href="#cover" data-go="cover">정한겸 HANKYUM JEONG</a>
   <nav class="links" aria-label="섹션">
-    <a href="#overview" data-go="overview">소개</a>
+    <a href="#philosophy" data-go="philosophy">철학</a>
     <a href="#film" data-go="film">영화</a>
-    <a href="#mg" data-go="mg">브랜드 파트너십</a>
-    <a class="cs" href="#ipb" data-go="ipb">IP 사업</a>
-    <a href="#dapa" data-go="dapa">성과</a>
-    <a href="#ai" data-go="ai">AI·트렌드</a>
-    <a class="cv" href="#contact" data-go="contact">경력기술서</a>
+    <a class="cs" href="#mg" data-go="mg">사례</a>
+    <a href="#ip" data-go="ip">IP 사업</a>
+    <a href="#ops" data-go="ops">운영·AI</a>
+    <a href="#tving" data-go="tving">TVING</a>
+    <a class="cv" href="#career" data-go="career">경력기술서</a>
   </nav>
 </header>
 <div class="bar" id="bar"></div>
 <main class="deck" id="deck">
 
-<!-- 1 overview -->
+<!-- shared text styles -->
 <style>
-.cover .lead{margin-top:22px}
-.cover .role{margin-top:24px;font-size:clamp(1rem,1.3vw,1.12rem);color:var(--ink2);line-height:1.65}
-.cover .role b{font-weight:700;color:var(--ink)}
-.mini{display:grid;grid-template-columns:repeat(4,max-content);gap:14px 26px;margin-top:26px;padding-top:18px;border-top:1px solid var(--rule)}
-.mini b{display:block;font-size:clamp(1.6rem,2.4vw,2.2rem);font-weight:780;letter-spacing:-.05em;line-height:1}
-.mini span{display:block;font-size:13px;color:var(--muted);max-width:13ch;line-height:1.35;margin-top:5px}
-@media (max-width:560px){.mini{grid-template-columns:repeat(2,max-content)}}
+.prose p{font-size:15.5px;line-height:1.72;color:var(--ink2);max-width:60ch}
+.prose p+p{margin-top:11px}
+.night .prose p{color:var(--soft-night)}
+.prose b{color:var(--ink);font-weight:700}
+.night .prose b{color:var(--on-night)}
+.pull{margin-top:20px;padding-left:16px;border-left:3px solid var(--acc);font-size:clamp(1.02rem,1.3vw,1.16rem);font-weight:650;line-height:1.55;letter-spacing:-.01em;max-width:48ch}
+.night .pull{color:var(--on-night)}
+.facts{margin-top:18px;border-top:1px solid var(--rule)}
+.facts>div{display:grid;grid-template-columns:minmax(0,10.5rem) minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.facts h3{margin:3px 0 0;font:500 11px/1.45 var(--mono);letter-spacing:.06em;color:var(--acc)}
+.facts b{display:block;font-size:16.5px;font-weight:720;letter-spacing:-.02em;line-height:1.35}
+.facts p{font-size:14.5px;line-height:1.5;color:var(--ink2);margin-top:3px}
+.night .facts p{color:var(--soft-night)}
+.facts .big b{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.045em;line-height:1.1}
+.meta{font-size:15px;color:var(--ink2);line-height:1.6;margin:-6px 0 14px;max-width:62ch}
+.meta b{color:var(--acc);font-weight:700;margin-right:6px}
+.thumbs{display:grid;gap:8px}
+.thumbs.t2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.thumbs.t3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:5px}
+.list{margin:12px 0 0;padding:0;list-style:none;max-width:60ch}
+.list li{position:relative;padding-left:16px;margin:0 0 9px;font-size:15.5px;line-height:1.55;color:var(--ink2)}
+.list li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:2px;background:var(--acc)}
+.night .list li{color:var(--soft-night)}
+.list b{color:var(--ink);font-weight:700}
+.night .list b{color:var(--on-night)}
+.nums{display:grid;grid-template-columns:repeat(2,max-content);gap:18px 40px;margin-top:18px;border-top:1px solid var(--rule);padding-top:14px}
+.nums b{display:block;font-size:clamp(1.6rem,2.6vw,2.4rem);font-weight:780;letter-spacing:-.045em;line-height:1.05}
+.nums span{display:block;font-size:13.5px;color:var(--muted);line-height:1.4;margin-top:5px}
+.night .nums span{color:var(--dim-night)}
+.note{font:400 12px/1.5 var(--mono);color:var(--muted);margin-top:12px}
+.night .note{color:var(--dim-night)}
+.case-h{margin-bottom:16px}
+@media (max-width:760px){.facts>div{grid-template-columns:minmax(0,1fr);gap:4px}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<!-- 01 cover -->
+<style>
+.cover .q{font-size:clamp(2.3rem,4.4vw,4.4rem);font-weight:780;letter-spacing:-.05em;line-height:1.12;margin:0;text-wrap:balance}
+.cover .qe{margin-top:18px;font-size:clamp(1.05rem,1.5vw,1.3rem);font-weight:500;font-style:italic;letter-spacing:-.01em;color:var(--ink2)}
+.cover .qa{margin-top:8px;font:500 13px/1.55 var(--mono);color:var(--muted)}
+.cover .qa b{color:var(--ink);font-weight:500}
+.cover .qa span{display:block;font-size:12px}
+.cover .tag{margin-top:clamp(26px,4.5vh,44px);padding-top:18px;border-top:1px solid var(--rule);font-size:clamp(1.05rem,1.45vw,1.25rem);font-weight:650;letter-spacing:-.015em}
+.cover .who{margin-top:10px;font-size:15px;line-height:1.6;color:var(--ink2)}
+.cover .who b{color:var(--ink);font-weight:700}
 .mosaic{display:grid;gap:8px}
 .mosaic .row{display:flex;gap:8px}
 .mosaic figure{margin:0;flex:var(--r) 1 0;aspect-ratio:var(--r);border-radius:6px;overflow:hidden;background:#000}
 .mosaic img{width:100%;height:100%;object-fit:cover}
 </style>
-<section class="slide cover" id="overview">
-  <p class="kick"><span>Portfolio 2026</span><span>IP &amp; Brand Partnership</span><span>서울</span></p>
+<section class="slide cover" id="cover">
+  <p class="kick"><span>HANKYUM JEONG</span><b>IP &amp; BRAND PARTNERSHIP</b><span>Portfolio 2026</span></p>
   <div class="split">
     <div>
-      <h1 class="display sq" style="font-size:clamp(2.4rem,4.6vw,4.6rem)">이야기의 가치를 비즈니스로</h1>
-      <p class="lead">영화를 만드는 사람이자, 채널A에서 콘텐츠 IP와 브랜드를 잇는 사업을 만들어 온 크리에이티브 디렉터입니다.</p>
-      <p class="role"><b>정한겸</b> · Creative Director, 채널A 경영전략실 X-스페이스팀<br>한국예술종합학교 영상원 영화과 · 단편영화 〈갈대〉 각본·연출</p>
-      <div class="mini">
-        <div><b>20+</b><span>광고·콘텐츠 사업 수행</span></div>
-        <div><b>3건</b><span>LUUX 광고 계약 체결</span></div>
-        <div><b>10만+</b><span>방위사업청 유튜브 구독자</span></div>
-        <div><b>552만</b><span>〈까까죠〉 누적 조회수 (팀)</span></div>
-      </div>
+      <h1 class="q">“가장 개인적인 것이<br>가장 창의적인 것이다.”</h1>
+      <p class="qe">The most personal is the most creative.</p>
+      <p class="qa"><b>— Martin Scorsese</b><span>2020년 제92회 아카데미 시상식, 〈기생충〉 봉준호 감독의 감독상 수상 소감 중 인용</span></p>
+      <p class="tag">깊이 이해하는 것에서, 새로운 가능성은 시작됩니다.</p>
+      <p class="who"><b>정한겸</b> Hankyum Jeong<br>채널A Creative Director · 한국예술종합학교 영상원 영화과</p>
     </div>
     <div>
       <div class="mosaic">
@@ -140,7 +175,61 @@ p{margin:0}
   </div>
 </section>
 
-<!-- 2 film -->
+<!-- 02 philosophy -->
+<style>
+.phil .motto{margin-top:clamp(22px,4vh,40px);display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.2vw,2rem);font-weight:300;font-style:italic;letter-spacing:-.02em}
+.phil .motto::before{content:"";width:44px;height:3px;background:var(--acc);flex:none}
+.phil .lead{margin-top:22px}
+.phil .prose{border-left:1px solid var(--rule);padding-left:clamp(20px,3vw,44px)}
+.phil .prose p{font-size:16px}
+.phil .prose p:last-child{color:var(--ink);font-weight:650}
+@media (max-width:760px){.phil .prose{border-left:0;padding-left:0}}
+</style>
+<section class="slide soft phil" id="philosophy">
+  <p class="kick"><b>02</b><span>MY PHILOSOPHY</span><span>나의 IP 사업 철학</span></p>
+  <div class="split">
+    <div>
+      <h2 class="display sq" style="font-size:clamp(2.3rem,4.6vw,4.4rem);max-width:12ch">확장하기 전에, 깊이 이해해야 합니다</h2>
+      <p class="lead">IP를 다양한 산업으로 확장하는 것만큼이나 중요한 것은 그 IP가 가진 고유한 가치를 발견하는 일입니다.</p>
+      <p class="motto">Depth before expansion.</p>
+    </div>
+    <div class="prose">
+      <p>IP 사업은 하나의 콘텐츠를 여러 브랜드와 산업으로 확장하는 일입니다. 그러나 저는 확장의 가능성을 찾기 전에, 하나의 IP를 깊이 이해하는 과정이 선행되어야 한다고 생각합니다.</p>
+      <p>영화를 만들 때도 마찬가지였습니다. 대중적인 이야기를 만들기 위해 보편적인 소재를 찾기보다, 한 인물의 감정과 개인적인 경험을 깊이 들여다볼 때 오히려 더 많은 사람이 공감할 수 있는 이야기를 발견할 수 있었습니다.</p>
+      <p>브랜드 역시 저마다의 역사와 철학, 목적을 가지고 있습니다. 그 브랜드가 존재하는 이유와 대중에게 전달하고자 하는 가치를 깊이 이해할 때, 다른 브랜드에서는 만들어 낼 수 없는 고유한 콘텐츠와 사업을 기획할 수 있습니다.</p>
+      <p>저는 이러한 방식으로 콘텐츠를 만들고, 광고주를 이해하며, 새로운 사업을 기획해 왔습니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 approach -->
+<style>
+.appr .lead{margin-top:4px;max-width:60ch}
+.steps5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:clamp(26px,5vh,46px)}
+.steps5 div{border-top:2px solid #35505A;padding-top:14px}
+.steps5 div:first-child{border-top-color:var(--acc)}
+.steps5 i{display:block;font:normal 500 12px var(--mono);color:var(--dim-night)}
+.steps5 b{display:block;margin:6px 0 8px;font:600 clamp(1.15rem,1.7vw,1.5rem)/1.1 var(--mono);letter-spacing:.02em;color:var(--acc)}
+.steps5 p{font-size:15.5px;line-height:1.5;color:var(--on-night);font-weight:600;max-width:15ch}
+.axis{display:flex;align-items:center;gap:14px;margin-top:22px;font:500 11.5px var(--mono);letter-spacing:.12em;color:var(--dim-night)}
+.axis i{flex:1;height:2px;background:linear-gradient(90deg,var(--acc),#35505A)}
+@media (max-width:900px){.steps5{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}.steps5 p{max-width:none}}
+</style>
+<section class="slide night appr" id="approach">
+  <p class="kick"><b>03</b><span>MY APPROACH</span><span>FROM FILMMAKING TO IP BUSINESS</span></p>
+  <h2 class="sq" style="max-width:22ch">브랜드가 무엇을 말하고 싶은지보다, 왜 그것을 말하고 싶은지 고민합니다</h2>
+  <p class="lead">영화 연출에서 인물의 행동을 이해하려면 그 인물의 욕망과 동기를 먼저 이해해야 합니다. 브랜드를 이해하는 과정도 같습니다.</p>
+  <div class="steps5">
+    <div><i>01</i><b>WHY</b><p>이 브랜드는 왜 존재하는가?</p></div>
+    <div><i>02</i><b>VALUE</b><p>이 브랜드만이 가진 고유한 가치는 무엇인가?</p></div>
+    <div><i>03</i><b>AUDIENCE</b><p>그 가치가 대중에게 어떤 의미를 가질 수 있는가?</p></div>
+    <div><i>04</i><b>FORMAT</b><p>어떤 콘텐츠와 사업 형태로 표현할 것인가?</p></div>
+    <div><i>05</i><b>BUSINESS</b><p>이를 어떻게 지속적인 사업으로 발전시킬 것인가?</p></div>
+  </div>
+  <p class="axis"><span>DEPTH</span><i></i><span>EXPANSION</span></p>
+</section>
+
+<!-- 04 film -->
 <style>
 .film{background:#0A0B0B;color:#F1F3F3;--acc:#85CED1;--acc-fg:#0A0B0B;--rule:rgba(241,243,243,.14)}
 .film .kick{color:#8E9A9B}
@@ -163,10 +252,10 @@ p{margin:0}
 @media (max-width:760px){.film .top{grid-template-columns:minmax(0,1fr)}.crew{grid-template-columns:minmax(0,1fr)}.reel-strip{flex-wrap:wrap}.reel-strip figure:first-child{flex-basis:100%}}
 </style>
 <section class="slide film" id="film">
-  <p class="kick"><span>영화가 핵심 역량</span><span>단편영화 〈갈대〉 (2026) 각본·연출</span><span>성북청춘불패영화제 단편경쟁</span></p>
+  <p class="kick"><b>04</b><span>FILMMAKING</span><span>단편영화 〈갈대〉 (2026) 각본·연출 · 성북청춘불패영화제 단편경쟁</span></p>
   <div class="top">
-    <h2 class="sq" style="margin:0">영화를 만드는 사람, 콘텐츠로 사업을 만드는 사람</h2>
-    <p class="lead">영화는 촬영·미술·조명·음악 등 각 분야 전문가의 의견을 조율하며, 한정된 예산과 일정 안에서 하나의 결과물을 완성하는 일입니다. 이 경험이 지금 광고주, 제작사, 출연자, 소속사와 함께 사업을 만드는 기반입니다.</p>
+    <h2 class="sq" style="margin:0">한 편의 영화를 만들기 위해 여러 분야의 언어를 배웠습니다</h2>
+    <p class="lead">영화는 촬영·미술·조명·음악 등 각 분야 전문가의 언어로 대화하며, 한정된 예산과 일정 안에서 하나의 결과물을 완성하는 일입니다. 이 경험이 지금 광고주, 제작사, 출연자, 소속사와 함께 사업을 만드는 기반입니다.</p>
   </div>
   <div class="reel-strip">
     <figure style="--r:3.098"><img src="../img/reeds-close1.jpg" alt="〈갈대〉 스틸: 창가의 주인공 옆모습" loading="lazy"></figure>
@@ -182,77 +271,147 @@ p{margin:0}
   </div>
 </section>
 
-<!-- shared case styles -->
-<style>
-.meta{font-size:15px;color:var(--ink2);line-height:1.6;margin:-6px 0 14px;max-width:62ch}
-.meta b{color:var(--acc);font-weight:700;margin-right:6px}
-.thumbs{display:grid;gap:8px}
-.thumbs.t2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.thumbs.t3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:5px}
-.list{margin:12px 0 0;padding:0;list-style:none;max-width:60ch}
-.list li{position:relative;padding-left:16px;margin:0 0 9px;font-size:15.5px;line-height:1.55;color:var(--ink2)}
-.list li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:2px;background:var(--acc)}
-.night .list li{color:var(--soft-night)}
-.list b{color:var(--ink);font-weight:700}
-.night .list b{color:var(--on-night)}
-.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 24px;margin-top:clamp(18px,3vh,28px);border-top:1px solid var(--rule);padding-top:16px}
-.nums b{display:block;font-size:clamp(1.6rem,2.6vw,2.4rem);font-weight:780;letter-spacing:-.045em;line-height:1.05}
-.nums span{display:block;font-size:13.5px;color:var(--muted);line-height:1.4;margin-top:5px}
-.night .nums span{color:var(--dim-night)}
-.note{font:400 12px/1.5 var(--mono);color:var(--muted);margin-top:12px}
-.night .note{color:var(--dim-night)}
-@media (max-width:760px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.thumbs.t3{grid-template-columns:repeat(3,minmax(0,1fr))}}
-</style>
-
-<!-- 3 MG -->
+<!-- 05 case 01 MG -->
 <section class="slide" id="mg">
-  <p class="kick"><b>01</b><span>Brand Partnership</span><span>MG새마을금고 · 2026</span></p>
-  <div class="split">
+  <p class="kick"><b>05</b><span>CASE 01</span><span>BRAND PARTNERSHIP · MG새마을금고 · 2026</span></p>
+  <div class="split" style="align-items:start">
     <div>
-      <h2 class="sq">금융 브랜드 메시지를 2030이 찾아보는 예능으로</h2>
-      <p class="meta"><b>역할</b>〈금고수사대〉 메인 PD · 브랜디드 웹예능 4종 포맷 개발</p>
-      <ul class="list">
-        <li><b>금고수사대</b> 실제 지점에서 '수사비'를 인출해 지역 상권에 쓰는 지역 탐방 미션 예능 (경주·대전·전주)</li>
-        <li><b>쎄마을금고</b> MG새마을금고 선수단(씨름·배드민턴)과 팀 대결형 저축 서바이벌</li>
-        <li><b>MG시그널</b> '마음 통장' 등 브랜드 상품을 연출 장치로 쓴 연애 예능</li>
-        <li><b>특별창구</b> '창구 상담' 콘셉트의 영수증 기반 세대별 금융 조언</li>
-        <li>제안서·광고주 협의·출연 계약·표준제작비·납품까지 사업 운영</li>
-      </ul>
+      <h2 class="sq case-h">새마을금고는 왜 지역에 존재하는가</h2>
+      <div class="prose">
+        <p>MG새마을금고를 단순히 금융 상품을 판매하는 브랜드로 바라보지 않았습니다. 새마을금고가 다른 금융기관과 구별되는 지점은 지역을 기반으로 성장해 온 역사와 지역 공동체에 대한 가치라고 생각했습니다.</p>
+        <p>이러한 브랜드의 특성을 대중적인 예능 포맷으로 표현하고자 했습니다. 〈금고수사대〉에서는 출연자가 실제 새마을금고 지점에서 미션 비용을 인출하고, 지역 상권을 탐방하며 소비하도록 프로그램을 구성했습니다.</p>
+        <p>지역 상생이라는 메시지를 직접 설명하는 대신, 프로그램의 진행 방식 자체에 브랜드의 가치를 담았습니다.</p>
+      </div>
+      <p class="pull">브랜드를 예능에 삽입한 것이 아니라, 브랜드의 존재 이유에서 예능 포맷을 만들어 냈습니다.</p>
     </div>
     <div>
       <div class="thumbs t3"><img src="img/jeonju.jpg" alt="〈금고수사대〉 전주여행" loading="lazy"><img src="img/daejeon.jpg" alt="〈금고수사대〉 대전여행" loading="lazy"><img src="img/gyeongju.jpg" alt="〈금고수사대〉 경주여행" loading="lazy"></div>
       <p class="cap">〈금고수사대〉 전주 · 대전 · 경주편</p>
-      <p class="lead" style="margin-top:22px;font-size:clamp(1rem,1.3vw,1.15rem)">브랜드가 전달하고자 하는 '지역 상생'을, 광고가 아니라 예능의 재미 안에 담았습니다.</p>
+      <div class="facts">
+        <div><h3>BRAND VALUE</h3><div><b>지역 상생과 공동체</b><p>지역 주민과 지역 경제를 중심으로 성장해 온 금융기관.</p></div></div>
+        <div><h3>CREATIVE INTERPRETATION</h3><div><b>지역을 탐방하는 미션 예능</b><p>실제 금고에서 미션 비용을 인출하고, 지역 상권에서 소비하는 프로그램.</p></div></div>
+        <div class="big"><h3>BUSINESS OUTCOME</h3><div><b>4종</b><p>브랜디드 웹예능 포맷 공동 개발 · 〈금고수사대〉 메인 PD<br>〈금고수사대〉 〈쎄마을금고〉 〈MG시그널〉 〈특별창구〉</p></div></div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- 4 IP business -->
-<section class="slide soft" id="ipb">
-  <p class="kick"><b>02</b><span>IP Business</span><span>스튜디오 죠스 · 2026</span></p>
-  <div class="split">
+<!-- 06 case 02 DAPA -->
+<section class="slide night" id="dapa">
+  <p class="kick"><b>06</b><span>CASE 02</span><span>CONTENT STRATEGY &amp; AUDIENCE GROWTH · 방위사업청 · 2025 – 현재</span></p>
+  <div class="split" style="align-items:start">
     <div>
-      <h2 class="sq">자체 IP로 광고주가 찾아오는 구조를 만들다</h2>
-      <p class="meta"><b>역할</b>딜커머스 웹예능 〈까까죠〉 기획·촬영·편집 참여, 후속 커머스 콘텐츠 기획안 작성 (팀 프로젝트)</p>
-      <ul class="list">
-        <li>진행자가 제품을 소개하고 할인 딜을 제시하는 포맷으로 판매 목적과 콘텐츠 재미를 결합</li>
-        <li>에피소드마다 다른 광고주 제품을 다루는 구조로 콘텐츠 자체를 반복 판매 가능한 광고 상품으로 설계</li>
-        <li><b>R/S 셀럽 채널 사업 참여</b> 화제성이 곧 수익성은 아니라는 것, 광고 판매 가능성·조회수 수익·투입 인력과 제작비를 함께 봐야 한다는 것을 배웠습니다</li>
-      </ul>
-      <div class="nums" style="grid-template-columns:repeat(2,max-content)">
-        <div><b>10개사</b><span>공개 약 2개월 만의 광고주</span></div>
-        <div><b>552만 회</b><span>누적 조회수 (팀 운영)</span></div>
+      <h2 class="sq case-h">국민은 왜 방위산업을 알아야 하는가</h2>
+      <div class="prose">
+        <p>방위사업청의 콘텐츠를 기획할 때 가장 먼저 고민한 것은 국민이 왜 방위산업을 알아야 하는가였습니다. 방위산업은 국가 안보와 기술 발전에 밀접하게 연결되어 있지만, 전문적인 용어와 소재로 인해 일반 대중이 쉽게 관심을 갖기 어려운 분야이기도 합니다.</p>
+        <p>기존 밀리터리 팬덤에는 무기체계의 기술적 특징과 시각적 매력을 깊이 있게 전달하는 콘텐츠를 기획하고, 방위산업에 관심이 적었던 시청자에게는 예능과 크리에이터 협업을 통해 새로운 시청 동기를 제공하고자 했습니다. 기관의 홍보 목적을 깊이 이해한 뒤, 서로 다른 시청층의 관심사에 맞춰 콘텐츠의 표현 방식을 설계했습니다.</p>
+        <p>팀 운영 시작 시점 약 7만 명이었던 유튜브 구독자 수는 10만 명을 돌파했으며, 2026년 추가 콘텐츠 제작 계약도 수주했습니다.</p>
+      </div>
+    </div>
+    <div>
+      <div class="thumbs t2"><img src="../img/dapa-1.jpg" alt="방위사업청 16초 광고 영상 썸네일" loading="lazy"><img src="../img/dapa-2.jpg" alt="방위사업청 K-방산 16초 광고 영상 썸네일" loading="lazy"></div>
+      <p class="cap">방위사업청 16초 광고 영상</p>
+      <div class="facts">
+        <div><h3>INSTITUTIONAL PURPOSE</h3><div><b>국민과 방위산업 사이의 거리 좁히기</b><p>전문적인 기술과 정책을 국민이 이해하고 공감할 수 있도록 전달.</p></div></div>
+        <div><h3>CREATIVE INTERPRETATION</h3><div><b>기술에 대한 경이로움, 예능을 통한 호기심</b><p>시네마틱 영상과 크리에이터 협업을 통해 서로 다른 시청층에 접근.</p></div></div>
+      </div>
+      <div class="nums">
+        <div><b>+43%</b><span>구독자 성장 기여<br>약 7만 → 10만 돌파</span></div>
+        <div><b>추가 수주</b><span>2026년<br>콘텐츠 제작 계약</span></div>
+      </div>
+      <p class="note">자체 제작, 외부 협업 및 유료 광고를 포함한 팀 전체 운영 성과입니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 07 compare -->
+<style>
+.cmp{width:100%;border-collapse:collapse;margin-top:clamp(18px,3vh,30px);font-size:clamp(.98rem,1.25vw,1.12rem)}
+.cmp th,.cmp td{text-align:left;padding:15px 18px 15px 0;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.45}
+.cmp thead th{font:600 clamp(1.05rem,1.5vw,1.3rem)/1.2 var(--sans);letter-spacing:-.02em;border-bottom:2px solid var(--ink);padding-bottom:12px}
+.cmp tbody th{width:22%;font:500 12px/1.5 var(--mono);letter-spacing:.04em;color:var(--acc);padding-top:18px}
+.cmp td{width:39%;font-weight:600;color:var(--ink)}
+.cmp tr.q td{font-size:1.12em;font-weight:720;letter-spacing:-.02em}
+.cmp tr.out td{color:var(--acc);font-weight:720}
+@media (max-width:640px){.cmp thead{display:none}.cmp,.cmp tbody,.cmp tr,.cmp th,.cmp td{display:block;width:auto}.cmp tr{padding:12px 0;border-bottom:1px solid var(--rule)}.cmp th,.cmp td{border:0;padding:3px 0}.cmp tbody th,.cmp td{width:auto}.cmp td::before{content:attr(data-l);display:block;font:500 11px var(--mono);color:var(--muted)}}
+</style>
+<section class="slide soft" id="compare">
+  <p class="kick"><b>07</b><span>CASE 01 × CASE 02</span><span>ONE PHILOSOPHY, DIFFERENT INDUSTRIES</span></p>
+  <h2 class="sq">산업은 달라도, 출발점은 같았습니다</h2>
+  <p class="lead">MG새마을금고와 방위사업청은 서로 다른 산업이지만, 두 사업 모두 브랜드와 기관의 본질을 먼저 이해하는 데서 시작했습니다.</p>
+  <table class="cmp">
+    <thead><tr><th></th><th>MG새마을금고</th><th>방위사업청</th></tr></thead>
+    <tbody>
+      <tr class="q"><th>본질적인 질문</th><td data-l="MG새마을금고">왜 지역에 존재하는가?</td><td data-l="방위사업청">국민은 왜 방위산업을 알아야 하는가?</td></tr>
+      <tr><th>고유한 가치</th><td data-l="MG새마을금고">지역 상생</td><td data-l="방위사업청">국가 안보와 기술 발전</td></tr>
+      <tr><th>해결해야 할 과제</th><td data-l="MG새마을금고">젊은 소비자와의 거리</td><td data-l="방위사업청">전문적인 소재에 대한 진입장벽</td></tr>
+      <tr><th>창의적인 표현</th><td data-l="MG새마을금고">지역 탐방·연애·스포츠 예능</td><td data-l="방위사업청">시네마틱 영상·크리에이터 협업</td></tr>
+      <tr class="out"><th>사업 성과</th><td data-l="MG새마을금고">웹예능 4종 개발</td><td data-l="방위사업청">구독자 성장 및 추가 수주</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 08 case 03 kkakkajo -->
+<section class="slide" id="kkakkajo">
+  <p class="kick"><b>08</b><span>CASE 03</span><span>ORIGINAL IP &amp; COMMERCE · 스튜디오 죠스 〈까까죠〉 · 2026</span></p>
+  <div class="split" style="align-items:start">
+    <div>
+      <h2 class="sq case-h">광고를 위한 콘텐츠에서, 콘텐츠가 광고 상품이 되는 구조로</h2>
+      <div class="prose">
+        <p>외부 광고주의 요구에 맞춰 콘텐츠를 제작하는 사업뿐 아니라, 자체적으로 보유한 IP를 통해 광고주를 유치하는 사업에도 참여했습니다.</p>
+        <p>〈까까죠〉는 제품 소개와 할인 판매를 예능의 주요 포맷으로 활용한 딜커머스 콘텐츠입니다. 광고가 콘텐츠의 흐름을 방해하는 요소가 아니라, 콘텐츠를 구성하는 핵심 요소가 될 수 있는 사업 구조였습니다.</p>
+        <p>기획·촬영·편집에 참여하고 후속 커머스 콘텐츠를 기획하며, 하나의 고유한 콘텐츠 포맷이 여러 광고주와 지속적으로 협업할 수 있는 IP로 발전하는 과정을 경험했습니다.</p>
       </div>
     </div>
     <div>
       <div class="thumbs t2"><img src="img/kk1.jpg" alt="〈까까죠〉 여배우화장품 편 썸네일" loading="lazy"><img src="img/kk2.jpg" alt="〈까까죠〉 효소&amp;유산균 편 썸네일" loading="lazy"></div>
       <p class="cap">〈까까죠〉 대웅제약 이지듀 편 · CJ웰케어 편</p>
+      <p class="pull" style="margin-top:22px">제품을 소개하고 할인 혜택을 제공하는 행위 자체를 예능 포맷으로 발전시킨 자체 IP.</p>
+      <div class="nums">
+        <div><b>10개사</b><span>광고주 유치</span></div>
+        <div><b>552만</b><span>누적 조회수</span></div>
+      </div>
+      <p class="note">공개 약 2개월 기준 팀 전체 성과 · 기획·촬영·편집 및 후속 콘텐츠 기획 참여</p>
     </div>
   </div>
 </section>
 
-<!-- 5 IP & Licensing -->
+<!-- 09 case 04 LUUX -->
+<style>
+.clients{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.clients div{border-top:2px solid var(--ink);padding-top:10px}
+.clients b{display:block;font-size:16px;font-weight:720;letter-spacing:-.02em}
+.clients p{font-size:14px;line-height:1.45;color:var(--ink2);margin-top:4px}
+.clients i{display:inline-block;margin-top:8px;font:normal 500 11px/1.3 var(--mono);color:var(--acc)}
+@media (max-width:760px){.clients{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide soft" id="luux">
+  <p class="kick"><b>09</b><span>CASE 04</span><span>NEW BUSINESS DEVELOPMENT · 동아미디어그룹 LUUX · 2025 – 2026</span></p>
+  <div class="split" style="grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);align-items:start">
+    <div>
+      <h2 class="sq case-h">같은 매체라도, 브랜드마다 다른 이야기가 필요합니다</h2>
+      <div class="prose">
+        <p>동일한 광고 매체를 판매하더라도 브랜드마다 필요한 광고 상품은 다르다고 생각했습니다.</p>
+        <p>캐릭터 IP를 보유한 핑크퐁컴퍼니와 크리에이터 IP를 보유한 피식대학에는 전광판과 유튜브 콘텐츠를 결합한 광고 상품을 제안했습니다. 페리에 주에에는 브랜드의 특성과 광고 목적에 맞춰 옥외광고 단독 상품을 제안했습니다.</p>
+        <p>매체가 제공할 수 있는 기능을 중심으로 영업하기보다, 광고주가 가진 IP와 브랜드의 특성을 먼저 이해하고 그에 맞는 상품을 구성했습니다.</p>
+      </div>
+      <div class="clients">
+        <div><b>핑크퐁컴퍼니</b><p>캐릭터 IP의 매력과 디지털 확산</p><i>전광판 + 유튜브 콘텐츠</i></div>
+        <div><b>피식대학</b><p>크리에이터 IP와 온라인 콘텐츠의 연계</p><i>전광판 + 유튜브 콘텐츠</i></div>
+        <div><b>페리에 주에</b><p>브랜드 이미지에 부합하는 옥외광고</p><i>옥외광고 단독</i></div>
+      </div>
+      <div class="nums" style="grid-template-columns:max-content">
+        <div><b>3건</b><span>신규 광고 계약 체결</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="frame" style="max-height:64vh;aspect-ratio:680/1084;margin-left:auto;max-width:330px"><img src="img/luux-whale.jpg" alt="LUUX 원통형 커브드 디지털 사이니지 소개 이미지" loading="lazy"></div>
+      <p class="cap" style="text-align:right">LUUX · 동아미디어센터 원통형 커브드 사이니지</p>
+    </div>
+  </div>
+</section>
+
+<!-- 10 IP & licensing -->
 <style>
 .flow3{border:1px solid var(--rule);border-radius:12px;padding:18px 20px;background:rgba(255,255,255,.35)}
 .flow3 .hd,.flow3 .row{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1.15fr) 28px minmax(0,1fr);align-items:center}
@@ -267,10 +426,11 @@ p{margin:0}
 @media (max-width:640px){.flow3 .hd{display:none}.flow3 .row{grid-template-columns:minmax(0,1fr);gap:4px}.flow3 .ar{transform:rotate(90deg)}}
 </style>
 <section class="slide" id="ip">
-  <p class="kick"><b>03</b><span>IP &amp; Licensing</span><span>채널A · 동아미디어그룹</span></p>
+  <p class="kick"><b>10</b><span>IP &amp; LICENSING</span><span>채널A · 동아미디어그룹</span></p>
   <div class="split" style="grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)">
     <div>
-      <h2 class="sq">IP를 쓰는 조건을 확인하고, 새 플랫폼에 맞게 다시 씁니다</h2>
+      <h2 class="sq">방송 IP의 활용과 라이선스 관리</h2>
+      <p class="lead" style="margin-bottom:18px;font-size:clamp(1rem,1.3vw,1.15rem)">IP를 새 플랫폼으로 넓히기 전에, 그 IP를 쓸 수 있는 조건부터 확인합니다.</p>
       <p class="meta"><b>역할</b>방송 IP 디지털 활용과 라이선스 실무 메인 담당</p>
       <ul class="list">
         <li><b>외부 유튜브 채널 영상의 원본·라이선스 구매와 상업적 이용 조건 협의</b></li>
@@ -287,59 +447,37 @@ p{margin:0}
   </div>
 </section>
 
-<!-- 6 LUUX -->
-<section class="slide soft" id="luux">
-  <p class="kick"><b>04</b><span>New Business</span><span>동아미디어그룹 LUUX · 2025 – 2026</span></p>
-  <div class="split" style="grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)">
-    <div>
-      <h2 class="sq">그룹 매체에 콘텐츠를 더해 광고 상품을 팔다</h2>
-      <p class="meta"><b>역할</b>매체 론칭 준비부터 참여, 광고 상품 기획·영업·계약 메인 담당</p>
-      <ul class="list">
-        <li>캐릭터·크리에이터 IP 광고주에는 <b>LUUX 전광판 + 유튜브 디지털 콘텐츠</b> 크로스미디어 패키지</li>
-        <li>프리미엄 브랜드에는 브랜드 성격에 맞춘 옥외광고 단독 집행</li>
-        <li>런칭 준비: AI 협력사 미팅, 매체 네이밍 후보 10종 제안</li>
-      </ul>
-      <div class="nums" style="grid-template-columns:repeat(3,max-content)">
-        <div><b>핑크퐁컴퍼니</b><span>전광판 + 유튜브 패키지</span></div>
-        <div><b>피식대학</b><span>전광판 + 유튜브 패키지</span></div>
-        <div><b>페리에 주에</b><span>옥외광고</span></div>
-      </div>
-    </div>
-    <div>
-      <div class="frame" style="max-height:62vh;aspect-ratio:680/1084;margin-left:auto;max-width:330px"><img src="img/luux-whale.jpg" alt="LUUX 원통형 커브드 디지털 사이니지 소개 이미지" loading="lazy"></div>
-      <p class="cap" style="text-align:right">LUUX · 동아미디어센터 원통형 커브드 사이니지</p>
-    </div>
-  </div>
-</section>
-
-<!-- 7 DAPA -->
-<section class="slide night" id="dapa">
-  <p class="kick"><b>05</b><span>Audience Growth</span><span>방위사업청 · 2025 – 현재</span></p>
+<!-- 11 viability -->
+<style>
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:14px}
+.vs div{border-radius:10px;padding:18px 20px;background:rgba(255,255,255,.05);border:1px solid #2E4952}
+.vs div.biz{border-color:var(--acc);background:rgba(133,206,209,.08)}
+.vs h3{margin:0 0 12px;font:500 11.5px/1.4 var(--mono);letter-spacing:.06em;color:var(--dim-night)}
+.vs .biz h3{color:var(--acc)}
+.vs ul{margin:0;padding:0;list-style:none}
+.vs li{font-size:clamp(1rem,1.3vw,1.15rem);font-weight:650;line-height:1.4;padding:7px 0;border-top:1px solid #24404A;color:var(--on-night)}
+.vs div:not(.biz) li{color:var(--soft-night);font-weight:500}
+@media (max-width:760px){.vs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide night" id="viability">
+  <p class="kick"><b>11</b><span>BUSINESS VIABILITY</span><span>R/S 셀럽 채널 사업 참여</span></p>
   <div class="split">
     <div>
-      <h2 class="sq">비관심층을 크리에이터 팬덤으로 잇다</h2>
-      <p class="meta" style="color:var(--soft-night)"><b>역할</b>메인 PD · 채널 운영, 크리에이터 협업 제안·섭외, Google Ads 직접 운영</p>
-      <ul class="list">
-        <li>YouTube Studio에서 40–50대 남성 편중 확인 → 2030 반응 패턴을 제목·카피·썸네일에 적용</li>
-        <li>크리에이터 채널 10곳 협찬 문의 → 유튜브 채널 '180초'와 협업, 공동 게시로 팬덤 유입</li>
-        <li>2026년 추가 콘텐츠 제작 계약 수주</li>
-      </ul>
+      <h2 class="sq">콘텐츠의 흥행과 사업의 수익성은 다릅니다</h2>
+      <div class="prose" style="margin-top:6px">
+        <p>셀럽·전문가 채널을 기획·제작·운영하고 수익을 배분하는 R/S 채널 사업에 참여하며, 화제성이 곧 수익성은 아니라는 것을 배웠습니다.</p>
+        <p>사랑받는 콘텐츠가 지속 가능한 사업이 되려면, 광고 판매 가능성과 조회수 수익, 투입 인력과 제작비를 함께 봐야 합니다.</p>
+      </div>
+      <p class="pull">〈까까죠〉처럼 콘텐츠 자체가 반복해서 판매할 수 있는 광고 상품이 될 때, 흥행은 사업이 됩니다.</p>
     </div>
-    <div>
-      <div class="thumbs t2"><img src="../img/dapa-1.jpg" alt="방위사업청 16초 광고 영상 썸네일" loading="lazy"><img src="../img/dapa-2.jpg" alt="방위사업청 K-방산 16초 광고 영상 썸네일" loading="lazy"></div>
-      <p class="cap">방위사업청 16초 광고 영상</p>
+    <div class="vs">
+      <div><h3>흥행을 보여 주는 지표</h3><ul><li>조회수</li><li>화제성</li><li>구독자·팔로워</li></ul></div>
+      <div class="biz"><h3>사업을 결정하는 지표</h3><ul><li>광고 판매 가능성</li><li>조회수 수익</li><li>투입 인력과 제작비</li><li>권리와 수익 배분 조건</li></ul></div>
     </div>
   </div>
-  <div class="nums">
-    <div><b>7만 → 10만+</b><span>구독자, 팀 운영 시작 시점 대비 +43%</span></div>
-    <div><b>1,007만</b><span>2026년 조회수 (1~11월 초), 전년 대비 +57%</span></div>
-    <div><b>98.8만</b><span>'180초' 협업 4편 조회수</span></div>
-    <div><b>186.9만</b><span>16초 광고 영상, 2026년 채널 1위</span></div>
-  </div>
-  <p class="note">2026년 11월 기준 채널 전체 운영 성과로, 자체 제작 콘텐츠·외부 파트너 협업·유료 광고 집행 성과를 포함합니다.</p>
 </section>
 
-<!-- 8 operations -->
+<!-- 12 operations -->
 <style>
 .steps6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:clamp(16px,3vh,26px) 0}
 .steps6 div{border-top:3px solid var(--ink);padding-top:10px}
@@ -350,8 +488,8 @@ p{margin:0}
 @media (max-width:900px){.steps6{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:16px}}
 </style>
 <section class="slide" id="ops">
-  <p class="kick"><b>06</b><span>Commercial Operations</span><span>2024.12 – 현재</span></p>
-  <h2 class="sq">한 건의 사업을 정산과 후속 계약까지</h2>
+  <p class="kick"><b>12</b><span>COMMERCIAL OPERATIONS</span><span>2024.12 – 현재</span></p>
+  <h2 class="sq">사업 제안부터 계약, 그리고 다음 계약까지</h2>
   <div class="steps6">
     <div><i>01</i><b>발굴·제안</b><span>입찰 제안서, 광고주 협의</span></div>
     <div><i>02</i><b>예산·손익</b><span>표준제작비, 예상 손익 산정</span></div>
@@ -374,7 +512,7 @@ p{margin:0}
   </div>
 </section>
 
-<!-- 9 AI & trend -->
+<!-- 13 AI -->
 <style>
 .ai .chip{display:inline-flex;align-items:center;gap:12px;margin-top:6px;padding:10px 14px 10px 10px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid #2E4952}
 .ai .chip i{width:42px;height:42px;border-radius:6px;background:#85CED1;display:block}
@@ -388,10 +526,10 @@ p{margin:0}
 .bars b{color:var(--on-night);font-weight:500;text-align:right}
 </style>
 <section class="slide night ai" id="ai">
-  <p class="kick"><b>07</b><span>Trend &amp; AI</span></p>
+  <p class="kick"><b>13</b><span>TECHNOLOGY &amp; AI</span></p>
   <div class="split" style="align-items:start">
     <div>
-      <h2 class="sq">새로운 기술을 제작과 사업 모두에</h2>
+      <h2 class="sq">새로운 기술을 제작과 사업에 활용합니다</h2>
       <ul class="list">
         <li>생성형 AI 단편영화 BIFAN 2025 XR 특별전시 선정·상영</li>
         <li>생성형 AI 미디어아트, 2026 광화문 새해 타종 카운트다운 LUUX 상영</li>
@@ -411,31 +549,117 @@ p{margin:0}
   </div>
 </section>
 
-<!-- 10 contact -->
+<!-- 14 TVING -->
+<style>
+.tv .before{margin-top:clamp(22px,4vh,36px);border-top:1px solid var(--rule)}
+.tv .before div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--rule)}
+.tv .before span{font-size:15px;color:var(--muted)}
+.tv .before b{font-size:clamp(1.05rem,1.5vw,1.3rem);font-weight:720;letter-spacing:-.02em;line-height:1.35}
+.tv .prose{border-left:1px solid var(--rule);padding-left:clamp(20px,3vw,44px)}
+.tv .prose p:last-child{color:var(--ink);font-weight:650}
+@media (max-width:760px){.tv .prose{border-left:0;padding-left:0}.tv .before div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="slide soft tv" id="tving">
+  <p class="kick"><b>14</b><span>MY PERSPECTIVE ON TVING</span><span>THE NEXT POSSIBILITY OF IP</span></p>
+  <div class="split" style="align-items:start">
+    <div>
+      <h2 class="display sq" style="font-size:clamp(2.1rem,4vw,3.8rem);max-width:13ch">IP를 넓히기 위해, IP를 더 깊이 들여다보겠습니다</h2>
+      <div class="before">
+        <div><span>작품의 인지도 이전에</span><b>작품이 가진 고유한 매력을.</b></div>
+        <div><span>팬덤의 규모 이전에</span><b>팬들이 그 작품을 사랑하는 이유를.</b></div>
+        <div><span>브랜드의 규모 이전에</span><b>그 브랜드가 전달하고자 하는 가치를.</b></div>
+      </div>
+    </div>
+    <div class="prose">
+      <p>티빙에서 IP 사업을 기획하게 된다면, 가장 먼저 작품 자체를 깊이 이해하는 일에서 시작하고 싶습니다.</p>
+      <p>작품이 어떤 이야기를 하고 있는지, 시청자가 어떤 인물과 감정에 공감하는지, 팬덤이 본편 시청 이후에도 어떤 관심을 이어 가는지 살펴보겠습니다.</p>
+      <p>그리고 그 관심사와 가치를 공유할 수 있는 브랜드를 발굴하고 싶습니다. 단순히 인기 있는 콘텐츠에 광고주를 연결하는 것이 아니라, 콘텐츠와 브랜드가 만났을 때 비로소 만들어질 수 있는 새로운 이야기를 기획하는 것입니다.</p>
+      <p>영화의 기획개발과 연출을 경험한 사람으로서 작품의 서사와 캐릭터를 이해하고, 콘텐츠 사업을 운영해 온 사람으로서 권리, 제작비, 계약 조건과 수익성을 함께 검토하겠습니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 15 career -->
+<style>
+.cv3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin-top:clamp(18px,3vh,28px)}
+.cv3 h3{margin:0 0 4px;font:500 11.5px/1.4 var(--mono);letter-spacing:.06em;color:var(--acc);padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.cv3 dl{margin:0}
+.cv3 dt{margin-top:14px;font:500 12px var(--mono);color:var(--muted)}
+.cv3 dd{margin:3px 0 0;font-size:15.5px;font-weight:700;line-height:1.4;letter-spacing:-.01em}
+.cv3 dd span{display:block;font-size:14px;font-weight:400;color:var(--ink2);line-height:1.5;margin-top:2px;letter-spacing:0}
+.career .ctas{margin-top:clamp(22px,4vh,34px);display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
+.career .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;border:1px solid var(--ink);text-decoration:none;font-size:15px;font-weight:600}
+.career .btn.main{background:var(--acc);border-color:var(--acc);color:var(--acc-fg)}
+.career .btn:hover{filter:brightness(1.08)}
+.career .btn:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.career .mailto{margin-left:6px;font-size:15px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--acc);padding-bottom:2px}
+@media (max-width:900px){.cv3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide career" id="career">
+  <p class="kick"><b>15</b><span>CAREER</span><span>경력 · 학력 · 수상</span></p>
+  <h2 class="sq">경력·학력·수상</h2>
+  <div class="cv3">
+    <div>
+      <h3>경력</h3>
+      <dl>
+        <dt>2024.12 – 현재</dt>
+        <dd>채널A (동아미디어그룹) Creative Director<span>경영전략실 X-스페이스팀 · 인턴 2024.09 – 11<br>방위사업청, 한-아세안센터, KEIT, MG새마을금고, 금융결제원 등 20건 이상의 광고·콘텐츠 사업</span></dd>
+        <dt>2021 – 2024</dt>
+        <dd>프리랜서 영상 제작<span>촬영감독·조명감독·편집 · Mnet 《스트릿 우먼 파이터 2》 원 밀리언 MV 조명, 숏폼 드라마 《책방 트라이앵글》 촬영감독</span></dd>
+      </dl>
+    </div>
+    <div>
+      <h3>학력 · 기획개발</h3>
+      <dl>
+        <dt>2025.02 졸업</dt>
+        <dd>한국예술종합학교 영상원 영화과<span>학사(B.F.A.) · GPA 3.9 / 4.3</span></dd>
+        <dt>2023</dt>
+        <dd>한예종 × 스튜디오드래곤 산학협력<span>드라마 시리즈 기획개발 및 대본 집필 (약 1년)</span></dd>
+      </dl>
+    </div>
+    <div>
+      <h3>수상 · 상영 · 교육</h3>
+      <dl>
+        <dt>2026</dt>
+        <dd>채널A 특별상(개인)<span>입찰 사업 수행 성과</span></dd>
+        <dt>2026</dt>
+        <dd>단편영화 〈갈대〉 각본·연출<span>성북청춘불패영화제 단편 경쟁 등 상영</span></dd>
+        <dt>2025</dt>
+        <dd>생성형 AI 단편영화<span>BIFAN 2025 XR 특별전시 선정·상영</span></dd>
+        <dt>사내 교육</dt>
+        <dd>〈DEEP DIVE〉 기획 및 강의<span>동아미디어그룹 디지털 콘텐츠 제작 프로세스와 제작 윤리</span></dd>
+      </dl>
+    </div>
+  </div>
+  <div class="ctas">
+    <a class="btn main" href="Jeong-Hankyum-TVING-Career.pdf" download>상세 경력기술서 (PDF)</a>
+    <a class="btn" href="https://youtu.be/sbwxqmxsMBQ" target="_blank" rel="noopener">쇼릴 보기 (YouTube)</a>
+    <a class="mailto" href="mailto:hankyum.film@gmail.com">hankyum.film@gmail.com</a>
+  </div>
+  <p class="note">고객사 계약 금액 등 기밀 정보는 싣지 않았습니다.</p>
+</section>
+
+<!-- 16 closing -->
 <style>
 .contact{background:var(--night) url("../img/sky.jpg") center/cover no-repeat;color:#F2F8F8;--acc:#85CED1;--acc-fg:#10222A}
 .contact::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,34,42,.92),rgba(16,34,42,.5))}
 .contact>*{position:relative}
 .contact .kick{color:var(--soft-night)}
-.mail{align-self:flex-start;display:inline-block;margin-top:30px;font-size:clamp(1.2rem,2.2vw,1.8rem);font-weight:650;letter-spacing:-.02em;text-decoration:none;border-bottom:2px solid var(--acc);padding-bottom:4px;overflow-wrap:anywhere}
-.ctas{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;border:1px solid rgba(232,241,241,.55);text-decoration:none;font-size:15px;font-weight:600}
-.btn.main{background:var(--acc);border-color:var(--acc);color:var(--acc-fg)}
-.btn:hover{border-color:#fff}
-.btn:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-.contact .where{margin-top:18px;font-size:14.5px;color:var(--soft-night)}
+.contact .eng{margin-top:18px;font-size:clamp(1.1rem,1.8vw,1.5rem);font-weight:300;font-style:italic;letter-spacing:-.01em;color:#DCE9EA}
+.contact .lead{margin-top:clamp(22px,4vh,36px);color:#D2E0E1;max-width:60ch}
+.contact .sign{margin-top:22px;font-size:15px;color:var(--soft-night)}
+.contact .sign b{color:#fff;font-weight:700;margin-right:6px}
+.contact .sign a{margin-left:12px;text-decoration:none;border-bottom:1px solid var(--acc)}
 </style>
-<section class="slide contact" id="contact">
-  <p class="kick"><span>연락처 · 경력기술서</span></p>
-  <h2 class="display sq" style="max-width:18ch">IP와 브랜드가 함께 성장하는 사업을 만들겠습니다</h2>
-  <a class="mail" href="mailto:hankyum.film@gmail.com">hankyum.film@gmail.com</a>
-  <div class="ctas">
-    <a class="btn main" href="Jeong-Hankyum-TVING-Career.pdf" download>상세 경력기술서 (PDF)</a>
-    <a class="btn" href="https://youtu.be/sbwxqmxsMBQ" target="_blank" rel="noopener">쇼릴 보기 (YouTube)</a>
-  </div>
-  <p class="where">서울 · 고객사 계약 금액 등 기밀 정보는 싣지 않았습니다</p>
+<section class="slide contact" id="closing">
+  <p class="kick"><span>HANKYUM JEONG</span><span>IP &amp; BRAND PARTNERSHIP</span></p>
+  <h2 class="display sq" style="max-width:14ch">깊이 이해할수록, 더 멀리 확장할 수 있습니다</h2>
+  <p class="eng">The deeper we understand,<br>the further we can expand.</p>
+  <p class="lead">영화를 통해 하나의 이야기를 깊이 들여다보는 법을 배웠습니다.<br>이제 그 시선으로 콘텐츠 IP의 새로운 사업적 가능성을 발견하고 싶습니다.</p>
+  <p class="sign"><b>정한겸</b>Hankyum Jeong<a href="mailto:hankyum.film@gmail.com">hankyum.film@gmail.com</a></p>
 </section>
 </main>
+
 <style>
 .hud{position:fixed;left:var(--gut);right:var(--gut);bottom:18px;z-index:8;display:flex;align-items:center;justify-content:space-between;gap:12px;font:500 12.5px var(--mono);color:var(--muted);pointer-events:none;transition:color .4s}
 .hud.dark{color:var(--dim-night);--acc:#85CED1}
@@ -463,7 +687,7 @@ p{margin:0}
   const nav = document.getElementById('nav');
   const bar = document.getElementById('bar');
   const navLinks = [...nav.querySelectorAll('.links a[data-go]')];
-  const groups = { overview: 'overview', film: 'film', mg: 'mg', ipb: 'ipb', ip: 'ipb', luux: 'ipb', dapa: 'dapa', ops: 'dapa', ai: 'ai', contact: 'contact' };
+  const groups = { cover: '', philosophy: 'philosophy', approach: 'philosophy', film: 'film', mg: 'mg', dapa: 'mg', compare: 'mg', kkakkajo: 'mg', luux: 'mg', ip: 'ip', viability: 'ip', ops: 'ops', ai: 'ops', tving: 'tving', career: 'career', closing: 'career' };
   const pad = n => String(n).padStart(2, '0');
   document.getElementById('tot').textContent = pad(slides.length);
   document.documentElement.classList.add('js');
