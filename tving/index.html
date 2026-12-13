@@ -73,7 +73,7 @@ p{margin:0}
 .case h3{margin:0 0 6px;font:500 11.5px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
 .case p{font-size:15px;line-height:1.5;color:var(--ink2)}
 .night .case p{color:var(--soft-night)}
-@media (max-width:760px){.split{grid-template-columns:minmax(0,1fr)}.case,.case.three{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){.split,.split[style]{grid-template-columns:minmax(0,1fr)!important}.case,.case.three{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -422,17 +422,20 @@ p{margin:0}
 
 <!-- 10 IP & licensing -->
 <style>
-.flow3{border:1px solid var(--rule);border-radius:12px;padding:18px 20px;background:rgba(255,255,255,.35)}
-.flow3 .hd,.flow3 .row{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1.15fr) 28px minmax(0,1fr);align-items:center}
-.flow3 .hd{font:500 12px var(--mono);color:var(--muted);margin-bottom:10px}
-.flow3 .row+.row{margin-top:10px}
-.flow3 .bx{border-radius:8px;padding:10px 12px;font-size:13.5px;line-height:1.4;background:rgba(255,255,255,.7)}
-.flow3 .bx b{display:block;font-size:14.5px}
-.flow3 .bx i{font-style:normal;color:var(--muted);font-size:12.5px}
-.flow3 .mid{background:var(--acc);color:#fff}
-.flow3 .mid i{color:#CFE7E8}
-.flow3 .ar{text-align:center;color:var(--acc);font-weight:800}
-@media (max-width:640px){.flow3 .hd{display:none}.flow3 .row{grid-template-columns:minmax(0,1fr);gap:4px}.flow3 .ar{transform:rotate(90deg)}}
+.ipt{align-self:center}
+.ipt .hd,.ipt .row{display:grid;grid-template-columns:2rem minmax(0,1fr) minmax(0,1.08fr) minmax(0,1fr);column-gap:34px;align-items:center}
+.ipt .hd{padding:0 0 14px;font-size:12px;font-weight:400;letter-spacing:.04em;color:var(--muted)}
+.ipt .row{padding:20px 0;border-top:1px solid rgba(14,26,28,.16)}
+.ipt .row:last-child{border-bottom:1px solid rgba(14,26,28,.16)}
+.ipt i{font:normal 500 12px var(--mono);color:var(--muted)}
+.ipt .c{position:relative}
+.ipt .c b{display:block;font-size:15.5px;font-weight:720;letter-spacing:-.02em;line-height:1.3}
+.ipt .c span{display:block;margin-top:3px;font-size:12.5px;line-height:1.4;color:var(--muted)}
+.ipt .key{background:var(--acc);color:#fff;border-radius:4px;padding:10px 14px}
+.ipt .key span{color:#BFE3E5}
+.ipt .key::before,.ipt .out::before{content:"";position:absolute;top:50%;left:-30px;width:24px;height:1px;background:rgba(14,26,28,.45)}
+.ipt .key::after,.ipt .out::after{content:"";position:absolute;top:50%;left:-11px;width:5px;height:5px;border-top:1px solid rgba(14,26,28,.6);border-right:1px solid rgba(14,26,28,.6);transform:translateY(-50%) rotate(45deg)}
+@media (max-width:640px){.ipt .hd{display:none}.ipt .row{grid-template-columns:2rem minmax(0,1fr);row-gap:10px}.ipt .row>.c{grid-column:2}.ipt .row>i{grid-row:1}.ipt .key::before,.ipt .out::before,.ipt .key::after,.ipt .out::after{display:none}}
 </style>
 <section class="slide" id="ip">
   <p class="kick"><b>10</b><span>IP &amp; LICENSING</span><span>채널A · 동아미디어그룹</span></p>
@@ -447,11 +450,11 @@ p{margin:0}
         <li>동아일보 히어로콘텐츠 〈크랙〉을 TouchDesigner 미디어아트로 재가공</li>
       </ul>
     </div>
-    <div class="flow3">
-      <div class="hd"><span>원천 IP</span><span></span><span>가공 · 권리</span><span></span><span>활용 · 유통</span></div>
-      <div class="row"><div class="bx"><b>방송 IP</b><i>〈티처스〉 등</i></div><div class="ar">→</div><div class="bx mid"><b>쇼츠 2차 가공</b><i>라이선스 · 화이트리스트</i></div><div class="ar">→</div><div class="bx"><b>유튜브 유통</b><i>채널 운영 · 프리롤 광고</i></div></div>
-      <div class="row"><div class="bx"><b>외부 영상</b><i>유튜브 채널 원본</i></div><div class="ar">→</div><div class="bx mid"><b>라이선스 구매</b><i>상업적 이용 조건 협의</i></div><div class="ar">→</div><div class="bx"><b>채널A 콘텐츠</b><i>자체 콘텐츠에 활용</i></div></div>
-      <div class="row"><div class="bx"><b>기사 · 매체 IP</b><i>〈크랙〉 · LUUX</i></div><div class="ar">→</div><div class="bx mid"><b>미디어아트</b><i>TouchDesigner · 생성형 AI</i></div><div class="ar">→</div><div class="bx"><b>공공 공간 상영</b><i>광화문 새해 타종</i></div></div>
+    <div class="ipt">
+      <div class="hd"><span></span><span>원천 IP</span><span>가공 · 권리</span><span>활용 · 유통</span></div>
+      <div class="row"><i>01</i><div class="c"><b>방송 IP</b><span>〈티처스〉 등</span></div><div class="c key"><b>쇼츠 재가공</b><span>라이선스 · 화이트리스트</span></div><div class="c out"><b>유튜브 유통</b><span>채널 운영 · 프리롤 광고</span></div></div>
+      <div class="row"><i>02</i><div class="c"><b>외부 영상</b><span>유튜브 채널 원본</span></div><div class="c key"><b>라이선스 확보</b><span>상업적 이용 조건 협의</span></div><div class="c out"><b>채널A 콘텐츠 활용</b><span>자체 콘텐츠 편입</span></div></div>
+      <div class="row"><i>03</i><div class="c"><b>기사 · 매체 IP</b><span>〈크랙〉 · LUUX</span></div><div class="c key"><b>미디어아트 전환</b><span>TouchDesigner · 생성형 AI</span></div><div class="c out"><b>공공 상영</b><span>광화문 새해 타종</span></div></div>
     </div>
   </div>
 </section>
