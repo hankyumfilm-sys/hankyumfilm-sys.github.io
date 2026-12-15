@@ -157,13 +157,14 @@ tfoot td{font-weight:750;color:var(--ink);border-bottom:0;border-top:1.5px solid
 
 .end{background:var(--aqua);color:var(--ink);padding:clamp(56px,10vh,110px) var(--gut)}
 .end p.big{font-size:clamp(1.8rem,4.2vw,3.5rem);font-weight:800;letter-spacing:-.045em;line-height:1.22}
+.end .sub{margin-top:20px;font-size:clamp(1.03rem,1.35vw,1.2rem);max-width:48em}
 .end .ln{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:34px;font-size:1.1rem}
 .end a{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px}
 @media (max-width:760px){.hero h1{font-size:8.7vw}}
 @media (max-width:600px){
   .camp table{min-width:0;font-size:15px}
-  .camp col:nth-child(1){width:24%!important}.camp col:nth-child(2),.camp col:nth-child(3){width:38%!important}.camp col:nth-child(4){width:0!important}
-  .camp th:nth-child(4),.camp td:nth-child(4){display:none}
+  .camp col:nth-child(1){width:24%!important}.camp col:nth-child(2),.camp col:nth-child(3){width:38%!important}.camp col:nth-child(n+4){width:0!important}
+  .camp th:nth-child(n+4),.camp td:nth-child(n+4){display:none}
   .camp th,.camp td{padding-left:10px;padding-right:6px}
   .camp .b{gap:7px}.camp .b i{width:calc((100% - 36px)*var(--v)/100)}
   .ev table{min-width:0!important;font-size:15px}
@@ -209,8 +210,8 @@ tfoot td{font-weight:750;color:var(--ink);border-bottom:0;border-top:1.5px solid
   <div class="sheet" role="group" aria-label="공고 업무와 경험 대조표">
     <div class="r head"><span>공고의 담당업무</span><span>해 온 일</span><span class="m">확인</span></div>
     <a class="r" href="#agency"><span class="duty">광고대행사 커뮤니케이션, 마케팅 기획과 운영</span><span>MG새마을금고, 금융결제원, 방위사업청 등의 광고를 대행하며 광고주, 제작사, 협업 채널을 조율</span><span class="m"><svg class="mark" style="--i:0" role="img" aria-label="직접 해 온 일"><use href="#o"/></svg></span></a>
-    <a class="r" href="#event"><span class="duty">광고 연계 이벤트 운영</span><span>유튜브 광고와 함께 연 댓글 이벤트 등 3건의 공지, 추첨 발표, 경품 안내</span><span class="m"><svg class="mark" style="--i:1" role="img" aria-label="직접 해 온 일"><use href="#o"/></svg></span></a>
-    <a class="r" href="#review"><span class="duty">온라인 신용대출 광고물 심의필 관리</span><span>MG새마을금고 콘텐츠 심의필 관리, 방위사업청 콘텐츠 보안성 검토 대응</span><span class="m"><svg class="mark" style="--i:2" role="img" aria-label="직접 해 온 일"><use href="#o"/></svg></span></a>
+    <a class="r" href="#event"><span class="duty">광고 연계 이벤트 운영</span><span>유튜브 광고와 연계한 댓글 이벤트 등 4건을 기획하고 운영</span><span class="m"><svg class="mark" style="--i:1" role="img" aria-label="직접 해 온 일"><use href="#o"/></svg></span></a>
+    <a class="r" href="#review"><span class="duty">온라인 신용대출 광고물 심의필 관리</span><span>MG새마을금고 심의 의견을 반영한 소재 수정, 방위사업청 보안성 검토 대응</span><span class="m"><svg class="mark" style="--i:2" role="img" aria-label="직접 해 온 일"><use href="#o"/></svg></span></a>
     <a class="r" href="#settle"><span class="duty">광고비 정산과 집행 내역 대조</span><span>캠페인별 집행 기간과 광고비 정리, 매출과 비용 차액 산정, 세금계산서 발행</span><span class="m"><svg class="mark" style="--i:3" role="img" aria-label="직접 해 온 일"><use href="#o"/></svg></span></a>
   </div>
 </section>
@@ -233,35 +234,37 @@ tfoot td{font-weight:750;color:var(--ink);border-bottom:0;border-top:1.5px solid
     <h3>제안부터 보고까지 맡은 일</h3>
     <dl class="facts">
       <dt>제안과 협의</dt><dd>제안서와 착수보고서 작성, 광고주 협의, 검수 의견 반영</dd>
-      <dt>심의</dt><dd>MG새마을금고 콘텐츠 심의필 관리</dd>
+      <dt>심의</dt><dd>심의필 관리. 심의 의견을 반영해 광고 소재 수정, 협업 콘텐츠의 광고 표기 확인</dd>
       <dt>광고 집행</dt><dd>유튜브와 인스타그램 광고 집행 예산 편성, 사내 기안 작성</dd>
       <dt>제작 관리</dt><dd>표준제작비 산정, 출연 조건 협의와 계약, 제작사 일정 관리</dd>
       <dt>보고</dt><dd>콘텐츠 반응과 다음 달 운영 방향을 담은 월간 용역보고서 작성</dd>
     </dl>
     <p class="small">2026년 9월부터 유튜브에 차례로 공개했습니다. 키크니 작가와 협업한 인스타툰은 8월에 발행해 좋아요 3,400건을 받았습니다.</p>
+    <h3>또 다른 금융 사업, 금융결제원 예금토큰</h3>
+    <p class="t">새로운 금융 서비스인 예금토큰을 소비자 눈높이에서 전하기 위해, 실제 결제 경험을 중심으로 한 체험형 웹예능을 기획하고 제작했습니다. 광고주 협의와 수정, 항목별 예산 편성까지 맡았습니다.</p>
   </div>
 </section>
 
 <section class="row" id="ads">
   <div class="ask"><div>지원 직무<strong>온라인 광고운영</strong></div></div>
   <div>
-    <h2>절반의 예산을 쓴 캠페인이<br> 조회는 가장 많았습니다</h2>
+    <h2>광고비를 절반만 쓴 캠페인이<br> 조회는 가장 많았습니다</h2>
     <p class="t">방위사업청과 유튜브 채널 ‘180초’의 협업 영상을 알리려고 2026년 10월 말부터 11월 초까지 유튜브 인스트림 광고를 네 번 집행했습니다. Google Ads에서 직접 운영하고, 끝난 뒤에는 지면, 기기, 시청층, 시간대별로 결과를 나눠 보고했습니다.</p>
-    <div class="camp scroll" tabindex="0" role="region" aria-label="캠페인별 예산과 조회 비교">
+    <div class="camp scroll" tabindex="0" role="region" aria-label="캠페인별 광고비, 조회, 조회당 비용 비교">
       <table>
-        <colgroup><col style="width:15%"><col style="width:32%"><col style="width:32%"><col style="width:21%"></colgroup>
-        <thead><tr><th>캠페인</th><th>예산</th><th>조회</th><th>유튜브 지면 비중</th></tr></thead>
+        <colgroup><col style="width:15%"><col style="width:22%"><col style="width:22%"><col style="width:22%"><col style="width:19%"></colgroup>
+        <thead><tr><th>캠페인</th><th>집행 광고비</th><th>조회</th><th>조회당 비용</th><th>유튜브 지면 비중</th></tr></thead>
         <tbody>
-          <tr><td>첫 번째</td><td><div class="b" style="--v:100"><i></i>100</div></td><td><div class="b v" style="--v:80"><i></i>80</div></td><td>37%</td></tr>
-          <tr class="hit"><td>두 번째</td><td><div class="b" style="--v:50"><i></i>50</div></td><td><div class="b v" style="--v:100"><i></i>100</div></td><td>68%</td></tr>
-          <tr><td>세 번째</td><td><div class="b" style="--v:100"><i></i>100</div></td><td><div class="b v" style="--v:81"><i></i>81</div></td><td>37%</td></tr>
-          <tr><td>네 번째</td><td><div class="b" style="--v:100"><i></i>100</div></td><td><div class="b v" style="--v:75"><i></i>75</div></td><td>46%</td></tr>
+          <tr><td>첫 번째</td><td><div class="b" style="--v:99"><i></i>99</div></td><td><div class="b v" style="--v:80"><i></i>80</div></td><td><div class="b" style="--v:94"><i></i>94</div></td><td>37%</td></tr>
+          <tr class="hit"><td>두 번째</td><td><div class="b" style="--v:50"><i></i>50</div></td><td><div class="b v" style="--v:100"><i></i>100</div></td><td><div class="b" style="--v:38"><i></i>38</div></td><td>68%</td></tr>
+          <tr><td>세 번째</td><td><div class="b" style="--v:100"><i></i>100</div></td><td><div class="b v" style="--v:81"><i></i>81</div></td><td><div class="b" style="--v:93"><i></i>93</div></td><td>37%</td></tr>
+          <tr><td>네 번째</td><td><div class="b" style="--v:100"><i></i>100</div></td><td><div class="b v" style="--v:75"><i></i>75</div></td><td><div class="b" style="--v:100"><i></i>100</div></td><td>46%</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="small">예산과 조회는 가장 큰 값을 100으로 놓은 비율이고, 유튜브 지면 비중은 조회 기준입니다. 실제 금액은 고객사 자료라 싣지 않았고, 노출과 조회 수는 지원 서류에 적었습니다.</p>
+    <p class="small">실제 집행한 광고비 기준이며, 가장 큰 값을 100으로 놓은 비율입니다. 유튜브 지면 비중은 조회 기준입니다. 금액은 고객사 자료라 싣지 않았고, 노출과 조회 수는 지원 서류에 적었습니다.</p>
     <h3>이 결과를 이렇게 읽었습니다</h3>
-    <p class="t">두 번째 캠페인은 25~44세가 많이 봤고, 조회의 68%가 유튜브 지면에서 나왔습니다. 조회율도 가장 높았습니다. 45~64세와 디스플레이 지면의 비중이 컸던 첫 번째와 세 번째는 노출이 많았지만 조회율은 절반 수준이었습니다. 그래서 예산을 늘리자고 말하기 전에 지면과 시청층부터 나눠 봅니다.</p>
+    <p class="t">두 번째 캠페인은 25~44세가 많이 봤고, 조회의 68%가 유튜브 지면에서 나왔습니다. 조회율도 가장 높았고, 조회당 비용은 나머지 캠페인의 약 40% 수준이었습니다. 45~64세와 디스플레이 지면의 비중이 컸던 첫 번째와 세 번째는 노출이 많았지만 조회율은 절반 수준이었습니다. 단순히 노출을 늘리기보다 광고 목적에 맞는 타깃과 지면을 먼저 검토해야 한다는 것을 배웠습니다.</p>
     <h3>그 밖의 광고 집행</h3>
     <ul class="did">
       <li>식품의약품안전처의 채널A 유튜브 프리롤 광고: 계약 기안, 계약서 작성, 집행 진행</li>
@@ -301,12 +304,13 @@ tfoot td{font-weight:750;color:var(--ink);border-bottom:0;border-top:1.5px solid
 <section class="row" id="event">
   <div class="ask"><div>공고의 업무<strong>광고 연계 이벤트 운영</strong></div><svg class="mark" aria-hidden="true"><use href="#o"/></svg></div>
   <div>
-    <h2>이벤트 공지는 약속이라서<br> 날짜와 요일까지 맞춰 봅니다</h2>
-    <p class="t">방위사업청 유튜브에서 댓글 이벤트 3건을 운영했습니다. ‘180초’ 이벤트는 유튜브 광고를 집행하는 기간에 맞춰 열어, 광고로 들어온 시청자가 구독과 댓글까지 이어지도록 맞췄습니다.</p>
+    <h2>광고로 만난 관심을<br> 참여로 이어지게 합니다</h2>
+    <p class="t">방위사업청 유튜브에서 댓글 이벤트 4건을 기획하고 운영했습니다. 16초 광고 영상과 연계한 이벤트에서는 영상 댓글 819개가 달렸고, 광고와 이벤트를 묶는 방식은 이후 ‘180초’ 협업 영상에도 적용했습니다.</p>
     <div class="scroll ev" style="margin-top:30px" tabindex="0" role="region" aria-label="이벤트 목록">
       <table style="min-width:640px">
         <thead><tr><th>이벤트</th><th>시기</th><th>참여 방법</th><th>경품</th></tr></thead>
         <tbody>
+          <tr><td><b>16초 광고 영상 연계, 우리가 지키는 일상</b></td><td>2026년 하반기</td><td>영상 시청, 지키고 싶은 일상을 댓글로</td><td>모바일 금액권</td></tr>
           <tr><td><b>‘180초’ 협업 영상 시청 소감</b></td><td>2026년 10~11월</td><td>구독, 시청, 감상 댓글, 참여 인증</td><td>모바일 상품권 20명</td></tr>
           <tr><td><b>구독자 10만 명 기념, 나의 방사청 입덕 영상</b></td><td>2026년 11월</td><td>구독, 영상과 이유를 댓글로</td><td>모바일 교환권 20명</td></tr>
           <tr><td><b>개청 20주년 특별 영상 시청</b></td><td>2026년 1월 발표</td><td>시청 후 댓글</td><td>조립 블록 10명</td></tr>
@@ -315,12 +319,12 @@ tfoot td{font-weight:750;color:var(--ink);border-bottom:0;border-top:1.5px solid
     </div>
     <h3>공지를 올리기 전에 확인하는 것</h3>
     <ul class="check">
-      <li><svg aria-hidden="true"><use href="#c"/></svg><span>기간과 발표일의 날짜, 요일이 글과 이미지에서 같은지</span></li>
+      <li><svg aria-hidden="true"><use href="#c"/></svg><span>이벤트 기간과 발표일이 광고 일정과 맞는지</span></li>
       <li><svg aria-hidden="true"><use href="#c"/></svg><span>경품 이름과 수량, 쓸 수 있는 곳이 정확한지</span></li>
       <li><svg aria-hidden="true"><use href="#c"/></svg><span>중복 참여와 추첨 제외 기준이 적혀 있는지</span></li>
       <li><svg aria-hidden="true"><use href="#c"/></svg><span>개인정보를 어디에 쓰고 언제 폐기하는지</span></li>
       <li><svg aria-hidden="true"><use href="#c"/></svg><span>당첨 취소와 경품 변경 조건이 빠지지 않았는지</span></li>
-      <li><svg aria-hidden="true"><use href="#c"/></svg><span>다른 이벤트와 기간이 겹치지 않는지</span></li>
+      <li><svg aria-hidden="true"><use href="#c"/></svg><span>공지 글과 홍보 이미지의 내용이 같은지</span></li>
     </ul>
   </div>
 </section>
@@ -329,7 +333,7 @@ tfoot td{font-weight:750;color:var(--ink);border-bottom:0;border-top:1.5px solid
   <div class="ask"><div>공고의 업무<strong>온라인 신용대출 광고물 심의필 관리</strong></div><svg class="mark" aria-hidden="true"><use href="#o"/></svg></div>
   <div>
     <h2>심의를 거쳐<br> 내보내는 일을 해 왔습니다</h2>
-    <p class="t">MG새마을금고 콘텐츠를 맡으며 심의필 관리를 함께 했습니다. 금융 브랜드의 콘텐츠는 잘 만드는 것만큼 확인을 마치고 내보내는 일이 중요했습니다.</p>
+    <p class="t">MG새마을금고에서 심의필 관리를 맡아 심의 의견을 받고 광고 소재를 수정했습니다. 금융 광고는 완성도만큼 정확한 정보 전달과 심의 절차, 일정 관리가 중요해서, 기획 단계부터 심의와 수정에 필요한 기간을 고려해 왔습니다.</p>
     <p class="t">방위사업청 영상은 공개하기 전에 방산업체와 사업팀의 보안성 검토를 거칩니다. 모자이크와 블러 요청을 받아 반영하고, 광고주 검수까지 마친 뒤에 올렸습니다.</p>
     <h3>신용대출 광고에서 먼저 확인할 것</h3>
     <ul class="check">
@@ -345,10 +349,10 @@ tfoot td{font-weight:750;color:var(--ink);border-bottom:0;border-top:1.5px solid
 <section class="row" id="settle">
   <div class="ask"><div>공고의 업무<strong>광고비 정산과 집행 내역 대조</strong></div><svg class="mark" aria-hidden="true"><use href="#o"/></svg></div>
   <div>
-    <h2>계획한 돈, 쓴 돈, 청구된 돈을<br> 한 줄에 놓고 봅니다</h2>
-    <p class="t">광고를 대행하면 돈의 흐름을 양쪽에서 보게 됩니다. 광고주에게는 쓴 내역을 설명하고, 회사에는 남는 금액을 보고해야 했습니다.</p>
+    <h2>제안부터 집행,<br> 정산까지 관리합니다</h2>
+    <p class="t">광고주에게는 집행 내역을 정리해 공유하고, 사내에는 사업별 매출과 비용의 차액을 산정해 보고했습니다.</p>
     <dl class="facts" style="margin-top:28px">
-      <dt>집행 내역 정리</dt><dd>캠페인별 집행 기간과 광고비를 나눠 정리해 광고주에게 공유</dd>
+      <dt>집행 내역 정리</dt><dd>캠페인별 집행 기간, 매체, 광고비를 정리해 광고주에게 공유</dd>
       <dt>예산과 손익</dt><dd>사업별 계약 매출과 외부 비용을 검토해 차액을 산정하고 사내 기안 작성</dd>
       <dt>제작비</dt><dd>MG새마을금고, 금융결제원 사업의 표준제작비 작성과 항목별 예산 편성</dd>
       <dt>계약과 청구</dt><dd>용역·출연 계약 조건 협의, 세금계산서 발행, 대금 정산</dd>
@@ -403,16 +407,18 @@ tfoot td{font-weight:750;color:var(--ink);border-bottom:0;border-top:1.5px solid
       <dt>2024.09 – 현재</dt><dd><b>채널A (동아미디어그룹)</b><span>경영전략실 X-스페이스팀 Creative Director</span></dd>
       <dt>2021 – 2024</dt><dd><b>프리랜서 영상 제작</b><span>광고, 뮤직비디오, 숏폼 드라마의 촬영과 조명. 소재를 직접 만들어 봐서 대행사에 무엇을 요청해야 하는지 압니다.</span></dd>
       <dt>2019.03 – 2025.02</dt><dd><b>한국예술종합학교 영상원 영화과</b><span>학사, 3.9 / 4.3</span></dd>
+      <dt>2026</dt><dd><b>채널A 특별상 (개인)</b><span>입찰 사업 수행 성과</span></dd>
       <dt>2025.12</dt><dd><b>동아일보 특별상 (LUUX TF)</b><span>옥외 미디어 LUUX 구축과 비즈니스 모델 혁신</span></dd>
       <dt>2025.12</dt><dd><b>채널A 특별성과급 포상 (X-스페이스팀)</b><span>디지털 입찰 사업 확대와 신규 고객 확보</span></dd>
-      <dt>도구와 어학</dt><dd>Google Ads, YouTube Studio, Excel, PowerPoint, 한글, Premiere Pro, 생성형 AI<span>TOEIC Speaking 150점 (IH)</span></dd>
+      <dt>도구와 어학</dt><dd>Google Ads와 YouTube Studio로 광고 집행과 성과 분석, Excel로 비용과 정산 내역 관리, PowerPoint와 한글로 제안서와 보고서 작성<span>Premiere Pro, 생성형 AI. TOEIC Speaking 150점 (IH)</span></dd>
     </dl>
   </div>
 </section>
 </main>
 
 <footer class="end">
-  <p class="big">꼼꼼하게 맞춰 보고,<br> 정확하게 내보내겠습니다</p>
+  <p class="big">광고대행 실무를 이해하는<br> 인하우스 마케터</p>
+  <p class="sub">고객의 관심을 끄는 광고를 기획하고, 정확하게 집행하며, 그 성과에 책임지는 마케터가 되겠습니다.</p>
   <p class="ln"><a href="mailto:hankyum.film@gmail.com">hankyum.film@gmail.com</a><a href="https://youtu.be/sbwxqmxsMBQ" target="_blank" rel="noopener">영상 작업 보기 (YouTube)</a></p>
 </footer>
 
