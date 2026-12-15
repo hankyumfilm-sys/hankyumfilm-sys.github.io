@@ -3,20 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>정한겸 포트폴리오, 온라인 광고운영</title>
-<meta name="description" content="광고를 대행해 봐서, 대행사와 일하는 법을 압니다. MG새마을금고 콘텐츠와 심의필 관리, 온라인 광고 집행, 이벤트, 정산을 이어서 맡아 온 정한겸의 포트폴리오입니다.">
+<title>정한겸 포트폴리오, 온라인 마케팅</title>
+<meta name="description" content="광고 기획과 소재 제작부터 집행, 성과 분석, 정산까지 경험한 크리에이티브 디렉터 정한겸의 온라인 마케팅 포트폴리오입니다.">
 <meta name="robots" content="noindex">
-<meta property="og:title" content="정한겸 포트폴리오, 온라인 광고운영">
-<meta property="og:description" content="광고를 대행해 봐서, 대행사와 일하는 법을 압니다.">
+<meta property="og:title" content="정한겸 포트폴리오, 온라인 마케팅">
+<meta property="og:description" content="광고를 만드는 시선, 광고를 운영하는 기준.">
 <meta property="og:image" content="https://hankyumfilm-sys.github.io/kyobosbi/og.jpg">
 <meta property="og:url" content="https://hankyumfilm-sys.github.io/kyobosbi/">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-/* 온라인 광고운영 지원용 페이지.
-   구성: 대표 사업(MG새마을금고) 다음에 공고의 업무(왼쪽)와 해 온 일(오른쪽)을 나란히 놓는 대조표. 왼쪽 칸은 스크롤하는 동안 고정된다.
-   색: Aqua Splash #85CED1을 첫 화면 바탕으로, 본문은 흰 종이, 표 머리는 #E8F4F4, 펜 표시는 #0B6E75 */
-:root{color-scheme:light;--aqua:#85CED1;--mist:#E8F4F4;--ink:#0E2A2E;--body:#22383B;--sub:#4D6265;--acc:#0B6E75;--rule:#C9DADB;--warn:#A63A1E;--warn-bg:#FBEDE8;--gut:clamp(20px,5vw,88px);--sans:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+/* 온라인 마케팅 지원용 포트폴리오. 왼쪽에 업무와 광고주, 오른쪽에 내용을 두고 왼쪽 칸은 스크롤하는 동안 고정된다.
+   색: Aqua Splash #85CED1은 첫 화면과 마지막 화면, 본문은 흰 바탕, 표 머리는 #E8F4F4, 강조는 #0B6E75 */
+:root{color-scheme:light;--aqua:#85CED1;--mist:#E8F4F4;--ink:#0E2A2E;--body:#22383B;--sub:#4D6265;--acc:#0B6E75;--rule:#C9DADB;--warn:#A63A1E;--gut:clamp(20px,5vw,88px);--sans:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:#fff;color:var(--body);font:400 17px/1.7 var(--sans);word-break:keep-all;overflow-wrap:break-word;font-feature-settings:"tnum"}
@@ -33,53 +32,39 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .bar nav a:hover,.bar nav a[aria-current]{border-color:var(--ink)}
 @media (max-width:760px){.bar nav a:not(.mail){display:none}}
 
-.hero{background:linear-gradient(var(--aqua) calc(100% - 230px),#fff 0);padding:clamp(44px,8vh,92px) var(--gut) clamp(40px,7vh,72px);color:var(--ink)}
+.hero{background:linear-gradient(var(--aqua) calc(100% - 250px),#fff 0);padding:clamp(44px,8vh,92px) var(--gut) clamp(40px,7vh,72px);color:var(--ink)}
 .hero h1{font-size:clamp(2.35rem,6.1vw,5.3rem);font-weight:800;letter-spacing:-.05em;line-height:1.12;text-wrap:balance}
 .hero .intro{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 56px;margin:clamp(24px,4vh,40px) 0 clamp(32px,5vh,52px)}
 .hero .intro p{max-width:37em;font-size:clamp(1.03rem,1.35vw,1.2rem);line-height:1.65}
-.hero .who{font-weight:700}
-.hero .who span{display:block;font-weight:400}
+.hero .who{line-height:1.6}
+.hero .who b{font-weight:750}
+.hero .who span{display:block}
+.files{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 clamp(32px,5vh,52px)}
+.files a{padding:13px 22px;border:1.5px solid var(--ink);font-weight:700;font-size:16px;line-height:1.3;text-decoration:none}
+.files a:first-child,.files a:hover{background:var(--ink);color:#fff}
+.files a:first-child:hover{background:var(--acc)}
 
-/* 대조표 */
+/* 주요 경험 */
 .sheet{background:#fff;border:1.5px solid var(--ink)}
-.sheet .r{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr) 92px;align-items:center;text-decoration:none;color:var(--body);border-top:1px solid var(--rule)}
-.sheet .r>*{padding:17px 22px}
-.sheet .head{border-top:0;border-bottom:1.5px solid var(--ink);background:var(--mist);color:var(--ink);font-weight:700;font-size:15.5px}
-.sheet .head>*{padding:11px 22px}
-.sheet .head+.r{border-top:0}
-.sheet .r>span:nth-child(2){border-left:1px solid var(--rule)}
+.sheet .r{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);align-items:center;text-decoration:none;color:var(--body);border-top:1px solid var(--rule)}
+.sheet .r:first-child{border-top:0}
+.sheet .r>*{padding:16px 22px}
 .sheet .duty{font-weight:700;color:var(--ink)}
 .sheet a.r:hover{background:#F5FBFB}
-.sheet .m{display:flex;justify-content:center;padding:0}
-.mark{width:40px;height:40px;overflow:visible;fill:none;stroke:var(--acc);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
-@media (prefers-reduced-motion:no-preference){
-  .sheet .mark{stroke-dasharray:1;stroke-dashoffset:1;animation:pen .5s cubic-bezier(.6,0,.3,1) forwards;animation-delay:calc(.5s + var(--i)*.38s)}
-  @keyframes pen{to{stroke-dashoffset:0}}
-}
-@media (max-width:760px){
-  .sheet .head{display:none}
-  .sheet .r{grid-template-columns:minmax(0,1fr) 56px;padding:14px 0}
-  .sheet .r>*{padding:2px 16px}
-  .sheet .r>span:nth-child(2){border:0;grid-column:1;grid-row:2}
-  .sheet .m{grid-column:2;grid-row:1/3;padding:0}
-}
+@media (max-width:760px){.sheet .r{grid-template-columns:minmax(0,1fr);padding:13px 0}.sheet .r>*{padding:1px 16px}}
 
 /* 본문 */
 .row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:28px clamp(28px,4.5vw,76px);padding:clamp(64px,10vh,108px) var(--gut);border-top:1px solid var(--rule)}
 .row:first-of-type{border-top:0}
 .ask{position:sticky;top:92px;align-self:start;color:var(--sub);font-size:16px;line-height:1.55}
-.ask strong{display:block;margin-top:2px;color:var(--ink);font-size:18px;font-weight:700;letter-spacing:-.015em}
-.ask .mark{margin-top:14px;display:block}
+.ask strong{display:block;margin-bottom:2px;color:var(--ink);font-size:18px;font-weight:700;letter-spacing:-.015em}
 h2{font-size:clamp(1.75rem,3.5vw,2.95rem);font-weight:780;letter-spacing:-.045em;line-height:1.22;color:var(--ink);max-width:25ch;margin-bottom:22px;text-wrap:balance}
 h3{font-size:1.15rem;font-weight:730;letter-spacing:-.02em;color:var(--ink);margin:40px 0 12px}
 .row p.t{max-width:41em}
 .row p.t+p.t{margin-top:12px}
 .small{font-size:15px;line-height:1.6;color:var(--sub);margin-top:12px;max-width:46em}
-.did{max-width:46em}
-.did li{position:relative;padding:0 0 9px 18px}
-.did li::before{content:"";position:absolute;left:0;top:.8em;width:9px;height:2px;background:var(--acc)}
 b{font-weight:700;color:var(--ink)}
-@media (max-width:860px){.row{grid-template-columns:minmax(0,1fr)}.ask{position:static;display:flex;justify-content:space-between;gap:16px;align-items:flex-start}.ask .mark{margin-top:0;flex:none}}
+@media (max-width:860px){.row{grid-template-columns:minmax(0,1fr)}.ask{position:static}}
 
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.5}
@@ -94,7 +79,7 @@ td:first-child,th:first-child{padding-left:14px}
 .camp table{min-width:680px;table-layout:fixed}
 .camp td{height:62px}
 .camp .b{display:flex;align-items:center;gap:10px}
-.camp .b i{height:18px;background:#B9CCCE;flex:none;width:calc((100% - 46px)*var(--v)/100)}
+.camp .b i{height:18px;background:#C6D5D6;flex:none;width:calc((100% - 58px)*var(--v)/100)}
 .camp .b.v i{background:var(--aqua)}
 .camp tr.hit td{background:#F1FAFA}
 .camp tr.hit td:first-child{font-weight:750;color:var(--ink)}
@@ -116,12 +101,8 @@ td:first-child,th:first-child{padding-left:14px}
 .facts dt{color:var(--ink);font-weight:700;padding-right:20px}
 @media (max-width:600px){.facts{grid-template-columns:minmax(0,1fr)}.facts dt{border:0;padding-bottom:0}.facts dd{padding-top:2px}}
 
-.want{border-top:1.5px solid var(--ink)}
-.want li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:6px 28px;padding:17px 0;border-bottom:1px solid var(--rule)}
-.want b{font-size:1.06rem;letter-spacing:-.015em;line-height:1.5}
-@media (max-width:600px){.want li{grid-template-columns:minmax(0,1fr)}}
 
-.check{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;border-top:1.5px solid var(--ink)}
+.check{margin-top:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;border-top:1.5px solid var(--ink)}
 .check li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--rule)}
 .check svg{width:20px;height:20px;flex:none;margin-top:4px;fill:none;stroke:var(--acc);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 @media (max-width:600px){.check{grid-template-columns:minmax(0,1fr)}}
@@ -130,27 +111,30 @@ td:first-child,th:first-child{padding-left:14px}
 .demo{background:var(--mist)}
 .demo .ask{color:var(--sub)}
 .demo h2{max-width:24ch}
-.tabs{display:flex;flex-wrap:wrap;gap:0;margin-top:28px;border-bottom:1.5px solid var(--ink)}
-.tabs button{font:700 16px/1 var(--sans);color:var(--sub);background:none;border:1.5px solid transparent;border-bottom:0;padding:15px 22px;cursor:pointer}
-.tabs button[aria-selected=true]{background:#fff;border-color:var(--ink);color:var(--ink);margin-bottom:-1.5px;padding-bottom:16.5px}
-.panel{background:#fff;border:1.5px solid var(--ink);border-top:0;padding:20px}
+.app{margin-top:30px;background:#fff;border:1px solid #9DB4B6}
+.apphead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 20px;padding:14px 20px;background:var(--ink);color:#fff;font-size:15px}
+.apphead b{color:#fff;font-size:16.5px}
+.tabs{display:flex;border-bottom:1px solid var(--rule);padding:0 8px}
+.tabs button{font:600 16px/1 var(--sans);color:var(--sub);background:none;border:0;border-bottom:3px solid transparent;padding:17px 12px 14px;cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);font-weight:750;border-color:var(--acc)}
+.panel{padding:16px 20px 18px}
 .panel[hidden]{display:none}
-.panel table{min-width:760px}
-.panel th{background:#fff}
-.ctl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;margin-bottom:14px;font-size:16px}
+.panel table{min-width:820px;font-size:15px}
+.panel th,.panel td{padding:11px 10px;white-space:nowrap}
+.panel th{font-size:14.5px}
+.panel td b{font-weight:600}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;margin-bottom:12px;font-size:15.5px}
 .ctl label{display:inline-flex;align-items:center;gap:9px;cursor:pointer;color:var(--ink)}
-.ctl input{width:19px;height:19px;accent-color:var(--acc)}
-tr.bad td{background:var(--warn-bg)}
-tr.bad .todo,tr.bad .diff{color:var(--warn);font-weight:700}
-tfoot td{font-weight:750;color:var(--ink);border-bottom:0;border-top:1.5px solid var(--ink)}
-
-.plan{border-top:1.5px solid var(--ink);margin-top:30px}
-.plan li{display:grid;grid-template-columns:6em minmax(0,1fr);gap:6px 20px;padding:17px 0;border-bottom:1px solid var(--rule)}
-.plan b{font-size:1.06rem}
+.ctl input{width:18px;height:18px;accent-color:var(--acc)}
+.st{font-weight:650}
+.st.s0{color:var(--acc)}.st.s1{color:#7A5200}.st.s2{color:var(--warn)}
+tfoot td{font-weight:700;color:var(--ink);border-bottom:0;border-top:1.5px solid var(--ink)}
+.panel .note{margin-top:12px;font-size:15px;line-height:1.6;color:var(--sub)}
 
 .career dl{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);border-top:1.5px solid var(--ink)}
 .career dt,.career dd{padding:15px 0;border-bottom:1px solid var(--rule)}
 .career dt{color:var(--sub)}
+.career dd span+b{display:block;margin-top:8px}
 .career dd span{display:block;color:var(--sub);font-size:16px;line-height:1.6}
 .career h2{margin-bottom:30px}
 @media (max-width:600px){.career dl{grid-template-columns:minmax(0,1fr)}.career dt{border:0;padding-bottom:0}.career dd{padding-top:0}}
@@ -166,23 +150,21 @@ tfoot td{font-weight:750;color:var(--ink);border-bottom:0;border-top:1.5px solid
   .camp col:nth-child(1){width:24%!important}.camp col:nth-child(2),.camp col:nth-child(3){width:38%!important}.camp col:nth-child(n+4){width:0!important}
   .camp th:nth-child(n+4),.camp td:nth-child(n+4){display:none}
   .camp th,.camp td{padding-left:10px;padding-right:6px}
-  .camp .b{gap:7px}.camp .b i{width:calc((100% - 36px)*var(--v)/100)}
+  .camp .b{gap:7px}.camp .b i{width:calc((100% - 50px)*var(--v)/100)}
   .ev table{min-width:0!important;font-size:15px}
   .ev th:nth-child(3),.ev td:nth-child(3){display:none}
-  .panel{padding:14px 12px}
-  .panel table{min-width:0;font-size:15px}
-  .panel th,.panel td{padding-left:8px;padding-right:8px}
-  #p1 th:nth-child(n+2):nth-child(-n+5),#p1 td:nth-child(n+2):nth-child(-n+5){display:none}
-  #p2 th:nth-child(2),#p2 td:nth-child(2),#p2 th:nth-child(6),#p2 td:nth-child(6){display:none}
-  #p2 th{white-space:normal;vertical-align:bottom}
-  .tabs button{padding:14px 16px}
-  .plan li{grid-template-columns:4.2em minmax(0,1fr)}
+  .panel{padding:14px}
+  .apphead{padding:13px 14px}
+  .tabs{padding:0 2px}
+  .panel table{min-width:0}
+  .panel th,.panel td{padding:11px 6px;white-space:normal}
+  #p1 :is(th,td):is(:nth-child(1),:nth-child(3),:nth-child(4),:nth-child(5),:nth-child(7)){display:none}
+  #p2 :is(th,td):is(:nth-child(2),:nth-child(3)){display:none}
 }
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="o" viewBox="0 0 40 40"><path pathLength="1" d="M22 4.6C12.4 3.4 4.6 10.2 4.8 20.4c.2 9 7.2 15.4 15.8 15 9-.4 15.2-7.4 14.8-16C35 11 28.600 4.800 19.400 5.200"/></symbol>
   <symbol id="c" viewBox="0 0 20 20"><path d="M3 10.800 7.800 15.600 17.200 4.600"/></symbol>
 </svg>
 
@@ -191,10 +173,11 @@ tfoot td{font-weight:750;color:var(--ink);border-bottom:0;border-top:1.5px solid
   <nav aria-label="섹션">
     <a href="#mg">MG새마을금고</a>
     <a href="#ads">광고 운영</a>
-    <a href="#agency">협업</a>
     <a href="#event">이벤트</a>
+    <a href="#agency">협업</a>
     <a href="#review">심의</a>
     <a href="#settle">정산</a>
+    <a href="#sheet">관리 제안</a>
     <a href="#career">경력</a>
     <a class="mail" href="mailto:hankyum.film@gmail.com">메일 보내기</a>
   </nav>
@@ -202,222 +185,228 @@ tfoot td{font-weight:750;color:var(--ink);border-bottom:0;border-top:1.5px solid
 
 <main id="top">
 <section class="hero">
-  <h1>광고를 대행해 봐서,<br> 대행사와 일하는 법을 압니다</h1>
+  <h1>광고를 만드는 시선,<br> 광고를 운영하는 기준.</h1>
   <div class="intro">
-    <p>MG새마을금고를 비롯해 20건이 넘는 광고·콘텐츠 사업을 맡아 제안, 제작, 집행, 보고, 정산까지 이어서 했습니다. 공고에 적힌 업무와 제가 해 온 일을 한 줄씩 맞춰 보았습니다.</p>
-    <p class="who">정한겸<span>교보SBI저축은행 온라인 광고운영 지원</span></p>
+    <p>광고 기획과 소재 제작부터 집행, 성과 분석, 계약 및 정산까지 경험한 크리에이티브 디렉터입니다. 광고대행 실무를 이해하고, 금융 콘텐츠를 기획하며, 광고의 성과와 비용까지 관리합니다.</p>
+    <div class="who"><b>정한겸 Hankyum Jeong</b><span>채널A 경영전략실 X-스페이스팀</span><span>한국예술종합학교 영상원 영화과</span></div>
   </div>
-  <div class="sheet" role="group" aria-label="공고 업무와 경험 대조표">
-    <div class="r head"><span>공고의 담당업무</span><span>해 온 일</span><span class="m">확인</span></div>
-    <a class="r" href="#agency"><span class="duty">광고대행사 커뮤니케이션, 마케팅 기획과 운영</span><span>MG새마을금고, 금융결제원, 방위사업청 등의 광고를 대행하며 광고주, 제작사, 협업 채널을 조율</span><span class="m"><svg class="mark" style="--i:0" role="img" aria-label="직접 해 온 일"><use href="#o"/></svg></span></a>
-    <a class="r" href="#event"><span class="duty">광고 연계 이벤트 운영</span><span>유튜브 광고와 연계한 댓글 이벤트 등 4건을 기획하고 운영</span><span class="m"><svg class="mark" style="--i:1" role="img" aria-label="직접 해 온 일"><use href="#o"/></svg></span></a>
-    <a class="r" href="#review"><span class="duty">온라인 신용대출 광고물 심의필 관리</span><span>MG새마을금고 심의 의견을 반영한 소재 수정, 방위사업청 보안성 검토 대응</span><span class="m"><svg class="mark" style="--i:2" role="img" aria-label="직접 해 온 일"><use href="#o"/></svg></span></a>
-    <a class="r" href="#settle"><span class="duty">광고비 정산과 집행 내역 대조</span><span>캠페인별 집행 기간과 광고비 정리, 매출과 비용 차액 산정, 세금계산서 발행</span><span class="m"><svg class="mark" style="--i:3" role="img" aria-label="직접 해 온 일"><use href="#o"/></svg></span></a>
+  <p class="files"><a href="Jeong-Hankyum-KyoboSBI-Resume.pdf" download>이력서 PDF</a><a href="Jeong-Hankyum-KyoboSBI-Career.pdf" download>상세 경력기술서 PDF</a></p>
+  <div class="sheet" role="group" aria-label="주요 경험 요약">
+    <a class="r" href="#mg"><span class="duty">금융 브랜드 마케팅</span><span>MG새마을금고 웹예능 4종 공동 기획, 유튜브 공개 6편 누적 조회수 <b>257만 회</b></span></a>
+    <a class="r" href="#ads"><span class="duty">온라인 광고 집행</span><span>방위사업청 유튜브 광고 캠페인 4건을 Google Ads로 직접 집행, 최고 조회율 <b>36.7%</b></span></a>
+    <a class="r" href="#event"><span class="duty">광고 연계 이벤트</span><span>유튜브 댓글 이벤트 <b>4건</b> 기획 및 운영</span></a>
+    <a class="r" href="#review"><span class="duty">광고 심의 대응</span><span>MG새마을금고 심의 의견을 반영한 소재 수정, 방위사업청 보안성 검토 대응</span></a>
+    <a class="r" href="#settle"><span class="duty">예산 및 정산</span><span>광고·콘텐츠 사업 <b>20건 이상</b> 수행, 사업별 매출과 비용 산정, 세금계산서 발행</span></a>
   </div>
 </section>
 
 <section class="row" id="mg">
-  <div class="ask"><div>대표 사업<strong>MG새마을금고 브랜디드 콘텐츠와 광고 운영</strong></div></div>
+  <div class="ask"><strong>금융 브랜드 마케팅</strong>MG새마을금고, 금융결제원</div>
   <div>
-    <h2>지역을 위한 금융을<br> 지역을 무대로 한 예능으로</h2>
-    <p class="t">MG새마을금고 웹예능 4종을 공동 기획하고, 그중 〈금고수사대〉의 메인 PD를 맡았습니다. 출연자가 실제 새마을금고 지점에서 미션 비용을 찾아 지역 상권에서 쓰는 예능입니다. 지역과 함께 자란 금융기관이라는 브랜드의 특징을 설명하는 대신 프로그램이 굴러가는 방식에 담았습니다.</p>
+    <h2>지역을 위한 금융,<br> 지역을 무대로 한 예능.</h2>
+    <p class="t">MG새마을금고 웹예능 4종을 공동 기획하고, 〈금고수사대〉의 메인 PD를 맡았습니다. 출연자가 실제 새마을금고 지점에서 미션 비용을 인출해 지역 상권에서 사용하는 지역 탐방 예능입니다. 지역과 함께 성장해 온 브랜드의 특징을 프로그램의 진행 방식에 담았습니다.</p>
     <div class="pics mgm">
-      <figure><img src="../tving/img/jeonju.jpg" alt="〈금고수사대〉 전주여행 썸네일"><figcaption>금고수사대 전주편. 기획, 연출, 편집 총괄</figcaption></figure>
-      <figure><img src="../tving/img/daejeon.jpg" alt="〈금고수사대〉 대전여행 썸네일"><figcaption>금고수사대 대전편</figcaption></figure>
-      <figure><img src="../tving/img/gyeongju.jpg" alt="〈금고수사대〉 경주여행 썸네일"><figcaption>금고수사대 경주편</figcaption></figure>
+      <figure><img src="../tving/img/jeonju.jpg" alt="〈금고수사대〉 전주여행 썸네일"><figcaption>〈금고수사대〉 전주편. 기획, 연출, 편집 총괄</figcaption></figure>
+      <figure><img src="../tving/img/daejeon.jpg" alt="〈금고수사대〉 대전여행 썸네일"><figcaption>〈금고수사대〉 대전편</figcaption></figure>
+      <figure><img src="../tving/img/gyeongju.jpg" alt="〈금고수사대〉 경주여행 썸네일"><figcaption>〈금고수사대〉 경주편</figcaption></figure>
     </div>
     <div class="pics three">
-      <figure><img src="../img/mg-1.jpg" alt="〈특별창구〉 썸네일" loading="lazy"><figcaption>특별창구. 영수증으로 보는 세대별 소비 습관</figcaption></figure>
-      <figure><img src="../img/mg-2.jpg" alt="〈MG시그널〉 썸네일" loading="lazy"><figcaption>MG시그널. 통장 콘셉트를 넣은 연애 예능</figcaption></figure>
-      <figure><img src="../img/mg-3.jpg" alt="〈쎄마을금고〉 썸네일" loading="lazy"><figcaption>쎄마을금고. 선수단과 겨루는 저축 서바이벌</figcaption></figure>
+      <figure><img src="../img/mg-1.jpg" alt="〈특별창구〉 썸네일" loading="lazy"><figcaption>〈특별창구〉 영수증으로 보는 세대별 소비 습관</figcaption></figure>
+      <figure><img src="../img/mg-2.jpg" alt="〈MG시그널〉 썸네일" loading="lazy"><figcaption>〈MG시그널〉 통장 콘셉트를 활용한 연애 예능</figcaption></figure>
+      <figure><img src="../img/mg-3.jpg" alt="〈쎄마을금고〉 썸네일" loading="lazy"><figcaption>〈쎄마을금고〉 선수단과 함께하는 저축 서바이벌</figcaption></figure>
     </div>
-    <h3>제안부터 보고까지 맡은 일</h3>
+    <h3>담당 업무</h3>
     <dl class="facts">
-      <dt>제안과 협의</dt><dd>제안서와 착수보고서 작성, 광고주 협의, 검수 의견 반영</dd>
-      <dt>심의</dt><dd>심의필 관리. 심의 의견을 반영해 광고 소재 수정, 협업 콘텐츠의 광고 표기 확인</dd>
-      <dt>광고 집행</dt><dd>유튜브와 인스타그램 광고 집행 예산 편성, 사내 기안 작성</dd>
-      <dt>제작 관리</dt><dd>표준제작비 산정, 출연 조건 협의와 계약, 제작사 일정 관리</dd>
-      <dt>보고</dt><dd>콘텐츠 반응과 다음 달 운영 방향을 담은 월간 용역보고서 작성</dd>
+      <dt>제안 및 협의</dt><dd>제안서와 착수보고서 작성, 광고주 협의, 검수 의견 반영</dd>
+      <dt>심의 대응</dt><dd>심의 의견을 반영한 광고 소재 수정, 협업 콘텐츠의 광고 표기 확인</dd>
+      <dt>광고 예산</dt><dd>유튜브·인스타그램 광고 예산 편성, 집행 기안 작성</dd>
+      <dt>제작 관리</dt><dd>표준제작비 산정, 출연 조건 협의 및 계약, 제작사 일정 관리</dd>
+      <dt>성과 보고</dt><dd>콘텐츠 반응 지표 분석, 월간 용역보고서 작성, 다음 달 운영 방향 제안</dd>
     </dl>
-    <p class="small">2026년 9월부터 유튜브에 차례로 공개했습니다. 키크니 작가와 협업한 인스타툰은 8월에 발행해 좋아요 3,400건을 받았습니다.</p>
-    <h3>또 다른 금융 사업, 금융결제원 예금토큰</h3>
-    <p class="t">새로운 금융 서비스인 예금토큰을 소비자 눈높이에서 전하기 위해, 실제 결제 경험을 중심으로 한 체험형 웹예능을 기획하고 제작했습니다. 광고주 협의와 수정, 항목별 예산 편성까지 맡았습니다.</p>
+    <p class="small">2026년 9월부터 10월까지 유튜브에 6편을 공개했습니다. 조회수는 2026년 12월 15일 유튜브 공개 수치이며, 제작에 참여한 팀의 성과입니다.</p>
+    <h3>금융결제원 예금토큰 홍보</h3>
+    <p class="t">새로운 금융 서비스인 예금토큰을 소비자 눈높이에서 전달하기 위해, 실제 결제 경험을 중심으로 한 체험형 웹예능을 기획하고 제작했습니다. 광고주 협의와 콘텐츠 수정, 항목별 예산 편성을 함께 담당했습니다.</p>
   </div>
 </section>
 
 <section class="row" id="ads">
-  <div class="ask"><div>지원 직무<strong>온라인 광고운영</strong></div></div>
+  <div class="ask"><strong>온라인 광고 집행</strong>방위사업청</div>
   <div>
-    <h2>광고비를 절반만 쓴 캠페인이<br> 조회는 가장 많았습니다</h2>
-    <p class="t">방위사업청과 유튜브 채널 ‘180초’의 협업 영상을 알리려고 2026년 10월 말부터 11월 초까지 유튜브 인스트림 광고를 네 번 집행했습니다. Google Ads에서 직접 운영하고, 끝난 뒤에는 지면, 기기, 시청층, 시간대별로 결과를 나눠 보고했습니다.</p>
-    <div class="camp scroll" tabindex="0" role="region" aria-label="캠페인별 광고비, 조회, 조회당 비용 비교">
+    <h2>절반의 광고비,<br> 가장 높은 조회율.</h2>
+    <p class="t">방위사업청과 유튜브 채널 ‘180초’의 협업 영상을 알리기 위해 2026년 10월 말부터 11월 초까지 유튜브 인스트림 광고 캠페인 4건을 집행했습니다. Google Ads에서 직접 설정하고 운영했으며, 지면과 기기, 시청층, 시간대별 결과를 정리해 보고했습니다.</p>
+    <div class="camp scroll" tabindex="0" role="region" aria-label="캠페인별 광고비, 조회율, 조회당 비용, 조회 비교">
       <table>
-        <colgroup><col style="width:15%"><col style="width:22%"><col style="width:22%"><col style="width:22%"><col style="width:19%"></colgroup>
-        <thead><tr><th>캠페인</th><th>집행 광고비</th><th>조회</th><th>조회당 비용</th><th>유튜브 지면 비중</th></tr></thead>
+        <colgroup><col style="width:16%"><col style="width:21%"><col style="width:21%"><col style="width:21%"><col style="width:21%"></colgroup>
+        <thead><tr><th>캠페인</th><th>집행 광고비</th><th>조회율</th><th>조회당 비용</th><th>조회</th></tr></thead>
         <tbody>
-          <tr><td>첫 번째</td><td><div class="b" style="--v:99"><i></i>99</div></td><td><div class="b v" style="--v:80"><i></i>80</div></td><td><div class="b" style="--v:94"><i></i>94</div></td><td>37%</td></tr>
-          <tr class="hit"><td>두 번째</td><td><div class="b" style="--v:50"><i></i>50</div></td><td><div class="b v" style="--v:100"><i></i>100</div></td><td><div class="b" style="--v:38"><i></i>38</div></td><td>68%</td></tr>
-          <tr><td>세 번째</td><td><div class="b" style="--v:100"><i></i>100</div></td><td><div class="b v" style="--v:81"><i></i>81</div></td><td><div class="b" style="--v:93"><i></i>93</div></td><td>37%</td></tr>
-          <tr><td>네 번째</td><td><div class="b" style="--v:100"><i></i>100</div></td><td><div class="b v" style="--v:75"><i></i>75</div></td><td><div class="b" style="--v:100"><i></i>100</div></td><td>46%</td></tr>
+          <tr><td>캠페인 1</td><td><div class="b" style="--v:99"><i></i>99</div></td><td><div class="b v" style="--v:53"><i></i>19.4%</div></td><td><div class="b" style="--v:94"><i></i>94</div></td><td><div class="b" style="--v:80"><i></i>80</div></td></tr>
+          <tr class="hit"><td>캠페인 2</td><td><div class="b" style="--v:50"><i></i>50</div></td><td><div class="b v" style="--v:100"><i></i>36.7%</div></td><td><div class="b" style="--v:38"><i></i>38</div></td><td><div class="b" style="--v:100"><i></i>100</div></td></tr>
+          <tr><td>캠페인 3</td><td><div class="b" style="--v:100"><i></i>100</div></td><td><div class="b v" style="--v:47"><i></i>17.2%</div></td><td><div class="b" style="--v:93"><i></i>93</div></td><td><div class="b" style="--v:81"><i></i>81</div></td></tr>
+          <tr><td>캠페인 4</td><td><div class="b" style="--v:100"><i></i>100</div></td><td><div class="b v" style="--v:92"><i></i>33.7%</div></td><td><div class="b" style="--v:100"><i></i>100</div></td><td><div class="b" style="--v:75"><i></i>75</div></td></tr>
         </tbody>
       </table>
     </div>
-    <p class="small">실제 집행한 광고비 기준이며, 가장 큰 값을 100으로 놓은 비율입니다. 유튜브 지면 비중은 조회 기준입니다. 금액은 고객사 자료라 싣지 않았고, 노출과 조회 수는 지원 서류에 적었습니다.</p>
-    <h3>이 결과를 이렇게 읽었습니다</h3>
-    <p class="t">두 번째 캠페인은 25~44세가 많이 봤고, 조회의 68%가 유튜브 지면에서 나왔습니다. 조회율도 가장 높았고, 조회당 비용은 나머지 캠페인의 약 40% 수준이었습니다. 45~64세와 디스플레이 지면의 비중이 컸던 첫 번째와 세 번째는 노출이 많았지만 조회율은 절반 수준이었습니다. 단순히 노출을 늘리기보다 광고 목적에 맞는 타깃과 지면을 먼저 검토해야 한다는 것을 배웠습니다.</p>
-    <h3>그 밖의 광고 집행</h3>
-    <ul class="did">
-      <li>식품의약품안전처의 채널A 유튜브 프리롤 광고: 계약 기안, 계약서 작성, 집행 진행</li>
-      <li>MG새마을금고 유튜브·인스타그램 광고: 집행 예산 기안 작성</li>
-      <li>LUUX 옥외광고: 핑크퐁컴퍼니, 피식대학, 페리에 주에와 신규 계약 3건 체결</li>
-    </ul>
+    <p class="small">실제 집행 광고비 기준입니다. 조회율을 제외한 항목은 가장 큰 값을 100으로 환산했으며, 조회당 비용은 낮을수록 효율적입니다.</p>
+    <h3>캠페인별 성과 분석</h3>
+    <p class="t">캠페인 2는 다른 캠페인의 절반 수준의 광고비로 가장 많은 조회수와 가장 높은 조회율을 기록했습니다. 조회당 비용은 나머지 캠페인의 약 40% 수준이었습니다. 다만 캠페인마다 시청층과 게재 지면의 구성이 함께 달랐던 만큼, 효율 차이의 원인은 조건을 나누어 비교해야 확인할 수 있습니다.</p>
+    <p class="t">지금까지는 노출과 조회율, 조회당 비용을 중심으로 캠페인 성과를 분석했습니다. 금융회사에서는 이 경험을 바탕으로 클릭률과 상품 페이지 유입, 신청 전환율 등 광고 목적에 맞는 지표까지 함께 검토하며 운영 방향을 제안하겠습니다.</p>
     <div class="pics two">
-      <figure><img src="../img/dapa-2.jpg" alt="방위사업청 16초 광고 영상 썸네일, 첨단 기술로 지키는 일상 K-방산으로 완성하는 자주국방" loading="lazy"><figcaption>방위사업청 16초 광고 영상. 조회수 186.9만 회로 2026년 채널 1위</figcaption></figure>
-      <figure><img src="../img/dapa-1.jpg" alt="방위사업청 16초 광고 영상 썸네일, 국민의 내일을 지키는 첨단 방위산업의 중심" loading="lazy"><figcaption>방위사업청 16초 광고 영상, 김준호·정우 출연</figcaption></figure>
+      <figure><img src="../img/dapa-2.jpg" alt="방위사업청 16초 광고 영상 썸네일, 첨단 기술로 지키는 일상 K-방산으로 완성하는 자주국방" loading="lazy"><figcaption>방위사업청 16초 광고 영상. 조회수 186.9만 회, 2026년 채널 1위</figcaption></figure>
+      <figure><img src="../img/dapa-1.jpg" alt="방위사업청 16초 광고 영상 썸네일, 국민의 내일을 지키는 첨단 방위산업의 중심" loading="lazy"><figcaption>방위사업청 16초 광고 영상. 김준호·정우 출연</figcaption></figure>
     </div>
-    <h3>채널은 이렇게 자랐습니다</h3>
+    <h3>채널 운영 성과</h3>
     <dl class="facts">
-      <dt>유튜브 구독자</dt><dd>운영을 시작할 때 약 7만 명, 2026년 10월 10만 명 돌파</dd>
-      <dt>2026년 누적 조회수</dt><dd>11월 초까지 1,007만 회. 2025년은 한 해 641만 회</dd>
-      <dt>시청층</dt><dd>40~50대 남성에 몰려 있던 것을 YouTube Studio에서 확인하고, 20~30대가 볼 제목과 썸네일, 출연진으로 방향을 바꿈</dd>
+      <dt>유튜브 구독자</dt><dd>운영 시작 당시 약 7만 명에서 2026년 10월 10만 명 돌파</dd>
+      <dt>2026년 누적 조회수</dt><dd>11월 초 기준 1,007만 회 (2025년 연간 641만 회)</dd>
+      <dt>시청층 분석</dt><dd>YouTube Studio로 40~50대 남성 중심의 시청층을 확인하고, 20~30대를 고려해 제목과 썸네일, 출연진 방향을 조정</dd>
     </dl>
     <p class="small">자체 제작, 외부 협업, 유료 광고를 모두 포함한 팀 성과입니다.</p>
-  </div>
-</section>
-
-<section class="row" id="agency">
-  <div class="ask"><div>공고의 업무<strong>광고대행사 커뮤니케이션, 마케팅 기획과 운영</strong></div><svg class="mark" aria-hidden="true"><use href="#o"/></svg></div>
-  <div>
-    <h2>대행하는 쪽이<br> 무엇에 막히는지 겪어 봤습니다</h2>
-    <p class="t">광고주의 요청을 받아 제작사, 출연자 소속사, 협업 채널에 전하고 일정과 비용을 맞추는 일을 해 왔습니다. 그래서 어떤 요청이 일을 빠르게 하고, 어떤 요청이 멈추게 하는지 압니다.</p>
-    <h3>광고주 자리에 가면 이렇게 하겠습니다</h3>
-    <ul class="want">
-      <li><b>의견은 한 번에 모아서 전하겠습니다</b><span>부서마다 따로 온 수정 의견이 서로 다르면, 대행사는 무엇이 최종인지 확인하느라 하루를 씁니다.</span></li>
-      <li><b>마감일에 심의 기간을 넣어 두겠습니다</b><span>검토에 걸리는 시간이 빠진 일정은 결국 제작 시간을 줄여서 맞추게 됩니다.</span></li>
-      <li><b>고치는 이유를 함께 적겠습니다</b><span>이유를 알면 다음 소재에서 같은 수정이 반복되지 않습니다.</span></li>
-    </ul>
-    <h3>함께 일한 광고주</h3>
-    <p class="t">MG새마을금고, 금융결제원, 방위사업청, 한-아세안센터, 한국산업기술기획평가원, 식품의약품안전처 등. 한-아세안센터는 3개 시즌을 이어서 맡았고, 방위사업청은 2026년 추가 계약으로 이어졌습니다.</p>
+    <h3>그 외 광고 업무</h3>
+    <dl class="facts">
+      <dt>식품의약품안전처</dt><dd>채널A 유튜브 프리롤 광고 계약 기안, 계약서 작성, 집행 진행</dd>
+      <dt>LUUX 옥외광고</dt><dd>핑크퐁컴퍼니, 피식대학, 페리에 주에 신규 계약 3건 체결</dd>
+    </dl>
   </div>
 </section>
 
 <section class="row" id="event">
-  <div class="ask"><div>공고의 업무<strong>광고 연계 이벤트 운영</strong></div><svg class="mark" aria-hidden="true"><use href="#o"/></svg></div>
+  <div class="ask"><strong>광고 연계 이벤트</strong>방위사업청</div>
   <div>
-    <h2>광고로 만난 관심을<br> 참여로 이어지게 합니다</h2>
-    <p class="t">방위사업청 유튜브에서 댓글 이벤트 4건을 기획하고 운영했습니다. 16초 광고 영상과 연계한 이벤트에서는 영상 댓글 819개가 달렸고, 광고와 이벤트를 묶는 방식은 이후 ‘180초’ 협업 영상에도 적용했습니다.</p>
+    <h2>광고에서 참여로.</h2>
+    <p class="t">방위사업청 유튜브에서 댓글 이벤트 4건을 기획하고 운영했습니다. 16초 광고 영상과 연계한 이벤트에서는 영상 댓글 819개를 확보했으며, 광고와 이벤트를 결합한 방식은 이후 ‘180초’ 협업 영상에도 적용했습니다.</p>
     <div class="scroll ev" style="margin-top:30px" tabindex="0" role="region" aria-label="이벤트 목록">
       <table style="min-width:640px">
         <thead><tr><th>이벤트</th><th>시기</th><th>참여 방법</th><th>경품</th></tr></thead>
         <tbody>
-          <tr><td><b>16초 광고 영상 연계, 우리가 지키는 일상</b></td><td>2026년 하반기</td><td>영상 시청, 지키고 싶은 일상을 댓글로</td><td>모바일 금액권</td></tr>
+          <tr><td><b>16초 광고 영상 연계 「우리가 지키는 일상」</b></td><td>2026년 하반기</td><td>영상 시청, 지키고 싶은 일상을 댓글로</td><td>모바일 금액권</td></tr>
           <tr><td><b>‘180초’ 협업 영상 시청 소감</b></td><td>2026년 10~11월</td><td>구독, 시청, 감상 댓글, 참여 인증</td><td>모바일 상품권 20명</td></tr>
-          <tr><td><b>구독자 10만 명 기념, 나의 방사청 입덕 영상</b></td><td>2026년 11월</td><td>구독, 영상과 이유를 댓글로</td><td>모바일 교환권 20명</td></tr>
+          <tr><td><b>구독자 10만 명 기념 「나의 방사청 입덕 영상」</b></td><td>2026년 11월</td><td>구독, 영상과 이유를 댓글로</td><td>모바일 교환권 20명</td></tr>
           <tr><td><b>개청 20주년 특별 영상 시청</b></td><td>2026년 1월 발표</td><td>시청 후 댓글</td><td>조립 블록 10명</td></tr>
         </tbody>
       </table>
     </div>
-    <h3>공지를 올리기 전에 확인하는 것</h3>
-    <ul class="check">
-      <li><svg aria-hidden="true"><use href="#c"/></svg><span>이벤트 기간과 발표일이 광고 일정과 맞는지</span></li>
-      <li><svg aria-hidden="true"><use href="#c"/></svg><span>경품 이름과 수량, 쓸 수 있는 곳이 정확한지</span></li>
-      <li><svg aria-hidden="true"><use href="#c"/></svg><span>중복 참여와 추첨 제외 기준이 적혀 있는지</span></li>
-      <li><svg aria-hidden="true"><use href="#c"/></svg><span>개인정보를 어디에 쓰고 언제 폐기하는지</span></li>
-      <li><svg aria-hidden="true"><use href="#c"/></svg><span>당첨 취소와 경품 변경 조건이 빠지지 않았는지</span></li>
-      <li><svg aria-hidden="true"><use href="#c"/></svg><span>공지 글과 홍보 이미지의 내용이 같은지</span></li>
-    </ul>
+    <h3>이벤트 운영 및 검수 기준</h3>
+    <dl class="facts">
+      <dt>일정</dt><dd>광고 집행 및 콘텐츠 공개 일정과 이벤트 기간, 발표일 확인</dd>
+      <dt>참여 조건과 경품</dt><dd>중복 참여 및 추첨 제외 기준, 경품 수량과 사용처, 변경 조건 안내</dd>
+      <dt>개인정보와 게시물</dt><dd>수집·이용 목적과 폐기 시점 안내, 공지 글과 홍보 이미지의 내용 일치 확인</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="row" id="agency">
+  <div class="ask"><strong>광고대행사 협업</strong>광고주, 제작사, 협업 채널</div>
+  <div>
+    <h2>광고주와 제작사,<br> 양측을 이해하는 협업.</h2>
+    <p class="t">광고대행 실무자로서 광고주의 요구사항을 제작사, 출연자 소속사, 크리에이터 등 다양한 파트너에게 전달하고 일정과 비용을 조율해 왔습니다.</p>
+    <p class="t">양측의 업무를 이해하는 만큼 명확한 기획 방향과 검수 기준을 제시하고, 심의와 수정에 필요한 기간까지 고려해 광고 일정을 관리할 수 있습니다.</p>
+    <h3>광고대행사 협업 및 운영 방향</h3>
+    <p class="t">입사 후에는 대행사와 광고 목표 및 성과 지표를 명확히 공유하고, 체계적인 피드백과 집행 결과 분석을 통해 광고 운영의 효율을 높이겠습니다.</p>
+    <h3>주요 광고주</h3>
+    <p class="t">MG새마을금고, 금융결제원, 방위사업청, 한-아세안센터, 한국산업기술기획평가원, 식품의약품안전처 등. 한-아세안센터 사업은 3개 시즌을 연속 수행했고, 방위사업청은 2026년 추가 계약을 수주했습니다.</p>
   </div>
 </section>
 
 <section class="row" id="review">
-  <div class="ask"><div>공고의 업무<strong>온라인 신용대출 광고물 심의필 관리</strong></div><svg class="mark" aria-hidden="true"><use href="#o"/></svg></div>
+  <div class="ask"><strong>금융 광고 심의 대응 및 소재 검수</strong>MG새마을금고, 방위사업청</div>
   <div>
-    <h2>심의를 거쳐<br> 내보내는 일을 해 왔습니다</h2>
-    <p class="t">MG새마을금고에서 심의필 관리를 맡아 심의 의견을 받고 광고 소재를 수정했습니다. 금융 광고는 완성도만큼 정확한 정보 전달과 심의 절차, 일정 관리가 중요해서, 기획 단계부터 심의와 수정에 필요한 기간을 고려해 왔습니다.</p>
-    <p class="t">방위사업청 영상은 공개하기 전에 방산업체와 사업팀의 보안성 검토를 거칩니다. 모자이크와 블러 요청을 받아 반영하고, 광고주 검수까지 마친 뒤에 올렸습니다.</p>
-    <h3>신용대출 광고에서 먼저 확인할 것</h3>
+    <h2>신뢰할 수 있는<br> 금융 광고를 위한 과정.</h2>
+    <p class="t">금융 광고는 완성도만큼 정확한 정보 전달과 심의 절차, 일정 관리가 중요합니다. MG새마을금고 브랜드 콘텐츠를 제작하며 심의 의견을 광고 소재에 반영하고, 광고주 검수에 대응했습니다. 기획 단계부터 심의와 수정에 필요한 기간을 고려해 일정을 관리했습니다.</p>
+    <p class="t">방위사업청 콘텐츠는 공개 전 방산업체와 사업팀의 보안성 검토를 거쳤습니다. 모자이크와 블러 등 검토 의견을 반영하고, 광고주 검수를 마친 뒤 공개했습니다.</p>
+    <h3>신용대출 광고 검수 시 확인 사항</h3>
+    <p class="t">상품 광고는 브랜드 콘텐츠보다 금리와 비용 등 필수 안내 사항이 많습니다. 금융감독원의 은행·저축은행 대출상품 광고 점검 결과를 바탕으로 주요 확인 사항을 정리했습니다.</p>
     <ul class="check">
-      <li><svg aria-hidden="true"><use href="#c"/></svg><span>최저금리와 최고금리를 함께 적었는지</span></li>
-      <li><svg aria-hidden="true"><use href="#c"/></svg><span>대출이 쉽고 빠르다고 단정하는 표현은 없는지</span></li>
-      <li><svg aria-hidden="true"><use href="#c"/></svg><span>중도상환수수료 등 부대비용과 금리 산출 시점이 있는지</span></li>
-      <li><svg aria-hidden="true"><use href="#c"/></svg><span>비교 플랫폼의 금리가 홈페이지와 같은지</span></li>
+      <li><svg aria-hidden="true"><use href="#c"/></svg><span>최저금리와 최고금리 병기</span></li>
+      <li><svg aria-hidden="true"><use href="#c"/></svg><span>중도상환수수료 등 부대비용과 금리 산출 시점</span></li>
+      <li><svg aria-hidden="true"><use href="#c"/></svg><span>대출이 쉽고 빠르다고 단정하는 표현 여부</span></li>
+      <li><svg aria-hidden="true"><use href="#c"/></svg><span>비교 플랫폼과 홈페이지의 금리 일치</span></li>
     </ul>
-    <p class="small">금융감독원이 2025년 2월 발표한 은행·저축은행 대출상품 광고 점검 결과를 바탕으로 정리했습니다. <a href="https://www.etoday.co.kr/news/view/2441452" target="_blank" rel="noopener">관련 기사 (이투데이)</a></p>
+    <p class="small">참고: 금융감독원 점검 결과, 2025년 2월 발표 (<a href="https://www.etoday.co.kr/news/view/2441452" target="_blank" rel="noopener">이투데이 기사</a>)</p>
   </div>
 </section>
 
 <section class="row" id="settle">
-  <div class="ask"><div>공고의 업무<strong>광고비 정산과 집행 내역 대조</strong></div><svg class="mark" aria-hidden="true"><use href="#o"/></svg></div>
+  <div class="ask"><strong>예산 및 정산</strong>채널A 경영전략실</div>
   <div>
-    <h2>제안부터 집행,<br> 정산까지 관리합니다</h2>
-    <p class="t">광고주에게는 집행 내역을 정리해 공유하고, 사내에는 사업별 매출과 비용의 차액을 산정해 보고했습니다.</p>
+    <h2>광고비부터 손익까지,<br> 사업 단위의 비용 관리.</h2>
+    <p class="t">광고주에게는 캠페인별 집행 내역을 정리해 공유하고, 사내에는 사업별 매출과 비용의 차액을 산정해 보고했습니다.</p>
     <dl class="facts" style="margin-top:28px">
-      <dt>집행 내역 정리</dt><dd>캠페인별 집행 기간, 매체, 광고비를 정리해 광고주에게 공유</dd>
-      <dt>예산과 손익</dt><dd>사업별 계약 매출과 외부 비용을 검토해 차액을 산정하고 사내 기안 작성</dd>
-      <dt>제작비</dt><dd>MG새마을금고, 금융결제원 사업의 표준제작비 작성과 항목별 예산 편성</dd>
-      <dt>계약과 청구</dt><dd>용역·출연 계약 조건 협의, 세금계산서 발행, 대금 정산</dd>
+      <dt>집행 내역</dt><dd>캠페인별 집행 기간, 매체, 광고비 정리 및 광고주 공유</dd>
+      <dt>예산 및 손익</dt><dd>사업별 계약 매출과 외부 비용 검토, 차액 산정, 사내 기안 작성</dd>
+      <dt>제작비</dt><dd>MG새마을금고, 금융결제원 사업의 표준제작비 작성 및 항목별 예산 편성</dd>
+      <dt>계약 및 정산</dt><dd>용역·출연 계약 조건 협의, 세금계산서 발행, 대금 정산</dd>
     </dl>
   </div>
 </section>
 
 <section class="row demo" id="sheet">
-  <div class="ask"><div>업무 구상<strong>심의 이력과 광고비 대조 관리표</strong></div></div>
+  <div class="ask"><strong>운영 관리 제안</strong>가상 데이터로 구성한 사례</div>
   <div>
-    <h2>맡게 된다면 이런 관리표부터 만들고 싶습니다</h2>
-    <p class="t">심의 유효기간이 지난 광고가 나가거나, 청구 금액이 리포트와 다른 채로 넘어가는 일을 막는 표입니다. 아래 광고물과 금액은 모두 설명을 위해 만든 예시입니다.</p>
-    <div class="tabs" role="tablist" aria-label="관리표 종류">
-      <button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">심의 이력</button>
-      <button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">집행 내역 대조</button>
+    <h2>광고 심의 및 집행 내역<br> 관리 제안.</h2>
+    <p class="t">광고물의 심의 유효기간과 갱신 일정, 매체 집행액과 청구액을 한곳에서 확인하는 관리표입니다.</p>
+    <div class="app">
+      <div class="apphead"><b>온라인 광고 운영 관리</b><span id="today"></span></div>
+      <div class="tabs" role="tablist" aria-label="관리표 종류">
+        <button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">광고 심의 관리</button>
+        <button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">광고비 정산 관리</button>
+      </div>
+      <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+        <div class="ctl"><label><input type="checkbox" id="soon"> 확인이 필요한 광고물만 보기</label><span id="n1" aria-live="polite"></span></div>
+        <div class="scroll" tabindex="0" role="region" aria-label="광고 심의 관리표"><table>
+          <thead><tr><th>심의필 번호</th><th>광고 소재</th><th>최종 버전</th><th>매체</th><th>담당</th><th>유효기간</th><th>갱신 예정일</th><th>관리 상태</th></tr></thead>
+          <tbody id="b1"></tbody>
+        </table></div>
+        <p class="note">갱신 예정일은 유효기간 만료 30일 전으로 설정했습니다.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+        <div class="ctl"><label><input type="checkbox" id="gap"> 확인이 필요한 매체만 보기</label><span>단위: 천 원</span></div>
+        <div class="scroll" tabindex="0" role="region" aria-label="광고비 정산 관리표"><table>
+          <thead><tr><th>매체</th><th class="num">매체 집행액</th><th>청구 기준</th><th class="num">기준 반영 금액</th><th class="num">대행사 청구액</th><th class="num">차액</th><th>확인 결과</th></tr></thead>
+          <tbody id="b2"></tbody><tfoot id="f2"></tfoot>
+        </table></div>
+        <p class="note">부가세와 대행 수수료 포함 여부에 따라 집행액과 청구액은 다를 수 있습니다. 청구 기준을 반영한 뒤에도 남는 차액만 확인 대상으로 표시합니다.</p>
+      </div>
     </div>
-    <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
-      <div class="ctl"><label><input type="checkbox" id="soon"> 지금 챙겨야 할 것만 보기</label><span id="n1" aria-live="polite"></span></div>
-      <div class="scroll"><table>
-        <thead><tr><th>광고물 (예시)</th><th>매체</th><th>준법감시</th><th>중앙회 심의</th><th>유효기간</th><th class="num">남은 날</th><th>할 일</th></tr></thead>
-        <tbody id="b1"></tbody>
-      </table></div>
-    </div>
-    <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
-      <div class="ctl"><label><input type="checkbox" id="gap"> 차이가 있는 매체만 보기</label><span>단위: 천 원</span></div>
-      <div class="scroll"><table>
-        <thead><tr><th>매체 (예시)</th><th class="num">계획</th><th class="num">매체 리포트</th><th class="num">대행사 청구</th><th class="num">청구와 리포트의 차이</th><th>할 일</th></tr></thead>
-        <tbody id="b2"></tbody><tfoot id="f2"></tfoot>
-      </table></div>
-    </div>
+    <p class="small">실제 교보SBI저축은행의 광고 상품, 집행 금액 및 심의 정보가 아닌 가상 데이터입니다.</p>
   </div>
 </section>
 
 <section class="row" id="plan">
-  <div class="ask"><div>지원 동기<strong>교보SBI저축은행에서 하고 싶은 일</strong></div></div>
+  <div class="ask"><strong>지원 동기</strong>교보SBI저축은행</div>
   <div>
-    <h2>이름이 바뀐 지금,<br> 광고물 하나하나가 첫인사입니다</h2>
-    <p class="t">2026년 11월, SBI저축은행은 교보SBI저축은행이라는 새 이름으로 출발했습니다. 고객은 검색 결과와 배너에서 새 이름을 처음 만납니다. 그 광고의 상호와 금리, 심의 정보가 모두 정확해야 새 이름도 믿을 수 있다고 생각합니다.</p>
-    <ol class="plan">
-      <li><b>첫 달</b><span>집행 중인 광고물과 심의 유효기간을 한 표로 정리하고, 대행사와 보고 양식, 청구 기준을 맞추겠습니다.</span></li>
-      <li><b>둘째 달</b><span>매체별 결과를 지면과 시청층으로 나눠 보고, 이벤트와 광고 일정을 함께 짜겠습니다.</span></li>
-      <li><b>셋째 달</b><span>정산에서 되풀이되는 차이를 줄이고, 효율이 좋은 매체로 예산을 옮기는 안을 내겠습니다.</span></li>
-    </ol>
+    <h2>새로운 이름,<br> 고객과의 새로운 만남.</h2>
+    <p class="t">새로운 이름으로 출발한 교보SBI저축은행이 고객과의 접점을 넓혀 가는 과정에서 온라인 광고의 역할은 더욱 중요하다고 생각합니다.</p>
+    <p class="t">금융 광고는 고객의 관심을 끄는 동시에 상품의 정보를 정확하게 전달하고 신뢰를 형성해야 합니다. MG새마을금고와 금융결제원의 홍보 사업을 수행하며 금융 서비스를 소비자가 이해하기 쉬운 방식으로 전달하는 방법을 고민해 왔습니다.</p>
+    <p class="t">광고 소재를 직접 기획·제작하고 집행한 경험, 광고주 및 협력사와의 소통, 예산 관리와 정산 경험을 바탕으로 교보SBI저축은행의 온라인 광고가 고객에게 효과적으로 전달될 수 있도록 기여하고 싶습니다.</p>
+    <h3>입사 후 운영 방향</h3>
+    <dl class="facts">
+      <dt>현황 파악</dt><dd>기존 광고 매체, 집행 소재, 심의 이력 및 대행사 업무 방식 파악</dd>
+      <dt>운영 관리</dt><dd>광고 일정, 심의 유효기간, 성과 보고 및 청구 내역 검토</dd>
+      <dt>성과 개선</dt><dd>매체별 성과 분석, 광고 소재 개선 및 예산 운영 방향 제안</dd>
+    </dl>
   </div>
 </section>
 
 <section class="row career" id="career">
-  <div class="ask"><div>이력<strong>경력, 학력, 수상</strong></div></div>
+  <div class="ask"><strong>경력</strong>학력, 수상, 활용 도구</div>
   <div>
-    <h2>영상 제작에서 시작해<br> 광고 집행과 정산까지 왔습니다</h2>
+    <h2>광고 기획부터<br> 집행, 정산까지.</h2>
     <dl>
       <dt>2024.09 – 현재</dt><dd><b>채널A (동아미디어그룹)</b><span>경영전략실 X-스페이스팀 Creative Director</span></dd>
-      <dt>2021 – 2024</dt><dd><b>프리랜서 영상 제작</b><span>광고, 뮤직비디오, 숏폼 드라마의 촬영과 조명. 소재를 직접 만들어 봐서 대행사에 무엇을 요청해야 하는지 압니다.</span></dd>
+      <dt>2021 – 2024</dt><dd><b>프리랜서 영상 제작</b><span>광고, 뮤직비디오, 숏폼 드라마 촬영감독 및 조명감독</span></dd>
       <dt>2019.03 – 2025.02</dt><dd><b>한국예술종합학교 영상원 영화과</b><span>학사, 3.9 / 4.3</span></dd>
       <dt>2026</dt><dd><b>채널A 특별상 (개인)</b><span>입찰 사업 수행 성과</span></dd>
-      <dt>2025.12</dt><dd><b>동아일보 특별상 (LUUX TF)</b><span>옥외 미디어 LUUX 구축과 비즈니스 모델 혁신</span></dd>
-      <dt>2025.12</dt><dd><b>채널A 특별성과급 포상 (X-스페이스팀)</b><span>디지털 입찰 사업 확대와 신규 고객 확보</span></dd>
-      <dt>도구와 어학</dt><dd>Google Ads와 YouTube Studio로 광고 집행과 성과 분석, Excel로 비용과 정산 내역 관리, PowerPoint와 한글로 제안서와 보고서 작성<span>Premiere Pro, 생성형 AI. TOEIC Speaking 150점 (IH)</span></dd>
+      <dt>2025.12</dt><dd><b>동아일보 특별상 (LUUX TF)</b><span>미디어 사이니지 LUUX 구축 및 비즈니스 모델 혁신</span></dd>
+      <dt>2025.12</dt><dd><b>채널A 특별성과급 포상 (X-스페이스팀)</b><span>디지털 입찰 사업 확대 및 신규 고객 확보</span></dd>
+      <dt>활용 도구</dt><dd><b>Google Ads, YouTube Studio</b><span>광고 설정 및 집행, 성과와 시청자 특성 분석</span><b>Excel, PowerPoint, 한글</b><span>비용·정산 내역 관리, 제안서와 성과보고서 작성</span></dd>
+      <dt>어학</dt><dd>TOEIC Speaking 150점 (IH)</dd>
     </dl>
   </div>
 </section>
 </main>
 
 <footer class="end">
-  <p class="big">광고대행 실무를 이해하는<br> 인하우스 마케터</p>
+  <p class="big">광고대행 실무를 이해하는<br> 인하우스 마케터.</p>
   <p class="sub">고객의 관심을 끄는 광고를 기획하고, 정확하게 집행하며, 그 성과에 책임지는 마케터가 되겠습니다.</p>
   <p class="ln"><a href="mailto:hankyum.film@gmail.com">hankyum.film@gmail.com</a><a href="https://youtu.be/sbwxqmxsMBQ" target="_blank" rel="noopener">영상 작업 보기 (YouTube)</a></p>
 </footer>
@@ -425,39 +414,40 @@ tfoot td{font-weight:750;color:var(--ink);border-bottom:0;border-top:1.5px solid
 <script>
 {
   const $ = id => document.getElementById(id);
-  const esc = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  const DAY = 864e5, now = new Date();
+  const shift = n => new Date(now.getTime() + n * DAY);
+  const fmt = d => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
+  $('today').textContent = `기준일 ${fmt(now)}`;
 
-  // 심의 이력 (예시). left: 오늘부터 남은 날
+  // 광고 심의 관리 (가상 데이터). left: 유효기간 만료까지 남은 날, null은 심의 전
   const ads = [
-    { name: '신용대출 이벤트 페이지', media: '웹', law: '완료', assoc: '완료', left: -3 },
-    { name: '신용대출 배너 B', media: '디스플레이', law: '완료', assoc: '완료', left: 21 },
-    { name: '신용대출 배너 C, 문구 수정', media: 'SNS 피드', law: '완료', assoc: '심의 중', left: null },
-    { name: '신용대출 영상 15초', media: '유튜브', law: '완료', assoc: '완료', left: 64 },
-    { name: '신용대출 검색 문구 A', media: '검색', law: '완료', assoc: '완료', left: 142 }
+    { no: '예시-0412', name: '신용대출 검색광고 A', ver: 'v1.0', media: '검색', who: '담당 A', left: 142 },
+    { no: '예시-0387', name: '신용대출 배너 B', ver: 'v2.1', media: '디스플레이', who: '담당 A', left: 27 },
+    { no: '예시-0405', name: '모바일 배너 C', ver: 'v1.2', media: '디스플레이', who: '담당 B', left: 64 },
+    { no: '예시-0341', name: '이벤트 페이지 D', ver: 'v3.0', media: '웹', who: '담당 B', left: -3 },
+    { no: '발급 전', name: '신규 프로모션 E', ver: 'v0.9', media: 'SNS', who: '담당 A', left: null }
   ];
-  const day = n => { const d = new Date(); d.setDate(d.getDate() + n); return `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`; };
-  const todo = a => a.left === null ? ['승인 전까지 집행 보류', true] : a.left < 0 ? ['노출 중지 확인, 재심의', true] : a.left <= 30 ? ['재심의 신청', true] : ['없음', false];
+  const state = a => a.left === null ? ['심의 대기', 1] : a.left < 0 ? ['만료, 노출 여부 확인', 2] : a.left <= 30 ? ['갱신 필요', 2] : ['유지', 0];
   const drawAds = () => {
-    const only = $('soon').checked;
-    const rows = ads.map(a => [a, todo(a)]).filter(([, t]) => !only || t[1]);
-    $('b1').innerHTML = rows.map(([a, t]) => `<tr class="${t[1] ? 'bad' : ''}"><td>${esc(a.name)}</td><td>${esc(a.media)}</td><td>${a.law}</td><td>${a.assoc}</td><td>${a.left === null ? '미정' : day(a.left) + '까지'}</td><td class="num">${a.left === null ? '' : a.left < 0 ? `${-a.left}일 지남` : `${a.left}일`}</td><td class="todo">${t[0]}</td></tr>`).join('');
-    $('n1').textContent = `전체 ${ads.length}건 중 ${ads.filter(a => todo(a)[1]).length}건을 챙겨야 합니다`;
+    const rows = ads.filter(a => !$('soon').checked || state(a)[1]);
+    $('b1').innerHTML = rows.map(a => { const [t, k] = state(a), none = a.left === null; return `<tr><td>${a.no}</td><td><b>${a.name}</b></td><td>${a.ver}</td><td>${a.media}</td><td>${a.who}</td><td>${none ? '미확정' : fmt(shift(a.left))}</td><td>${none ? '미확정' : fmt(shift(a.left - 30))}</td><td class="st s${k}">${t}</td></tr>`; }).join('');
+    $('n1').textContent = `전체 ${ads.length}건, 확인 필요 ${ads.filter(a => state(a)[1]).length}건`;
   };
 
-  // 집행 내역 대조 (예시, 천 원)
+  // 광고비 정산 관리 (가상 데이터, 천 원). fee: 대행 수수료율, vat: 청구액의 부가세 포함 여부
   const cost = [
-    { m: '검색', plan: 12000, rep: 11640, bill: 11640 },
-    { m: '디스플레이', plan: 8000, rep: 7915, bill: 8000 },
-    { m: '유튜브', plan: 10000, rep: 9980, bill: 9980 },
-    { m: 'SNS 피드', plan: 6000, rep: 5870, bill: 5870 }
-  ];
+    { m: '검색', rep: 11640, fee: 0, vat: true, bill: 12804 },
+    { m: '디스플레이', rep: 7900, fee: .1, vat: true, bill: 9559 },
+    { m: '유튜브', rep: 9980, fee: 0, vat: false, bill: 9980 },
+    { m: 'SNS', rep: 5800, fee: 0, vat: true, bill: 6600 }
+  ].map(c => ({ ...c, adj: Math.round(c.rep * (1 + c.fee) * (c.vat ? 1.1 : 1)) }));
   const f = n => n.toLocaleString('ko-KR');
   const sg = n => n === 0 ? '0' : (n > 0 ? '+' : '−') + f(Math.abs(n));
   const drawCost = () => {
-    const rows = cost.filter(c => !$('gap').checked || c.bill !== c.rep);
-    $('b2').innerHTML = rows.map(c => { const d = c.bill - c.rep; return `<tr class="${d ? 'bad' : ''}"><td>${c.m}</td><td class="num">${f(c.plan)}</td><td class="num">${f(c.rep)}</td><td class="num">${f(c.bill)}</td><td class="num diff">${sg(d)}</td><td class="todo">${d ? '대행사에 근거 자료 요청' : '없음'}</td></tr>`; }).join('');
+    const rows = cost.filter(c => !$('gap').checked || c.bill !== c.adj);
+    $('b2').innerHTML = rows.map(c => { const d = c.bill - c.adj; return `<tr><td><b>${c.m}</b></td><td class="num">${f(c.rep)}</td><td>${c.fee ? `수수료 ${c.fee * 100}%, ` : ''}부가세 ${c.vat ? '포함' : '별도'}</td><td class="num">${f(c.adj)}</td><td class="num">${f(c.bill)}</td><td class="num">${sg(d)}</td><td class="st s${d ? 2 : 0}">${d ? '근거 확인' : '일치'}</td></tr>`; }).join('');
     const s = k => rows.reduce((a, c) => a + c[k], 0);
-    $('f2').innerHTML = `<tr><td>합계</td><td class="num">${f(s('plan'))}</td><td class="num">${f(s('rep'))}</td><td class="num">${f(s('bill'))}</td><td class="num">${sg(s('bill') - s('rep'))}</td><td></td></tr>`;
+    $('f2').innerHTML = `<tr><td>합계</td><td class="num">${f(s('rep'))}</td><td></td><td class="num">${f(s('adj'))}</td><td class="num">${f(s('bill'))}</td><td class="num">${sg(s('bill') - s('adj'))}</td><td></td></tr>`;
   };
   $('soon').addEventListener('change', drawAds);
   $('gap').addEventListener('change', drawCost);
